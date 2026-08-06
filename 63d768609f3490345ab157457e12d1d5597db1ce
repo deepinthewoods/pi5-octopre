@@ -1,0 +1,41 @@
+"""
+CAT24C32WI-GT3
+
+Auto-generated using `pcb search`.
+"""
+
+mpn = config("mpn", str, optional=True, default="CAT24C32WI-GT3")
+manufacturer = config("manufacturer", str, optional=True, default="onsemi")
+alternatives = config("alternatives", list, default=[])
+
+Pins = struct(
+    A0=io("A0", Net),
+    A1=io("A1", Net),
+    A2=io("A2", Net),
+    SCL=io("SCL", Net),
+    SDA=io("SDA", Net),
+    VCC=io("VCC", Net),
+    VSS=io("VSS", Net),
+    WP=io("WP", Net),
+)
+
+Component(
+    name="CAT24C32WI-GT3",
+    mpn=mpn,
+    manufacturer=manufacturer,
+    symbol=Symbol(library="CAT24C32WI-GT3.kicad_sym"),
+    footprint=File("CAT24C32WI-GT3.kicad_mod"),
+    pins={
+        "A0": Pins.A0,
+        "A1": Pins.A1,
+        "A2": Pins.A2,
+        "SCL": Pins.SCL,
+        "SDA": Pins.SDA,
+        "VCC": Pins.VCC,
+        "VSS": Pins.VSS,
+        "WP": Pins.WP,
+    },
+    properties={
+        "alternatives": alternatives,
+    },
+)

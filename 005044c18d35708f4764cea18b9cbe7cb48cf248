@@ -1,0 +1,3 @@
+Variant,PCB,SMT,Through-hole,Notes
+standard-smt,HAT and AFE,JLCPCB,Customer fitted,"Headers and audio jacks omitted from assembly"
+full-tht,HAT and AFE,JLCPCB,"JLCPCB special/THT where supported","Confirm stock and quotation; customer fits exceptions"

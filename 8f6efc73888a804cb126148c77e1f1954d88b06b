@@ -1,0 +1,175 @@
+// SPDX-License-Identifier: GPL-2.0-only OR BSD-2-Clause
+// Raspberry Pi 5 Pi HAT 8x2 Audio R3 hardware description.
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2712";
+
+	fragment@0 {
+		target = <&gpio>;
+		__overlay__ {
+			pi_hat_8x2_i2s1: pi-hat-8x2-i2s1 {
+				function = "i2s1";
+				pins = "gpio18", "gpio19", "gpio20", "gpio21",
+				       "gpio22", "gpio23", "gpio24", "gpio25",
+				       "gpio26", "gpio27";
+				bias-disable;
+			};
+		};
+	};
+
+	fragment@1 {
+		target = <&i2s_clk_consumer>;
+		__overlay__ {
+			pinctrl-names = "default";
+			pinctrl-0 = <&pi_hat_8x2_i2s1>;
+			#sound-dai-cells = <0>;
+			status = "okay";
+		};
+	};
+
+	fragment@2 {
+		target-path = "/";
+		__overlay__ {
+			pi_hat_mclk: pi-hat-8x2-mclk {
+				compatible = "fixed-clock";
+				#clock-cells = <0>;
+				clock-frequency = <12288000>;
+			};
+
+			pi_hat_3v3a: pi-hat-8x2-3v3a {
+				compatible = "regulator-fixed";
+				regulator-name = "CODEC_3V3_A";
+				regulator-min-microvolt = <3300000>;
+				regulator-max-microvolt = <3300000>;
+				regulator-always-on;
+			};
+
+			pi_hat_3v3d: pi-hat-8x2-3v3d {
+				compatible = "regulator-fixed";
+				regulator-name = "CODEC_3V3_D";
+				regulator-min-microvolt = <3300000>;
+				regulator-max-microvolt = <3300000>;
+				regulator-always-on;
+			};
+
+			pi_hat_ctrl3v3: pi-hat-8x2-controls-3v3 {
+				compatible = "regulator-fixed";
+				regulator-name = "CONTROL_3V3";
+				regulator-min-microvolt = <3300000>;
+				regulator-max-microvolt = <3300000>;
+				regulator-always-on;
+			};
+
+			pi_hat_sound: pi-hat-8x2-sound {
+				compatible = "openhardware,pi-hat-8x2-audio";
+				model = "Pi HAT 8x2 Audio";
+				i2s-controller = <&i2s_clk_consumer>;
+				audio-codecs = <&pi_hat_codec1>, <&pi_hat_codec2>,
+				               <&pi_hat_codec3>, <&pi_hat_codec4>;
+				clock-provider-codec = <&pi_hat_codec1>;
+				playback-codec = <&pi_hat_codec1>;
+				sample-rate = <48000>;
+				slot-width = <32>;
+				capture-channels = <8>;
+				playback-channels = <2>;
+				status = "okay";
+			};
+		};
+	};
+
+	fragment@3 {
+		target = <&i2c1>;
+		__overlay__ {
+			status = "okay";
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			pi_hat_mux: i2c-mux@70 {
+				compatible = "nxp,pca9548";
+				reg = <0x70>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				vdd-supply = <&pi_hat_3v3d>;
+				i2c-mux-idle-disconnect;
+
+				i2c@0 {
+					reg = <0>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+					pi_hat_codec1: codec@10 {
+						compatible = "everest,es8388", "everest,es8328";
+						reg = <0x10>;
+						#sound-dai-cells = <0>;
+						clocks = <&pi_hat_mclk>;
+						DVDD-supply = <&pi_hat_3v3d>;
+						AVDD-supply = <&pi_hat_3v3a>;
+						PVDD-supply = <&pi_hat_3v3a>;
+						HPVDD-supply = <&pi_hat_3v3a>;
+					};
+				};
+
+				i2c@1 {
+					reg = <1>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+					pi_hat_codec2: codec@10 {
+						compatible = "everest,es8388", "everest,es8328";
+						reg = <0x10>;
+						#sound-dai-cells = <0>;
+						clocks = <&pi_hat_mclk>;
+						DVDD-supply = <&pi_hat_3v3d>;
+						AVDD-supply = <&pi_hat_3v3a>;
+						PVDD-supply = <&pi_hat_3v3a>;
+						HPVDD-supply = <&pi_hat_3v3a>;
+					};
+				};
+
+				i2c@2 {
+					reg = <2>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+					pi_hat_codec3: codec@10 {
+						compatible = "everest,es8388", "everest,es8328";
+						reg = <0x10>;
+						#sound-dai-cells = <0>;
+						clocks = <&pi_hat_mclk>;
+						DVDD-supply = <&pi_hat_3v3d>;
+						AVDD-supply = <&pi_hat_3v3a>;
+						PVDD-supply = <&pi_hat_3v3a>;
+						HPVDD-supply = <&pi_hat_3v3a>;
+					};
+				};
+
+				i2c@3 {
+					reg = <3>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+					pi_hat_codec4: codec@10 {
+						compatible = "everest,es8388", "everest,es8328";
+						reg = <0x10>;
+						#sound-dai-cells = <0>;
+						clocks = <&pi_hat_mclk>;
+						DVDD-supply = <&pi_hat_3v3d>;
+						AVDD-supply = <&pi_hat_3v3a>;
+						PVDD-supply = <&pi_hat_3v3a>;
+						HPVDD-supply = <&pi_hat_3v3a>;
+					};
+				};
+			};
+
+			pi_hat_control_adc0: adc@48 {
+				compatible = "ti,ads7830";
+				reg = <0x48>;
+				vref-supply = <&pi_hat_ctrl3v3>;
+			};
+
+			pi_hat_control_adc1: adc@49 {
+				compatible = "ti,ads7830";
+				reg = <0x49>;
+				vref-supply = <&pi_hat_ctrl3v3>;
+			};
+		};
+	};
+};
