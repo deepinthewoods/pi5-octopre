@@ -1,0 +1,23 @@
+"""
+7N12288G33YC
+
+Auto-generated using `pcb search`.
+"""
+
+mpn = config("mpn", str, optional=True, default="7N12288G33YC")
+manufacturer = config("manufacturer", str, optional=True, default="Shenzhen Crystal Technology Industrial Co")
+alternatives = config("alternatives", list, default=[])
+
+Pins = struct(GND=io("GND", Net), N_OE=io("N_OE", Net), OUT=io("OUT", Net), VDD=io("VDD", Net))
+
+Component(
+    name="7N12288G33YC",
+    mpn=mpn,
+    manufacturer=manufacturer,
+    symbol=Symbol(library="7N12288G33YC.kicad_sym"),
+    footprint=File("7N12288G33YC.kicad_mod"),
+    pins={"GND": Pins.GND, "~{OE}": Pins.N_OE, "OUT": Pins.OUT, "VDD": Pins.VDD},
+    properties={
+        "alternatives": alternatives,
+    },
+)

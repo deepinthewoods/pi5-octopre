@@ -1,0 +1,23 @@
+"""
+LP5907MFX-3_3_NOPB
+
+Auto-generated using `pcb search`.
+"""
+
+mpn = config("mpn", str, optional=True, default="LP5907MFX-3.3/NOPB")
+manufacturer = config("manufacturer", str, optional=True, default="Texas Instruments")
+alternatives = config("alternatives", list, default=[])
+
+Pins = struct(EN=io("EN", Net), GND=io("GND", Net), IN=io("IN", Net), N_C=io("N_C", Net), OUT=io("OUT", Net))
+
+Component(
+    name="LP5907MFX-3_3_NOPB",
+    mpn=mpn,
+    manufacturer=manufacturer,
+    symbol=Symbol(library="LP5907MFX-3_3_NOPB.kicad_sym"),
+    footprint=File("LP5907MFX-3_3_NOPB.kicad_mod"),
+    pins={"EN": Pins.EN, "GND": Pins.GND, "IN": Pins.IN, "N/C": Pins.N_C, "OUT": Pins.OUT},
+    properties={
+        "alternatives": alternatives,
+    },
+)

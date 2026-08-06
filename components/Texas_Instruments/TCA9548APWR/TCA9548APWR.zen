@@ -1,0 +1,73 @@
+"""
+TCA9548APWR
+
+Auto-generated using `pcb search`.
+"""
+
+mpn = config("mpn", str, optional=True, default="TCA9548APWR")
+manufacturer = config("manufacturer", str, optional=True, default="Texas Instruments")
+alternatives = config("alternatives", list, default=[])
+
+Pins = struct(
+    A0=io("A0", Net),
+    A1=io("A1", Net),
+    A2=io("A2", Net),
+    GND=io("GND", Net),
+    N_RESET=io("N_RESET", Net),
+    SC0=io("SC0", Net),
+    SC1=io("SC1", Net),
+    SC2=io("SC2", Net),
+    SC3=io("SC3", Net),
+    SC4=io("SC4", Net),
+    SC5=io("SC5", Net),
+    SC6=io("SC6", Net),
+    SC7=io("SC7", Net),
+    SCL=io("SCL", Net),
+    SD0=io("SD0", Net),
+    SD1=io("SD1", Net),
+    SD2=io("SD2", Net),
+    SD3=io("SD3", Net),
+    SD4=io("SD4", Net),
+    SD5=io("SD5", Net),
+    SD6=io("SD6", Net),
+    SD7=io("SD7", Net),
+    SDA=io("SDA", Net),
+    VCC=io("VCC", Net),
+)
+
+Component(
+    name="TCA9548APWR",
+    mpn=mpn,
+    manufacturer=manufacturer,
+    symbol=Symbol(library="TCA9548APWR.kicad_sym"),
+    footprint=File("TCA9548APWR.kicad_mod"),
+    pins={
+        "A0": Pins.A0,
+        "A1": Pins.A1,
+        "A2": Pins.A2,
+        "GND": Pins.GND,
+        "~{RESET}": Pins.N_RESET,
+        "SC0": Pins.SC0,
+        "SC1": Pins.SC1,
+        "SC2": Pins.SC2,
+        "SC3": Pins.SC3,
+        "SC4": Pins.SC4,
+        "SC5": Pins.SC5,
+        "SC6": Pins.SC6,
+        "SC7": Pins.SC7,
+        "SCL": Pins.SCL,
+        "SD0": Pins.SD0,
+        "SD1": Pins.SD1,
+        "SD2": Pins.SD2,
+        "SD3": Pins.SD3,
+        "SD4": Pins.SD4,
+        "SD5": Pins.SD5,
+        "SD6": Pins.SD6,
+        "SD7": Pins.SD7,
+        "SDA": Pins.SDA,
+        "VCC": Pins.VCC,
+    },
+    properties={
+        "alternatives": alternatives,
+    },
+)

@@ -1,0 +1,105 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-06T10:03:14+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 15 DRC violations **
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(161.5000 mm, 96.5000 mm): NPTH pad of H4
+    @(162.2750 mm, 94.8625 mm): Pad 9 [GND] of U7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(161.5000 mm, 96.5000 mm): NPTH pad of H4
+    @(161.6250 mm, 94.8625 mm): Pad 10 [CONTROL_3V3] of U7 on B.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(161.5000 mm, 96.5000 mm): NPTH pad of H4
+    @(160.9750 mm, 94.8625 mm): Pad 11 [GND] of U7 on B.Cu
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0313 mm)
+    Rule: board setup constraints silk; warning
+    @(145.0000 mm, 54.0000 mm): PCB text 'PI HAT 8x2 AUDIO - R3' on B.Silkscreen
+    @(144.7000 mm, 54.3000 mm): Segment of TP13 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0313 mm)
+    Rule: board setup constraints silk; warning
+    @(145.0000 mm, 54.0000 mm): PCB text 'PI HAT 8x2 AUDIO - R3' on B.Silkscreen
+    @(144.7000 mm, 55.7000 mm): Segment of TP13 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(143.3000 mm, 54.3000 mm): Segment of TP13 on B.Silkscreen
+    @(145.0000 mm, 54.0000 mm): PCB text 'PI HAT 8x2 AUDIO - R3' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.0000 mm, 72.5000 mm): PCB text 'AFE STACK' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0200 mm)
+    Rule: board setup constraints silk; warning
+    @(165.0000 mm, 97.0000 mm): Segment on Edge.Cuts
+    @(159.6200 mm, 85.7400 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0200 mm)
+    Rule: board setup constraints silk; warning
+    @(165.0000 mm, 97.0000 mm): Segment on Edge.Cuts
+    @(162.2700 mm, 60.1200 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0200 mm)
+    Rule: board setup constraints silk; warning
+    @(165.0000 mm, 97.0000 mm): Segment on Edge.Cuts
+    @(164.9200 mm, 60.1200 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 47.0000 mm): Segment on Edge.Cuts
+    @(97.1800 mm, 51.9800 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 47.0000 mm): Segment on Edge.Cuts
+    @(101.1800 mm, 58.2200 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(97.1800 mm, 83.9800 mm): Segment of J5 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge (board setup constraints silk clearance 0.1000 mm; actual 0.0000 mm)
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(101.1800 mm, 90.2200 mm): Segment of J5 on F.Silkscreen
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(131.5329 mm, 69.8750 mm): Track [CODEC1_I2C_SDA] on F.Cu, length 0.0500 mm
+
+** Found 9 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(100.2000 mm, 44.2000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

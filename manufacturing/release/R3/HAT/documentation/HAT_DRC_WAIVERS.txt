@@ -1,0 +1,7 @@
+HAT R3 reviewed DRC exceptions
+Electrical violations: 0
+Real unconnected nets: 0
+Approved warning counts: silk_edge_clearance=7, silk_over_copper=1, silk_overlap=3, solder_mask_bridge=3, track_dangling=1
+GND zone-connectivity artifacts: 9
+
+The GND entries are KiCad connectivity artifacts between separately filled portions of the same stitched GND zones. The Gerber copper and IPC netlist retain one common GND net. Fine-pitch solder-mask bridges are intentional mask-web removals. Silkscreen warnings are reviewed against the assembly drawings. Any new warning type or count above the reviewed maximum makes the release exporter fail.

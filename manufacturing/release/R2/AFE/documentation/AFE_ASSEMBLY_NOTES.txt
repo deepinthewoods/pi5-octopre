@@ -1,0 +1,7 @@
+Pi HAT 8x2 Audio - Analog Front End - R2
+JLC placed: 60 (59 top, 1 bottom)
+DNP: D1, D2, D3, D4, D5, D6, D7, D8, R4, R10, R16, R22, R28, R34, R40, R46
+Hand solder / consigned: C7, C9, C11, C13, C15, C17, C19, C21, J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11
+Polarized capacitors: C8, C10, C12, C14, C16, C18, C20, C22; positive terminal faces the codec/op-amp as marked.
+Do not accept automated similar-part substitutions. Confirm CPL pin-1/polarity in JLC's assembly preview.
+Hand-fit J1 as the underside stack socket. J11 is an eight-pin breakout header, not an RJ45 footprint: pin 1 GND, pins 2-7 pickup 1-6, pin 8 GND. Ignore the breakout shield terminal. Mount the breakout over the PCB with its RJ45 mouth at the board edge. AUDIO ONLY, never Ethernet.

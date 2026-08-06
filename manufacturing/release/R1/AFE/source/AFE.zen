@@ -1,0 +1,508 @@
+"""Eight-channel high-impedance guitar pickup analog front end, revision R1."""
+
+load("@stdlib/units.zen", "Voltage")
+
+Resistor = Module("@stdlib/generics/Resistor.zen")
+Capacitor = Module("@stdlib/generics/Capacitor.zen")
+Mosfet = Module("@stdlib/generics/Mosfet.zen")
+TestPoint = Module("@stdlib/generics/TestPoint.zen")
+MountingHole = Module("@stdlib/generics/MountingHole.zen")
+Fiducial = Module("@stdlib/generics/Fiducial.zen")
+TL074H = Module("../../components/Texas_Instruments/TL074HIDR/TL074HIDR.zen")
+AFEChannel = Module("../../modules/AFEChannel.zen")
+
+gnd = Ground("GND")
+v9_raw = Power("AFE_9V_RAW", voltage=Voltage("6-10V (9V nom.)"))
+v9_fused = Power("AFE_9V_FUSED", voltage=Voltage("6-10V (9V nom.)"))
+v9 = Power("AFE_9V", voltage=Voltage("6-10V (9V nom.)"))
+vref = Net("VREF")
+
+pickup_1 = Net("PICKUP_1")
+pickup_2 = Net("PICKUP_2")
+pickup_3 = Net("PICKUP_3")
+pickup_4 = Net("PICKUP_4")
+pickup_5 = Net("PICKUP_5")
+pickup_6 = Net("PICKUP_6")
+pickup_7 = Net("PICKUP_7")
+pickup_8 = Net("PICKUP_8")
+
+sig_1 = Net("SIG_CH1")
+sig_2 = Net("SIG_CH2")
+sig_3 = Net("SIG_CH3")
+sig_4 = Net("SIG_CH4")
+sig_5 = Net("SIG_CH5")
+sig_6 = Net("SIG_CH6")
+sig_7 = Net("SIG_CH7")
+sig_8 = Net("SIG_CH8")
+
+in_p_1 = Net("U1_IN1_P")
+in_n_1 = Net("U1_IN1_N")
+out_1 = Net("U1_OUT1")
+in_p_2 = Net("U1_IN2_P")
+in_n_2 = Net("U1_IN2_N")
+out_2 = Net("U1_OUT2")
+in_p_3 = Net("U1_IN3_P")
+in_n_3 = Net("U1_IN3_N")
+out_3 = Net("U1_OUT3")
+in_p_4 = Net("U1_IN4_P")
+in_n_4 = Net("U1_IN4_N")
+out_4 = Net("U1_OUT4")
+in_p_5 = Net("U2_IN5_P")
+in_n_5 = Net("U2_IN5_N")
+out_5 = Net("U2_OUT5")
+in_p_6 = Net("U2_IN6_P")
+in_n_6 = Net("U2_IN6_N")
+out_6 = Net("U2_OUT6")
+in_p_7 = Net("U2_IN7_P")
+in_n_7 = Net("U2_IN7_N")
+out_7 = Net("U2_OUT7")
+in_p_8 = Net("U2_IN8_P")
+in_n_8 = Net("U2_IN8_N")
+out_8 = Net("U2_OUT8")
+
+# ---------------------------------------------------------------------------
+# Power entry: keyed 2-pin JST-XH, resettable fuse, reverse-polarity PFET.
+# ---------------------------------------------------------------------------
+Component(
+    name="J_PWR",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_JST.pretty/JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical.kicad_mod"),
+    pins={"Pin_1": v9_raw, "Pin_2": gnd},
+    part=Part(mpn="B2B-XH-A (LF)(SN)", manufacturer="JST"),
+    properties={"Value": "6-10V DC (PIN 1 +)", "Assembly": "HAND SOLDER"},
+)
+
+Component(
+    name="F1_INPUT",
+    prefix="F",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="POLYFUSE"),
+    footprint=File("@kicad-footprints/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod"),
+    pins={"P1": v9_raw, "P2": v9_fused},
+    part=Part(mpn="FSMD010-1206-R", manufacturer="Fuzetec Technology"),
+    properties={"Value": "PTC 0.10A HOLD", "LCSC Part": "C220143", "Function": "input fault protection"},
+)
+
+Mosfet(
+    name="Q1_REVERSE_PROTECT",
+    package="SOT-23-3",
+    channel="P",
+    D=v9_fused,
+    S=v9,
+    G=gnd,
+    mpn="AO3401A",
+    manufacturer="Alpha & Omega Semiconductor",
+    properties={"LCSC Part": "C15127", "Function": "reverse-polarity high-side protection"},
+)
+
+Capacitor(
+    name="C1_INPUT_BULK",
+    value="47uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="1206",
+    P1=v9,
+    P2=gnd,
+    mpn="1206X476M160NT",
+    manufacturer="FH (Guangdong Fenghua Advanced Tech)",
+    properties={"LCSC Part": "C172351", "Function": "protected input bulk"},
+)
+Capacitor(
+    name="C2_INPUT_HF",
+    value="100nF",
+    voltage="25V",
+    dielectric="X7R",
+    package="0603",
+    P1=v9,
+    P2=gnd,
+    mpn="CL10B104KA8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C1590", "Function": "power entry HF bypass"},
+)
+
+# Mid-rail reference. Each buffer's 1M bias resistor returns here.
+Resistor(
+    name="R1_VREF_TOP",
+    value="10k",
+    package="0603",
+    P1=v9,
+    P2=vref,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804"},
+)
+Resistor(
+    name="R2_VREF_BOTTOM",
+    value="10k",
+    package="0603",
+    P1=vref,
+    P2=gnd,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804"},
+)
+Capacitor(
+    name="C3_VREF_BULK",
+    value="47uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="1206",
+    P1=vref,
+    P2=gnd,
+    mpn="1206X476M160NT",
+    manufacturer="FH (Guangdong Fenghua Advanced Tech)",
+    properties={"LCSC Part": "C172351"},
+)
+Capacitor(
+    name="C4_VREF_HF",
+    value="100nF",
+    voltage="25V",
+    dielectric="X7R",
+    package="0603",
+    P1=vref,
+    P2=gnd,
+    mpn="CL10B104KA8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C1590"},
+)
+
+# Two quad op-amps, each locally bypassed. Pin-to-section mapping is explicit.
+TL074H(
+    name="U1_TL074",
+    INA_P=in_p_1,
+    INA_N=in_n_1,
+    OUTA=out_1,
+    INB_P=in_p_2,
+    INB_N=in_n_2,
+    OUTB=out_2,
+    INC_P=in_p_3,
+    INC_N=in_n_3,
+    OUTC=out_3,
+    IND_P=in_p_4,
+    IND_N=in_n_4,
+    OUTD=out_4,
+    V_POS=v9,
+    V_NEG=gnd,
+    properties={"LCSC Part": "C2878713"},
+)
+TL074H(
+    name="U2_TL074",
+    INA_P=in_p_5,
+    INA_N=in_n_5,
+    OUTA=out_5,
+    INB_P=in_p_6,
+    INB_N=in_n_6,
+    OUTB=out_6,
+    INC_P=in_p_7,
+    INC_N=in_n_7,
+    OUTC=out_7,
+    IND_P=in_p_8,
+    IND_N=in_n_8,
+    OUTD=out_8,
+    V_POS=v9,
+    V_NEG=gnd,
+    properties={"LCSC Part": "C2878713"},
+)
+Capacitor(
+    name="C5_U1_BYP",
+    value="100nF",
+    voltage="25V",
+    dielectric="X7R",
+    package="0603",
+    P1=v9,
+    P2=gnd,
+    mpn="CL10B104KA8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C1590"},
+)
+Capacitor(
+    name="C6_U2_BYP",
+    value="100nF",
+    voltage="25V",
+    dielectric="X7R",
+    package="0603",
+    P1=v9,
+    P2=gnd,
+    mpn="CL10B104KA8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C1590"},
+)
+
+AFEChannel(
+    name="CH1",
+    channel=1,
+    PICKUP=pickup_1,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_1,
+    OPAMP_IN_N=in_n_1,
+    OPAMP_OUT=out_1,
+    SIGNAL_OUT=sig_1,
+)
+AFEChannel(
+    name="CH2",
+    channel=2,
+    PICKUP=pickup_2,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_2,
+    OPAMP_IN_N=in_n_2,
+    OPAMP_OUT=out_2,
+    SIGNAL_OUT=sig_2,
+)
+AFEChannel(
+    name="CH3",
+    channel=3,
+    PICKUP=pickup_3,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_3,
+    OPAMP_IN_N=in_n_3,
+    OPAMP_OUT=out_3,
+    SIGNAL_OUT=sig_3,
+)
+AFEChannel(
+    name="CH4",
+    channel=4,
+    PICKUP=pickup_4,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_4,
+    OPAMP_IN_N=in_n_4,
+    OPAMP_OUT=out_4,
+    SIGNAL_OUT=sig_4,
+)
+AFEChannel(
+    name="CH5",
+    channel=5,
+    PICKUP=pickup_5,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_5,
+    OPAMP_IN_N=in_n_5,
+    OPAMP_OUT=out_5,
+    SIGNAL_OUT=sig_5,
+)
+AFEChannel(
+    name="CH6",
+    channel=6,
+    PICKUP=pickup_6,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_6,
+    OPAMP_IN_N=in_n_6,
+    OPAMP_OUT=out_6,
+    SIGNAL_OUT=sig_6,
+)
+AFEChannel(
+    name="CH7",
+    channel=7,
+    PICKUP=pickup_7,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_7,
+    OPAMP_IN_N=in_n_7,
+    OPAMP_OUT=out_7,
+    SIGNAL_OUT=sig_7,
+)
+AFEChannel(
+    name="CH8",
+    channel=8,
+    PICKUP=pickup_8,
+    VREF=vref,
+    GND=gnd,
+    OPAMP_IN_P=in_p_8,
+    OPAMP_IN_N=in_n_8,
+    OPAMP_OUT=out_8,
+    SIGNAL_OUT=sig_8,
+)
+
+# Eight individually keyed signal/ground inputs. Square pad 1 is signal.
+Component(
+    name="J_IN1",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_1, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH1 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN2",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_2, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH2 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN3",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_3, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH3 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN4",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_4, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH4 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN5",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_5, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH5 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN6",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_6, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH6 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN7",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_7, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH7 / GND", "Assembly": "HAND SOLDER"},
+)
+Component(
+    name="J_IN8",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x02"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x02_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": pickup_8, "Pin_2": gnd},
+    part=Part(mpn="M20-9990245", manufacturer="Harwin"),
+    properties={"Value": "CH8 / GND", "Assembly": "HAND SOLDER"},
+)
+
+# Cable pinout is intentionally identical at both ends: odd signal, even GND;
+# pins 17-20 are all ground returns.
+Component(
+    name="J_AFE_TO_HAT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x10_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_IDC.pretty/IDC-Header_2x10_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": sig_1,
+        "Pin_2": gnd,
+        "Pin_3": sig_2,
+        "Pin_4": gnd,
+        "Pin_5": sig_3,
+        "Pin_6": gnd,
+        "Pin_7": sig_4,
+        "Pin_8": gnd,
+        "Pin_9": sig_5,
+        "Pin_10": gnd,
+        "Pin_11": sig_6,
+        "Pin_12": gnd,
+        "Pin_13": sig_7,
+        "Pin_14": gnd,
+        "Pin_15": sig_8,
+        "Pin_16": gnd,
+        "Pin_17": gnd,
+        "Pin_18": gnd,
+        "Pin_19": gnd,
+        "Pin_20": gnd,
+    },
+    part=Part(mpn="20021121-00020T4LF", manufacturer="Amphenol ICC"),
+    properties={"Value": "AFE-HAT 2x10 IDC", "Assembly": "HAND SOLDER"},
+)
+
+# Alternate shielded audio harness. This is not Ethernet and is DNP by default.
+shield = Net("RJ45_SHIELD")
+Component(
+    name="J_RJ45_AUDIO_OPTION",
+    prefix="J",
+    symbol=Symbol(library="../../symbols/pi_hat.kicad_sym", name="RJ45_AUDIO_SHIELDED"),
+    footprint=File("@kicad-footprints/Connector_RJ.pretty/RJ45_Amphenol_RJHSE5380.kicad_mod"),
+    pins={
+        "P1": pickup_1,
+        "P2": gnd,
+        "P3": pickup_2,
+        "P4": pickup_3,
+        "P5": pickup_4,
+        "P6": gnd,
+        "P7": pickup_5,
+        "P8": pickup_6,
+        "SHIELD": shield,
+    },
+    part=Part(mpn="RJHSE5380", manufacturer="Amphenol Commercial Products"),
+    dnp=True,
+    properties={"Value": "AUDIO ONLY - NOT ETHERNET", "Assembly": "DNP / HAND SOLDER"},
+)
+Capacitor(
+    name="C_RJ45_SHIELD",
+    value="1nF",
+    voltage="50V",
+    dielectric="C0G",
+    package="0603",
+    P1=shield,
+    P2=gnd,
+    mpn="CC0603JRNPO9BN102",
+    manufacturer="Yageo",
+    properties={"LCSC Part": "C106246"},
+)
+Resistor(
+    name="R_RJ45_SHIELD",
+    value="1M",
+    package="0603",
+    P1=shield,
+    P2=gnd,
+    mpn="0603WAF1004T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22935"},
+)
+Resistor(
+    name="R_RJ45_BOND",
+    value="0ohms",
+    package="0603",
+    P1=shield,
+    P2=gnd,
+    mpn="0603WAF0000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    dnp=True,
+    properties={"LCSC Part": "C21189", "Function": "optional direct shield bond"},
+)
+
+TestPoint(name="TP_9V", variant="Pad_1.5x1.5mm", P1=v9)
+TestPoint(name="TP_VREF", variant="Pad_1.5x1.5mm", P1=vref)
+TestPoint(name="TP_GND", variant="Pad_1.5x1.5mm", P1=gnd)
+TestPoint(name="TP_CH1", variant="Pad_1.0x1.0mm", P1=sig_1)
+TestPoint(name="TP_CH2", variant="Pad_1.0x1.0mm", P1=sig_2)
+TestPoint(name="TP_CH3", variant="Pad_1.0x1.0mm", P1=sig_3)
+TestPoint(name="TP_CH4", variant="Pad_1.0x1.0mm", P1=sig_4)
+TestPoint(name="TP_CH5", variant="Pad_1.0x1.0mm", P1=sig_5)
+TestPoint(name="TP_CH6", variant="Pad_1.0x1.0mm", P1=sig_6)
+TestPoint(name="TP_CH7", variant="Pad_1.0x1.0mm", P1=sig_7)
+TestPoint(name="TP_CH8", variant="Pad_1.0x1.0mm", P1=sig_8)
+
+MountingHole(name="H1", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H2", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H3", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H4", diameter="M2.5", plating="Mechanical", P1=gnd)
+Fiducial(name="FID1", variant="1mm_Mask2mm")
+Fiducial(name="FID2", variant="1mm_Mask2mm")
+Fiducial(name="FID3", variant="1mm_Mask2mm")
+
+Board(
+    name="PI_HAT_8X2_AFE_R1",
+    layout_path="layout",
+    layers=2,
+    copper_finish="ENIG",
+)

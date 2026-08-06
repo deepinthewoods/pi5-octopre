@@ -1,0 +1,53 @@
+"""
+TL074HIDR
+
+Auto-generated using `pcb search`.
+"""
+
+mpn = config("mpn", str, optional=True, default="TL074HIDR")
+manufacturer = config("manufacturer", str, optional=True, default="Texas Instruments")
+alternatives = config("alternatives", list, default=[])
+
+Pins = struct(
+    INA_P=io("INA_P", Net),
+    INA_N=io("INA_N", Net),
+    INB_P=io("INB_P", Net),
+    INB_N=io("INB_N", Net),
+    INC_P=io("INC_P", Net),
+    INC_N=io("INC_N", Net),
+    IND_P=io("IND_P", Net),
+    IND_N=io("IND_N", Net),
+    OUTA=io("OUTA", Net),
+    OUTB=io("OUTB", Net),
+    OUTC=io("OUTC", Net),
+    OUTD=io("OUTD", Net),
+    V_NEG=io("V_NEG", Net),
+    V_POS=io("V_POS", Net),
+)
+
+Component(
+    name="TL074HIDR",
+    mpn=mpn,
+    manufacturer=manufacturer,
+    symbol=Symbol(library="TL074HIDR.kicad_sym"),
+    footprint=File("TL074HIDR.kicad_mod"),
+    pins={
+        "+INA": Pins.INA_P,
+        "-INA": Pins.INA_N,
+        "+INB": Pins.INB_P,
+        "-INB": Pins.INB_N,
+        "+INC": Pins.INC_P,
+        "-INC": Pins.INC_N,
+        "+IND": Pins.IND_P,
+        "-IND": Pins.IND_N,
+        "OUTA": Pins.OUTA,
+        "OUTB": Pins.OUTB,
+        "OUTC": Pins.OUTC,
+        "OUTD": Pins.OUTD,
+        "V-": Pins.V_NEG,
+        "V+": Pins.V_POS,
+    },
+    properties={
+        "alternatives": alternatives,
+    },
+)

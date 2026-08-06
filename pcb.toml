@@ -1,0 +1,18 @@
+[workspace]
+repository = "github.com/local/pi-hat"
+pcb-version = "0.3"
+members = [
+    "boards/*",
+    "components/*",
+    "modules",
+    "symbols",
+]
+vendor = ["github.com/diodeinc/registry/**"]
+
+[[workspace.kicad_library]]
+version = "9.0.3"
+symbols = "gitlab.com/kicad/libraries/kicad-symbols"
+footprints = "gitlab.com/kicad/libraries/kicad-footprints"
+models = { KICAD9_3DMODEL_DIR = "gitlab.com/kicad/libraries/kicad-packages3D" }
+parts = "https://kicad-mirror.api.diode.computer/kicad-parts-{version}.toml"
+http_mirror = "https://kicad-mirror.api.diode.computer/{repo_name}-{version}.tar.zst"

@@ -1,0 +1,14 @@
+Raspberry Pi 5 Pi HAT 8x2 Audio
+Revision: R2
+Nominal size: 65 x 56 mm official through-hole-header HAT outline
+Stackup: 4-layer JLC04161H-7628, 1.60 mm; 1 oz outer / 0.5 oz inner
+Process: Two-sided Standard PCBA; ENIG; green mask; white legend
+Material: FR-4; finished thickness 1.60 mm; ENIG 1U; green soldermask; white legend.
+Copper: 1 oz outer layers. Controlled impedance: not required. Electrical test: 100%.
+Gerber/drill and CPL coordinates share the silkscreened lower-left PNP origin.
+L1 F.Cu signal/components
+L2 In1.Cu uninterrupted GND plane
+L3 In2.Cu CODEC_3V3_D power distribution
+L4 B.Cu signal/GND fill
+Select JLC04161H-7628. Select epoxy-filled and copper-capped via-in-pad; the four ES8388 exposed pads contain 0.20 mm thermal vias and the smallest R2 vias are 0.15 mm finished hole.
+Standard PCBA and two-sided assembly are mandatory. Ask JLC to panelise with assembly rails if their 70 mm process minimum applies.
