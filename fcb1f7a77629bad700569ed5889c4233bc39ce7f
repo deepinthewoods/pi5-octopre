@@ -1,0 +1,28 @@
+# Raspberry Pi legacy HAT EEPROM, Pi HAT 8x2 Audio R1, prototype serial 0001.
+product_uuid b183d54f-3bb8-44f0-b8fe-8da79bb77ee1
+product_id 0x0802
+product_ver 0x0001
+vendor "Open Hardware Audio"
+product "Pi HAT 8x2 Audio"
+
+custom_data "R1; serial=0001; fs=48000; capture=8; playback=2"
+
+gpio_drive 0
+gpio_slew 0
+gpio_hysteresis 0
+back_power 0
+
+# Boot safely as inputs; the bundled overlay applies RP1 I2S1 pin control.
+setgpio  2 INPUT DEFAULT
+setgpio  3 INPUT DEFAULT
+setgpio 18 INPUT DEFAULT
+setgpio 19 INPUT DEFAULT
+setgpio 20 INPUT DEFAULT
+setgpio 21 INPUT DEFAULT
+setgpio 22 INPUT DEFAULT
+setgpio 23 INPUT DEFAULT
+setgpio 24 INPUT DEFAULT
+setgpio 25 INPUT DEFAULT
+setgpio 26 INPUT DEFAULT
+setgpio 27 INPUT DEFAULT
+
