@@ -1,0 +1,10 @@
+[board]
+name = "PI_HAT_8X2_AFE_R2"
+path = "AFE.zen"
+
+[dependencies]
+"github.com/local/pi-hat/components/Texas_Instruments/TL074HIDR" = "0.1.0"
+"github.com/local/pi-hat/modules" = "0.1.0"
+"github.com/local/pi-hat/symbols" = "0.1.0"
+"gitlab.com/kicad/libraries/kicad-footprints" = "9.0.3"
+"gitlab.com/kicad/libraries/kicad-symbols" = "9.0.3"

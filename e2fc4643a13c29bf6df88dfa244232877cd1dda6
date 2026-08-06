@@ -1,0 +1,7 @@
+Raspberry Pi 5 Pi HAT 8x2 Audio - R2
+JLC placed: 134 (74 top, 60 bottom)
+DNP: C10, C14, C27, C31, C44, C48, C61, C65, R52, R53
+Hand solder / consigned: J1, J2, J3, J4, J5, RV1
+Polarized capacitors: C72, C73, C78, C79; positive terminal faces the codec/op-amp as marked.
+Do not accept automated similar-part substitutions. Confirm CPL pin-1/polarity in JLC's assembly preview.
+Inspect U1-U4 QFN exposed-pad solder and all fine-pitch pins by X-ray/AOI. Verify oscillator X1, LDO U5, EEPROM U6, and all polarized capacitors. Hand-fit J1 as the top-side AFE stack header and J2 below the HAT; the footswitch breakout projects beyond the lower edge.
