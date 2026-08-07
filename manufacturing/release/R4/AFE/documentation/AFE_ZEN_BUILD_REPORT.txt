@@ -1,0 +1,3 @@
+A new version of pcb is available!
+Run pcb self update to update.
+✓ AFE.zen (149 components)

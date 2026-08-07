@@ -1,0 +1,519 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T06:33:26+0100 **
+** Report includes: Errors **
+
+** Found 117 DRC violations **
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CTRL_WIPER_16)
+    Local override; error
+    @(142.5300 mm, 97.5100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 8.2731 mm
+    @(142.1300 mm, 97.1700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.3300 mm, 98.0600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.0500 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CTRL_WIPER_16)
+    Local override; error
+    @(146.5800 mm, 98.1100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 3.2000 mm
+    @(145.4300 mm, 98.7200 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.7778 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(142.5800 mm, 97.5100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.0500 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(134.3750 mm, 88.3000 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.3500 mm
+    @(136.5800 mm, 90.8600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 4.3134 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.2800 mm, 98.0600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.6364 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0945 mm)
+    Rule: netclass 'Default'; error
+    @(139.6050 mm, 90.5875 mm): Via [I2C_ROOT_SDA] on F.Cu - B.Cu
+    @(141.5800 mm, 94.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 6.7574 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and I2C_ROOT_SDA)
+    Local override; error
+    @(141.5800 mm, 94.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 6.7574 mm
+    @(139.8188 mm, 90.0813 mm): Via [I2C_ROOT_SDA] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(142.8300 mm, 97.6100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.1500 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.3800 mm, 98.1100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.0707 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(142.6800 mm, 97.6100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.1414 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0392 mm)
+    Rule: netclass 'Default'; error
+    @(141.7500 mm, 94.4000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_10 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1000 mm, 97.0500 mm): Track [CTRL_WIPER_10] on B.Cu, length 1.0500 mm
+    @(142.1300 mm, 97.1700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_09 and CTRL_WIPER_16)
+    Local override; error
+    @(141.0200 mm, 96.3500 mm): Track [CTRL_WIPER_09] on In2.Cu, length 1.9799 mm
+    @(142.1300 mm, 97.1700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.2250 mm, 95.4500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0618 mm)
+    Rule: netclass 'Default'; error
+    @(142.2250 mm, 95.4500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_11)
+    Local override; error
+    @(146.7800 mm, 99.1200 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.6000 mm
+    @(147.3000 mm, 99.1400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 3.7000 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_08)
+    Local override; error
+    @(134.3750 mm, 88.6500 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.4243 mm
+    @(136.5800 mm, 90.8600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 4.3134 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(134.6750 mm, 88.9500 mm): Track [CTRL_WIPER_16] on In2.Cu, length 5.6000 mm
+    @(136.5800 mm, 90.8600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 4.3134 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0992 mm)
+    Rule: netclass 'Default'; error
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+    @(147.3500 mm, 99.0900 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0707 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CTRL_WIPER_16)
+    Local override; error
+    @(142.5300 mm, 97.5100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 8.2731 mm
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(147.0300 mm, 99.3200 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.3202 mm
+    @(147.3000 mm, 99.1400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 3.7000 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CTRL_WIPER_16)
+    Local override; error
+    @(143.3300 mm, 98.0600 mm): Track [CTRL_WIPER_08] on In2.Cu, length 0.0500 mm
+    @(144.8800 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.5500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0291 mm)
+    Rule: netclass 'Default'; error
+    @(147.3000 mm, 99.1400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 3.7000 mm
+    @(147.4800 mm, 99.2700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.4528 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_11 and CTRL_WIPER_16)
+    Local override; error
+    @(147.3000 mm, 99.1400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 3.7000 mm
+    @(146.1800 mm, 99.1200 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.5315 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(142.5300 mm, 97.5100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 8.2731 mm
+    @(142.2800 mm, 97.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.1500 mm
+[tracks_crossing]: Tracks crossing
+    Rule: netclass 'Default'; error
+    @(143.4200 mm, 98.4000 mm): Track [CTRL_WIPER_09] on In2.Cu, length 3.1500 mm
+    @(145.4300 mm, 98.7200 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.7778 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0354 mm)
+    Rule: netclass 'Default'; error
+    @(141.4500 mm, 93.7500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.2000 mm, 95.3750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0801 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(142.8008 mm, 97.2308 mm): Via [CODEC3_I2C_SDA] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0276 mm)
+    Rule: netclass 'Default'; error
+    @(142.2250 mm, 95.4250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6500 mm, 94.1500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7500 mm, 94.4000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(142.3500 mm, 95.7000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0750 mm, 95.1250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6500 mm, 94.1750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9000 mm, 94.7000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7500 mm, 94.3750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0281 mm)
+    Rule: netclass 'Default'; error
+    @(141.5500 mm, 93.9250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7250 mm, 94.3250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9000 mm, 94.7250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8500 mm, 94.6250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0750 mm, 95.1000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6250 mm, 94.1250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0500 mm)
+    Rule: netclass 'Default'; error
+    @(142.3250 mm, 95.6500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6000 mm, 94.0750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0587 mm)
+    Rule: netclass 'Default'; error
+    @(141.5250 mm, 93.9000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.2750 mm, 95.5250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9250 mm, 94.8000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.2500 mm, 95.5000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1250 mm, 95.2250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0000 mm, 94.9500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.5000 mm, 93.8500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6250 mm, 94.1000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7000 mm, 94.2750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6000 mm, 94.0500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1750 mm, 95.3500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7000 mm, 94.3000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9750 mm, 94.9000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.6750 mm, 94.2500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_10 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1000 mm, 97.0500 mm): Track [CTRL_WIPER_10] on B.Cu, length 1.0500 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0250 mm)
+    Rule: netclass 'Default'; error
+    @(142.2750 mm, 95.5500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7750 mm, 94.4500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0500 mm)
+    Rule: netclass 'Default'; error
+    @(142.3000 mm, 95.6250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1250 mm, 95.2000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9750 mm, 94.8750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(141.4750 mm, 93.8000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8250 mm, 94.5750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.5500 mm, 93.9750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9500 mm, 94.8250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0835 mm)
+    Rule: netclass 'Default'; error
+    @(142.2500 mm, 95.4750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0500 mm, 95.0750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7250 mm, 94.3500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8000 mm, 94.4750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8750 mm, 94.6750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CTRL_WIPER_10)
+    Local override; error
+    @(142.1300 mm, 97.1700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(142.6500 mm, 97.6000 mm): Track [CTRL_WIPER_10] on B.Cu, length 0.7778 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0912 mm)
+    Rule: netclass 'Default'; error
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(141.4250 mm, 93.7000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0750 mm)
+    Rule: netclass 'Default'; error
+    @(142.3250 mm, 95.6750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8000 mm, 94.5250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0500 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1500 mm, 95.2750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.5750 mm, 94.0000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.5750 mm, 94.0250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8250 mm, 94.5500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0062 mm)
+    Rule: netclass 'Default'; error
+    @(142.2000 mm, 95.4000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0250 mm, 94.9750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9500 mm, 94.8500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.9250 mm, 94.7500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0000 mm, 94.9250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8500 mm, 94.6000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1750 mm, 95.3000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.8750 mm, 94.6500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1000 mm, 95.1500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0587 mm)
+    Rule: netclass 'Default'; error
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(141.4500 mm, 93.7250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(141.7750 mm, 94.4250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CONTROL_3V3 and CTRL_WIPER_16)
+    Local override; error
+    @(142.0500 mm, 95.0250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+    @(142.1500 mm, 95.2500 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+    @(142.0250 mm, 95.0000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0031 mm)
+    Rule: netclass 'Default'; error
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(141.4750 mm, 93.7750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(141.5800 mm, 94.0700 mm): Via [CTRL_WIPER_16] on F.Cu - B.Cu
+    @(141.5000 mm, 93.8250 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+    @(141.6750 mm, 94.2000 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0707 mm)
+    Rule: netclass 'Default'; error
+    @(142.7700 mm, 97.9000 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.5657 mm
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0707 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(142.7200 mm, 97.9000 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.0500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0826 mm)
+    Rule: netclass 'Default'; error
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+    @(141.5250 mm, 93.8750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_16 and CONTROL_3V3)
+    Local override; error
+    @(142.1300 mm, 95.2700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.3200 mm
+    @(142.1000 mm, 95.1750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0250 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0250 mm)
+    Rule: netclass 'Default'; error
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+    @(142.3000 mm, 95.5750 mm): Track [CONTROL_3V3] on B.Cu, length 0.0354 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0851 mm)
+    Rule: netclass 'Default'; error
+    @(141.0200 mm, 96.3500 mm): Track [CTRL_WIPER_09] on In2.Cu, length 1.9799 mm
+    @(142.2800 mm, 97.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.1500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0503 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.2200 mm, 98.3000 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.0707 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0600 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.2700 mm, 98.3500 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.1000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0644 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.3700 mm, 98.3500 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.0707 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0503 mm)
+    Rule: netclass 'Default'; error
+    @(143.3300 mm, 98.1700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 1.4500 mm
+    @(143.1700 mm, 98.3000 mm): Track [CTRL_WIPER_09] on In2.Cu, length 0.0500 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_10 and CTRL_WIPER_16)
+    Local override; error
+    @(142.1000 mm, 96.0000 mm): Via [CTRL_WIPER_10] on F.Cu - B.Cu
+    @(142.1300 mm, 97.1700 mm): Track [CTRL_WIPER_16] on B.Cu, length 1.9000 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0992 mm)
+    Rule: netclass 'Default'; error
+    @(147.5500 mm, 98.8900 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0707 mm
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0638 mm)
+    Rule: netclass 'Default'; error
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+    @(147.5000 mm, 98.9400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0291 mm)
+    Rule: netclass 'Default'; error
+    @(147.4800 mm, 99.2700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 0.4528 mm
+    @(147.3500 mm, 99.0900 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0707 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0638 mm)
+    Rule: netclass 'Default'; error
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+    @(147.5000 mm, 98.9900 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.1414 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0992 mm)
+    Rule: netclass 'Default'; error
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+    @(147.5500 mm, 98.8400 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0500 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0638 mm)
+    Rule: netclass 'Default'; error
+    @(155.6800 mm, 91.0700 mm): Track [CTRL_WIPER_16] on In2.Cu, length 11.5966 mm
+    @(147.4000 mm, 99.0900 mm): Track [CTRL_WIPER_11] on In2.Cu, length 0.0500 mm
+
+** Found 10 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.5000 mm, 89.2750 mm): Track [CTRL_WIPER_13] on In2.Cu, length 1.3435 mm
+    @(160.5000 mm, 83.7800 mm): PTH pad 15 [CTRL_WIPER_13] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 83.7800 mm): PTH pad 16 [CTRL_WIPER_14] of J2
+    @(140.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_14] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.7750 mm, 89.2000 mm): Track [CTRL_WIPER_15] on F.Cu, length 0.6718 mm
+    @(160.5000 mm, 86.3200 mm): PTH pad 17 [CTRL_WIPER_15] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.6250 mm, 88.0750 mm): Track [CTRL_WIPER_02] on F.Cu, length 2.5456 mm
+    @(163.0400 mm, 68.5400 mm): PTH pad 4 [CTRL_WIPER_02] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 71.0800 mm): PTH pad 5 [CTRL_WIPER_03] of J2
+    @(128.7250 mm, 89.7250 mm): Track [CTRL_WIPER_03] on In2.Cu, length 0.4950 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.7550 mm, 90.2750 mm): Track [CTRL_WIPER_04] on F.Cu, length 1.2021 mm
+    @(163.0400 mm, 71.0800 mm): PTH pad 6 [CTRL_WIPER_04] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 73.6200 mm): PTH pad 7 [CTRL_WIPER_05] of J2
+    @(133.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_05] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 73.6200 mm): PTH pad 8 [CTRL_WIPER_06] of J2
+    @(132.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_06] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.0300 mm, 94.0000 mm): Track [CTRL_WIPER_12] on B.Cu, length 0.0354 mm
+    @(163.0400 mm, 81.2400 mm): PTH pad 14 [CTRL_WIPER_12] of J2
+
+** Found 0 Footprint errors **
+
+** End of Report **

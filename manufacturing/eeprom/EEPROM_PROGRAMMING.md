@@ -1,7 +1,7 @@
 # HAT EEPROM programming
 
-`pi-hat-8x2-R3-serial-0001.eep` is the complete 24C32 image for the first R3
-prototype. It identifies product version `0x0003` (PCB R3) and requests the
+`pi-hat-8x2-R4-serial-0001.eep` is the complete 24C32 image for the first R4
+prototype. It identifies product version `0x0004` (PCB R4) and requests the
 installed `pi-hat-8x2.dtbo` overlay by name.
 
 Every additional physical HAT must use a unique RFC 4122 `product_uuid` and a

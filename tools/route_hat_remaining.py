@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Route the last HAT point-to-point nets across F.Cu, In2.Cu, and B.Cu.
+"""Route the last HAT point-to-point nets across all four signal layers.
 
 This is a deterministic grid search around the already-routed board.  It is
 intended to be run once, after the Freerouting session and power/ground finish
@@ -18,7 +18,13 @@ from pathlib import Path
 import pcbnew
 
 
-LAYERS = (pcbnew.F_Cu, pcbnew.In2_Cu, pcbnew.B_Cu)
+LAYERS = (pcbnew.F_Cu, pcbnew.In2_Cu, pcbnew.In3_Cu, pcbnew.B_Cu)
+TRACK_CLEARANCE_MARGIN = 0.22
+VIA_CLEARANCE_MARGIN = 0.30
+VIA_TRANSITION_COST = 12.0
+TRACK_WIDTH = 0.16
+VIA_DIAMETER = 0.35
+VIA_DRILL = 0.15
 ROUTES = {
     "CODEC_3V3_A": ((122.275, 69.525, pcbnew.B_Cu),
                      (124.5, 71.575, pcbnew.F_Cu)),
@@ -88,7 +94,7 @@ def add_track(board, net, layer, start, end):
     track = pcbnew.PCB_TRACK(board)
     track.SetStart(pcbnew.VECTOR2I_MM(*start))
     track.SetEnd(pcbnew.VECTOR2I_MM(*end))
-    track.SetWidth(pcbnew.FromMM(0.16))
+    track.SetWidth(pcbnew.FromMM(TRACK_WIDTH))
     track.SetLayer(layer)
     track.SetNet(board.FindNet(net))
     board.Add(track)
@@ -107,25 +113,58 @@ def add_via(board, net, point):
                 return
     via = pcbnew.PCB_VIA(board)
     via.SetPosition(position)
-    via.SetWidth(pcbnew.FromMM(0.35))
-    via.SetDrill(pcbnew.FromMM(0.15))
+    via.SetWidth(pcbnew.FromMM(VIA_DIAMETER))
+    via.SetDrill(pcbnew.FromMM(VIA_DRILL))
     via.SetLayerPair(pcbnew.F_Cu, pcbnew.B_Cu)
     via.SetNet(board.FindNet(net))
     board.Add(via)
 
 
-def simplify(points):
+def simplify(points, tolerance=0.06):
+    """Collapse collinear and grid-staircase points into stable polylines.
+
+    The A* grid deliberately over-samples a legal path.  Passing hundreds of
+    alternating 0.05 mm steps to Specctra can trigger Freerouting's recursive
+    trace normalizer.  A small Ramer-Douglas-Peucker pass stays inside the
+    router's excess clearance envelope while producing ordinary track runs.
+    """
     result = [points[0]]
     for point in points[1:]:
         if len(result) > 1:
             a, b = result[-2], result[-1]
             cross = ((b[0] - a[0]) * (point[1] - b[1])
                      - (b[1] - a[1]) * (point[0] - b[0]))
-            if abs(cross) < 1e-8:
+            if abs(cross) < 1e-6:
                 result[-1] = point
                 continue
         result.append(point)
-    return result
+    if len(result) <= 2:
+        return result
+
+    def distance(point, start, end):
+        dx = end[0] - start[0]
+        dy = end[1] - start[1]
+        if abs(dx) + abs(dy) < 1e-12:
+            return math.hypot(point[0] - start[0], point[1] - start[1])
+        return abs(
+            dy * point[0] - dx * point[1]
+            + end[0] * start[1] - end[1] * start[0]
+        ) / math.hypot(dx, dy)
+
+    def reduce(segment):
+        if len(segment) <= 2:
+            return segment
+        distances = [
+            distance(point, segment[0], segment[-1])
+            for point in segment[1:-1]
+        ]
+        maximum = max(distances)
+        if maximum <= tolerance:
+            return [segment[0], segment[-1]]
+        split = distances.index(maximum) + 1
+        return reduce(segment[:split + 1])[:-1] + reduce(segment[split:])
+
+    return reduce(result)
 
 
 def route(board, net, start, goal, pad=12.0, step=0.025):
@@ -173,12 +212,18 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
     # retains the verified R2 0.10 mm copper clearance, so a 0.16 mm track
     # needs 0.18 mm around an obstacle shape.  The added vias are 0.35 mm,
     # giving a 0.275 mm obstacle-shape margin for copper clearance.
-    layer_indexes = [make_index(items, 0.30) for items in layer_obstacles]
+    layer_indexes = [
+        make_index(items, max(0.30, TRACK_CLEARANCE_MARGIN + TRACK_WIDTH / 2))
+        for items in layer_obstacles
+    ]
     # Existing drills remain obstacles even on the same net; otherwise two
     # separately routed branches can place nearly co-located vias.
     existing_vias = [item for item in board.GetTracks()
                      if isinstance(item, pcbnew.PCB_VIA)]
-    via_index = make_index(obstacles + existing_vias, 0.48)
+    via_index = make_index(
+        obstacles + existing_vias,
+        max(0.48, VIA_CLEARANCE_MARGIN + VIA_DIAMETER / 2),
+    )
 
     def nearby(index, point):
         px, py = pcbnew.ToMM(point.x), pcbnew.ToMM(point.y)
@@ -206,7 +251,9 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
                 if isinstance(item, pcbnew.ZONE) and item.GetIsRuleArea():
                     return (item.Outline().Contains(point)
                             or item.HitTest(point, pcbnew.FromMM(0.18)))
-                return item.HitTest(point, pcbnew.FromMM(0.18))
+                return item.HitTest(
+                    point, pcbnew.FromMM(TRACK_CLEARANCE_MARGIN)
+                )
             track_cache[state] = (
                 board_outline.Contains(point)
                 and not any(edge.HitTest(point, pcbnew.FromMM(0.38))
@@ -220,14 +267,21 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
         point_key = state[:2]
         if point_key not in via_cache:
             point = pcbnew.VECTOR2I_MM(*xy(state))
+            def hits_via_item(item):
+                if isinstance(item, pcbnew.ZONE) and item.GetIsRuleArea():
+                    return (item.Outline().Contains(point)
+                            or item.HitTest(
+                                point, pcbnew.FromMM(VIA_CLEARANCE_MARGIN)
+                            ))
+                return item.HitTest(
+                    point, pcbnew.FromMM(VIA_CLEARANCE_MARGIN)
+                )
             via_cache[point_key] = (
                 board_outline.Contains(point)
                 and not any(edge.HitTest(point, pcbnew.FromMM(0.52))
                             for edge in edge_items)
-                and not any(
-                    item.HitTest(point, pcbnew.FromMM(0.28))
-                    for item in nearby(via_index, point)
-                )
+                and not any(hits_via_item(item)
+                            for item in nearby(via_index, point))
             )
         return via_cache[point_key]
 
@@ -279,7 +333,7 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
                 if layer_index == current[2]:
                     continue
                 candidate = (current[0], current[1], layer_index)
-                cost = distance[current] + 12.0
+                cost = distance[current] + VIA_TRANSITION_COST
                 if cost < distance.get(candidate, math.inf):
                     distance[candidate] = cost
                     parent[candidate] = current
@@ -305,9 +359,19 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
             )
             for layer in LAYERS
         }
+        nearest = sorted(
+            (
+                (math.hypot(state[0] - target[0],
+                            state[1] - target[1]) * step,
+                 board.GetLayerName(LAYERS[state[2]]),
+                 *xy(state))
+                for state in distance
+            ),
+            key=lambda item: item[0],
+        )[:8]
         raise RuntimeError(
             f"No route found for {net} after {visited} states; "
-            f"reachable extents {extents}"
+            f"reachable extents {extents}; nearest {nearest}"
         )
 
     states = [reached_target]

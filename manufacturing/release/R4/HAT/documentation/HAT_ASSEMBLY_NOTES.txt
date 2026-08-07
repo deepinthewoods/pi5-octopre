@@ -1,0 +1,9 @@
+Raspberry Pi 5 Pi HAT 8x2 Audio - R4
+JLC placed: 163 (87 top, 76 bottom)
+DNP: C10, C16, C31, C37, C52, C58, C73, C79, J3, J5, J7, R52, R53
+Hand solder / consigned: J1, J2, J8
+Full-THT quote candidates: J1, J2, J8
+No exact frozen catalogue code (customer-fit, consign, or source): none
+Polarized capacitors: C95, C96, C101, C102; positive terminal faces the codec/op-amp as marked.
+Do not accept automated similar-part substitutions. Confirm CPL pin-1/polarity in JLC's assembly preview.
+Inspect U1-U4 QFN exposed-pad solder and all fine-pitch pins by X-ray/AOI. Verify oscillator X1, LDO U5, controller ADCs U6/U7, EEPROM U8, and all polarized capacitors. J1 and J2 use the stocked B-2100S20P-B110 2x10 male header. J4 and J6 are PJ-313D-6A (C95463) headphone and line-output sockets; J5 and J7 are DNP L / R / GND custom-wiring holes. J8 uses the stocked ZHOURI 2.54-2*20 8.5 mm Raspberry Pi socket. J3 is an intentionally unpopulated breakout landing in every assembly variant; fit customer wiring only if needed.

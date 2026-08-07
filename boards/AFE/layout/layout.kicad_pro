@@ -521,6 +521,198 @@
       {
         "netclass": "Analog",
         "pattern": "MONO_PHASE_NODE"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PIP_3V3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH2"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH4"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH5"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH6"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH7_MIC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH8_MIC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC1_PIP"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC2_PIP"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC1_CTIA_RING1_NC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC1_CTIA_TIP_NC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC2_CTIA_RING1_NC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC2_CTIA_TIP_NC"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN1_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_1"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN1_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN2_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_2"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN2_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN3_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_3"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN3_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN4_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_4"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U1_IN4_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN5_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_5"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN5_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN6_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_6"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN6_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN7_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_7"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN7_N"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN8_P"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_8"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "U2_IN8_N"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "AFE_9V_FUSED"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "AFE_9V_RAW"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_1"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_2"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_3"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_4"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_5"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "PICKUP_BREAKOUT_6"
+      },
+      {
+        "netclass": "SensitiveAnalog",
+        "pattern": "MONO_SUM_NODE"
       }
     ]
   },

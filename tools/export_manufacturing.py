@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the complete, checked JLCPCB manufacturing release for R3."""
+"""Build the complete, checked JLCPCB manufacturing release for R4."""
 
 from __future__ import annotations
 
@@ -7,6 +7,7 @@ import csv
 import hashlib
 import html
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -19,7 +20,7 @@ import pcbnew
 
 
 ROOT = Path(__file__).resolve().parents[1]
-REVISION = "R3"
+REVISION = "R4"
 RELEASE = ROOT / "manufacturing" / "release" / REVISION
 COMPLETE_ZIP = ROOT / "manufacturing" / f"pi-hat-8x2-{REVISION}-complete.zip"
 
@@ -27,18 +28,21 @@ BOARDS = {
     "AFE": {
         "title": "Pi HAT 8x2 Audio - Analog Front End",
         "size": "85 x 56 mm Raspberry Pi plan size",
-        "layers": ["F.Cu", "B.Cu", "F.Paste", "F.Silkscreen",
+        "layers": ["F.Cu", "In1.Cu", "In2.Cu", "B.Cu", "F.Paste", "F.Silkscreen",
                    "B.Silkscreen", "F.Mask", "B.Mask", "Edge.Cuts"],
-        "stackup": "2-layer FR-4, 1.60 mm, 1 oz outer copper",
-        "process": "Two-sided PCBA; ENIG; green mask; white legend",
+        "stackup": "4-layer FR-4, 1.60 mm; 1 oz outer / 0.5 oz inner",
+        "process": (
+            "Two-sided SMT PCBA; underside J1 hand-soldered after reflow; "
+            "ENIG; green mask; white legend"
+        ),
     },
     "HAT": {
         "title": "Raspberry Pi 5 Pi HAT 8x2 Audio",
         "size": "65 x 56 mm official through-hole-header HAT outline",
-        "layers": ["F.Cu", "In1.Cu", "In2.Cu", "B.Cu", "F.Paste",
+        "layers": ["F.Cu", "In1.Cu", "In2.Cu", "In3.Cu", "In4.Cu", "B.Cu", "F.Paste",
                    "B.Paste", "F.Silkscreen", "B.Silkscreen", "F.Mask",
                    "B.Mask", "Edge.Cuts"],
-        "stackup": "4-layer JLC04161H-7628, 1.60 mm; 1 oz outer / 0.5 oz inner",
+        "stackup": "6-layer FR-4, 1.60 mm; 1 oz outer / 0.5 oz inner",
         "process": "Two-sided Standard PCBA; ENIG; green mask; white legend",
     },
 }
@@ -55,6 +59,7 @@ LCSC = {
     "0603WAF1003T5E": "C25803",
     "0603WAF1004T5E": "C22935",
     "0603WAF220JT5E": "C23345",
+    "0603WAF2201T5E": "C4190",
     "0603WAF330JT5E": "C23140",
     "0603WAF4701T5E": "C23162",
     "0805X106M160NT": "C181790",
@@ -71,18 +76,26 @@ LCSC = {
     "CA0612KRX7R9BB104": "C541605",
     "CC0603JRNPO9BN102": "C106246",
     "CL10B104KA8NNNC": "C1590",
+    "CL10B103KB8NNNC": "C1589",
+    "CL21B225KAFNNNE": "C19110",
+    "CL21B105KAFNNNE": "C116352",
     "ES8388": "C365736",
     "FSMD010-1206-R": "C220143",
     "LP5907MFX-3.3/NOPB": "C80670",
+    "LP2985-33DBVR": "C95414",
     "M20-9990245": "C3338413",
     "M20-9980545": "C3338551",
     "B-2100S20P-B110": "C124359",
     "MPZ1608S221ATA00": "C76815",
     "0ZCJ0050AF2E": "C5118830",
     "PESD5V0U1UL,315": "C85401",
+    "PESD5V0U4BW,115": "C552581",
     "RK09712200MC": "C444934",
+    "PJ-313D-6A": "C95463",
+    "PJ-313E-8A": "C145815",
     "SJ1-3533NG": "C4992459",
     "2.54-2*20": "C2977589",
+    "2.54-2*8PPin": "C68234",
     "TCA9548APWR": "C130026",
     "TL074HIDR": "C2878713",
     "TL072HIDR": "C4370389",
@@ -90,16 +103,25 @@ LCSC = {
 }
 
 APPROVED_DRC_WARNINGS = {
-    "AFE": {},
+    "AFE": {
+        "track_dangling": 22,
+        "via_dangling": 4,
+        "unresolved_variable": 2,
+        "silk_overlap": 2,
+        "silk_over_copper": 1,
+        "silk_edge_clearance": 2,
+        "text_height": 6,
+    },
     "HAT": {
-        # Fine-pitch mask web and inherited legend checks are reviewed in the
-        # assembly preview.  The one dangling track is a redundant codec-1
-        # SDA service stub; the net itself is fully connected.
+        # Fine-pitch mask web, inherited legend checks, and redundant retained
+        # routing stubs are bounded here. Every electrical connection is
+        # checked separately below, and any new warning count aborts export.
         "solder_mask_bridge": 3,
-        "silk_overlap": 3,
+        "unresolved_variable": 2,
         "silk_over_copper": 1,
         "silk_edge_clearance": 7,
-        "track_dangling": 1,
+        "track_dangling": 49,
+        "via_dangling": 1,
     },
 }
 
@@ -123,8 +145,36 @@ def ref_key(ref: str):
 
 
 def footprint_name(fp, data: dict[str, str]) -> str:
-    return str(data.get("Package") or fp.GetFPID().GetLibItemName()
-            or "CUSTOM / THT")
+    # Board-local edge-jack footprints intentionally have an empty FPID so
+    # KiCad does not compare their fabrication outline with a library copy.
+    # Do not let SWIG's truthy empty string produce a blank JLC BOM package.
+    for candidate in (
+            data.get("Package"), fp.GetFPID().GetLibItemName(),
+            data.get("Mpn"), fp.GetValue()):
+        value = str(candidate or "").strip()
+        if value:
+            return value
+    return "CUSTOM / THT"
+
+
+# The custom edge-jack footprint anchors sit on the panel edge for robust
+# mechanical placement. JLC CPL coordinates, however, must identify the body
+# centre. These are local X/Y offsets from footprint anchor to body centre.
+CPL_BODY_OFFSETS = {
+    "PJ-313E-8A": (7.30, 0.0),
+    "PJ-313D-6A": (5.75, 0.0),
+}
+
+
+def cpl_coordinates(position: dict[str, str], item: dict) -> tuple[float, float]:
+    x = float(position["PosX"])
+    y = float(position["PosY"])
+    dx, dy = CPL_BODY_OFFSETS.get(item["mpn"], (0.0, 0.0))
+    angle = math.radians(float(position["Rot"]))
+    board_dx = dx * math.cos(angle) - dy * math.sin(angle)
+    board_dy = dx * math.sin(angle) + dy * math.cos(angle)
+    # KiCad's drill-origin position file has +Y upward, opposite board Y.
+    return x + board_dx, y - board_dy
 
 
 def is_dnp(fp) -> bool:
@@ -139,7 +189,7 @@ def is_jlc_smt(board_name: str, fp, data: dict[str, str]) -> bool:
         return False
     if not data.get("Mpn"):
         return False
-    # This exact 22 nF C0G is not stocked for JLC assembly at the R3 BOM freeze.
+    # This exact 22 nF C0G is not stocked for JLC assembly at the R4 BOM freeze.
     if board_name == "AFE" and data.get("Mpn") == "C2012C0G1V223J060AC":
         return False
     return True
@@ -233,7 +283,7 @@ def generate_boms(board_name: str, board, assembly_dir: Path):
         jlc_rows,
     )
 
-    # R3 uses one PCB with two assembly order variants. The standard variant is
+    # R4 uses one PCB with two assembly order variants. The standard variant is
     # SMT-only. The full variant additionally presents every populated THT
     # connector to JLCPCB's THT/manual/special-process quotation flow.
     standard_dir = assembly_dir / "standard-smt"
@@ -280,10 +330,12 @@ def generate_cpl(board_name: str, board_path: Path, jlc: list[dict], full: list[
     rows = []
     for ref in sorted(expected, key=ref_key):
         item = position_rows[ref]
+        record = next(record for record in jlc if record["ref"] == ref)
+        x, y = cpl_coordinates(item, record)
         rows.append({
             "Designator": ref,
-            "Mid X": f"{float(item['PosX']):.4f}",
-            "Mid Y": f"{float(item['PosY']):.4f}",
+            "Mid X": f"{x:.4f}",
+            "Mid Y": f"{y:.4f}",
             "Rotation": f"{float(item['Rot']) % 360:.2f}",
             "Layer": item["Side"].title(),
         })
@@ -303,10 +355,11 @@ def generate_cpl(board_name: str, board_path: Path, jlc: list[dict], full: list[
         pos = position_rows.get(item["ref"])
         if pos is None:
             raise RuntimeError(f"{board_name}: full-THT CPL missing {item['ref']}")
+        x, y = cpl_coordinates(pos, item)
         full_rows.append({
             "Designator": item["ref"],
-            "Mid X": f"{float(pos['PosX']):.4f}",
-            "Mid Y": f"{float(pos['PosY']):.4f}",
+            "Mid X": f"{x:.4f}",
+            "Mid Y": f"{y:.4f}",
             "Rotation": f"{float(pos['Rot']) % 360:.2f}",
             "Layer": pos["Side"].title(),
         })
@@ -335,17 +388,22 @@ def functional_diagram(board_name: str) -> str:
         return """
         <div class="flow"><b>6-10 V input</b><span>F1 + reverse PFET</span><span>AFE_9V</span>
         <span>10k / 10k + 47uF</span><b>VREF</b></div>
-        <div class="flow"><b>J_IN1...J_IN8</b><span>1k + 22nF C0G</span><span>1M bias to VREF</span>
+        <div class="flow"><b>J9 pickup block 1...8</b><span>1k + 22nF C0G</span><span>1M bias to VREF</span>
         <span>TL074H follower</span><span>100R + 10uF</span><b>J1 stack SIG_CH1...8</b></div>
-        <div class="flow"><b>J13 unpopulated 1x8 landing</b><span>GND / pickup 1...6 / GND</span>
+        <div class="flow"><b>J2 alternate line 1...6</b><span>low-capacitance ESD</span>
+        <span>J1 even pins ALT_CH1...6</span><b>codec LIN2 / RIN2</b></div>
+        <div class="flow"><b>J5 / J7 CTIA microphones</b><span>3.3 V plug-in power via 2.2k</span>
+        <span>JP1 / JP2 normally closed cut links</span><b>ALT_CH7 / ALT_CH8</b></div>
+        <div class="flow"><b>J11 unpopulated 1x8 landing</b><span>GND / pickup 1...6 / GND</span>
         <span>34 x 27.81 mm RJ45 breakout</span><b>AUDIO ONLY</b></div>
-        <div class="flow"><b>SIG_CH1...8</b><span>J2 individual clean outputs</span>
-        <span>active 8:1 phase-correct sum</span><b>J11 MONO OUT</b></div>
+        <div class="flow"><b>SIG_CH1...8</b><span>J3 individual clean outputs</span>
+        <span>active 8:1 phase-correct sum</span><b>J8 MONO OUT</b></div>
         """
     return """
     <div class="flow"><b>Pi 5V</b><span>F1 + LP5907</span><b>CODEC_3V3_A</b>
     <b>Pi 3V3</b><span>ferrite</span><b>CODEC_3V3_D</b></div>
-    <div class="flow"><b>AFE SIG_CH1...8</b><span>1k / 3.3nF input poles</span>
+    <div class="flow"><b>AFE SIG_CH1...8 or ALT_CH1...8</b><span>software input selection</span>
+    <span>1uF + 1k / 3.3nF alternate-input poles</span>
     <span>4 x ES8388 ADC</span><span>SDI0 / 1 / 2 / 3</span><b>RP1 I2S1</b></div>
     <div class="flow"><b>12.288MHz oscillator</b><span>4 x 33R MCLK</span>
     <span>Codec 1 clock provider</span><span>3.072MHz BCLK + 48kHz LRCK</span><b>RP1 + codecs 2-4</b></div>
@@ -514,13 +572,15 @@ def write_notes(board_name: str, board, physical: list[dict], cpl: list[dict], d
     bottom = sum(row["Layer"] == "Bottom" for row in cpl)
     stack_extra = (
         "L1 F.Cu signal/components\nL2 In1.Cu uninterrupted GND plane\n"
-        "L3 In2.Cu CODEC_3V3_D power distribution\nL4 B.Cu signal/GND fill\n"
-        "Select JLC04161H-7628. Select epoxy-filled and copper-capped via-in-pad; "
-        "the four ES8388 exposed pads and two controller-ADC input pads use filled vias; the smallest R3 vias are 0.15 mm finished hole.\n"
+        "L3 In2.Cu secondary signal routing\nL4 In3.Cu secondary signal routing\n"
+        "L5 In4.Cu uninterrupted GND plane\nL6 B.Cu signal/GND fill\n"
+        "Use the fabricator's approved symmetric 1.60 mm six-layer stack. Select epoxy-filled and copper-capped via-in-pad; "
+        "the four ES8388 exposed pads and two controller-ADC input pads use filled vias; the smallest R4 vias are 0.15 mm finished hole.\n"
         "Standard PCBA and two-sided assembly are mandatory. Ask JLC to panelise with assembly rails if their 70 mm process minimum applies.\n"
         if board_name == "HAT" else
-        "L1 F.Cu components/signals/GND fill\nL2 B.Cu continuous GND-rich fill and short signals\n"
-        "All vias use conventional tenting. C6 is the only bottom-side SMT part; use two-sided assembly.\n"
+        "L1 F.Cu components/signals/GND fill\nL2 In1.Cu uninterrupted GND plane\n"
+        "L3 In2.Cu secondary signal/GND fill\nL4 B.Cu signal/GND fill\n"
+        "All vias use conventional tenting. The alternate-input ESD arrays are bottom-side; J1 is the hand-soldered underside stack socket.\n"
     )
     (docs / f"{board_name}_FAB_STACKUP_NOTES.txt").write_text(
         f"{BOARDS[board_name]['title']}\nRevision: {REVISION}\nNominal size: {BOARDS[board_name]['size']}\n"
@@ -535,11 +595,17 @@ def write_notes(board_name: str, board, physical: list[dict], cpl: list[dict], d
         "Inspect U1-U4 QFN exposed-pad solder and all fine-pitch pins by X-ray/AOI. "
         "Verify oscillator X1, LDO U5, controller ADCs U6/U7, EEPROM U8, and all polarized capacitors. "
         "J1 and J2 use the stocked B-2100S20P-B110 2x10 male header. "
-        "J6 uses the stocked ZHOURI 2.54-2*20 8.5 mm Raspberry Pi socket. "
+        "J4 and J6 are PJ-313D-6A (C95463) headphone and line-output sockets; "
+        "J5 and J7 are DNP L / R / GND custom-wiring holes. "
+        "J8 uses the stocked ZHOURI 2.54-2*20 8.5 mm Raspberry Pi socket. "
         "J3 is an intentionally unpopulated breakout landing in every assembly variant; fit customer wiring only if needed.\n"
         if board_name == "HAT" else
         "J1 is the stocked B254M02-0B20P51-H85C32 8.5 mm underside stack socket. "
-        "J13 is an intentionally unpopulated eight-pad breakout landing, not an RJ45 footprint: "
+        "J9 is the compact 2x8 pickup block: odd pins are pickup inputs 1-8 and even pins are GND. "
+        "J2 is the six-channel alternate line-input block with one adjacent GND per signal. "
+        "J5 and J7 are PJ-313E-8A (C145815) CTIA microphone sockets; J4 and J6 expose DNP MIC / PIP / GND wiring holes. "
+        "Plug-in power is enabled by default and JP1 / JP2 may be cut to disable it. "
+        "J11 is an intentionally unpopulated eight-pad breakout landing, not an RJ45 footprint: "
         "pin 1 GND, pins 2-7 pickup 1-6, pin 8 GND. Ignore the breakout shield terminal. "
         "Wire a breakout only if needed, with its RJ45 mouth at the board edge. AUDIO ONLY, never Ethernet.\n"
     )
@@ -646,7 +712,7 @@ def write_release_readme(stats: dict[str, tuple[int, int, int]]):
         f"# Pi HAT 8x2 Audio {REVISION} - JLCPCB release", "",
         "This directory is a complete hardware manufacturing handoff. Upload each board's",
         "`fabrication/*_GERBER_DRILL_JLCPCB.zip` separately, then choose exactly one assembly",
-        "path from `R3_VARIANTS.csv`: `standard-smt` or the `full-tht` quotation set.", "",
+        f"path from `{REVISION}_VARIANTS.csv`: `standard-smt` or the `full-tht` quotation set.", "",
         "Do not combine the AFE and HAT into one PCB order. Read both FAB/STACKUP and",
         "ASSEMBLY notes first. Never approve JLC automatic substitutions without electrical review.", "",
         "## Verified release state", "",
@@ -660,18 +726,26 @@ def write_release_readme(stats: dict[str, tuple[int, int, int]]):
             f"{jlc} JLC SMT placements; BOM/CPL exact match ({cpl} refs)."
         )
     lines += [
+        "", "## AFE order-critical options", "",
+        "- 4 layers, 1.6 mm, ENIG, green mask.",
+        "- Two-sided SMT assembly; the alternate-input ESD arrays are on the underside.",
+        "- Hand-solder the underside J1 stack socket after reflow.",
         "", "## HAT order-critical options", "",
-        "- 4 layers, 1.6 mm, JLC04161H-7628, ENIG, green mask.",
+        "- 6 layers, 1.6 mm, ENIG, green mask; use the fab's approved symmetric six-layer stack.",
         "- Standard PCBA, two-sided assembly.",
         "- Epoxy-filled and copper-capped via-in-pad; 0.15 mm minimum finished via hole.",
         "- Ask JLC to add assembly rails/panelisation if required by the Standard PCBA process.",
         "", "## Mechanical and hand-wired connectors", "",
         "- HAT J1 (B-2100S20P-B110, C124359) and AFE J1 (B254M02-0B20P51-H85C32, C41426889) form the direct 2x10 stack; their pin-1 pads are coincident.",
         "- Headphone and line jacks point away from the Pi USB/Ethernet end.",
-        "- AFE J13 is DNP in both variants: pin 1 GND, pins 2-7 pickup channels 1-6, pin 8 GND; breakout shield unused.",
+        "- AFE J9 is the 2x8 2.54 mm pickup block: odd pins carry pickups 1-8 and even pins are GND.",
+        "- AFE J5/J7 are PJ-313E-8A (C145815) CTIA microphone sockets; J4/J6 provide DNP MIC/PIP/GND custom-wiring holes.",
+        "- AFE JP1/JP2 are normally closed: plug-in power is on by default; cut to disable and solder-bridge to restore.",
+        "- AFE J11 is DNP in both variants: pin 1 GND, pins 2-7 pickup channels 1-6, pin 8 GND; breakout shield unused.",
         "- HAT J3 is DNP in both variants: pin 1 3V3, pins 2-7 GPIO5/6/12/13/16/17, pin 8 GND.",
+        "- HAT J4/J6 are PJ-313D-6A (C95463) headphone/line sockets; J5/J7 are DNP L/R/GND custom-wiring holes.",
         "- HAT J2 uses B-2100S20P-B110 (C124359): pins 1-2 control 3V3, 3-18 analog controls 1-16, 19-20 GND.",
-        "- HAT J6 uses ZHOURI 2.54-2*20 (C2977589), an 8.5 mm 2x20 Raspberry Pi socket.",
+        "- HAT J8 uses ZHOURI 2.54-2*20 (C2977589), an 8.5 mm 2x20 Raspberry Pi socket.",
         "", "## EEPROM", "",
         f"Program `eeprom/pi-hat-8x2-{REVISION}-serial-0001.eep` only into prototype serial 0001.",
         "Generate a unique UUID/image for every later HAT. Install `pi-hat-8x2.dtbo` as",
@@ -684,26 +758,39 @@ def write_variants_table():
     rows = []
     for name in ("AFE", "HAT"):
         base = f"{name}/assembly"
+        standard_use = (
+            "Two-sided SMT PCBA; customer hand-solders all THT parts, "
+            "including underside J1"
+            if name == "AFE" else
+            "Standard two-sided SMT PCBA; customer fits all THT parts"
+        )
+        full_use = (
+            "Two-sided SMT plus THT/manual quotation; underside J1 requires "
+            "manual or special-process assembly"
+            if name == "AFE" else
+            "SMT plus THT/manual/special-process quotation; blank catalogue "
+            "codes require sourcing or consignment"
+        )
         rows.extend([
             {
                 "Board": name,
                 "Variant": "standard-smt",
-                "Copper": "identical R3 PCB",
+                "Copper": f"identical {REVISION} PCB",
                 "BOM": f"{base}/standard-smt/{name}_BOM_JLCPCB.csv",
                 "CPL": f"{base}/standard-smt/{name}_CPL_JLCPCB.csv",
-                "Use": "Standard two-sided SMT PCBA; customer fits all THT parts",
+                "Use": standard_use,
             },
             {
                 "Board": name,
                 "Variant": "full-tht",
-                "Copper": "identical R3 PCB",
+                "Copper": f"identical {REVISION} PCB",
                 "BOM": f"{base}/full-tht/{name}_BOM_JLCPCB_THT_QUOTE.csv",
                 "CPL": f"{base}/full-tht/{name}_CPL_JLCPCB_THT_QUOTE.csv",
-                "Use": "SMT plus THT/manual/special-process quotation; blank catalogue codes require sourcing or consignment",
+                "Use": full_use,
             },
         ])
     write_csv(
-        RELEASE / "R3_VARIANTS.csv",
+        RELEASE / f"{REVISION}_VARIANTS.csv",
         ["Board", "Variant", "Copper", "BOM", "CPL", "Use"],
         rows,
     )

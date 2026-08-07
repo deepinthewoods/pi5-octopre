@@ -1,0 +1,43 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T06:45:24+0100 **
+** Report includes: Errors **
+
+** Found 1 DRC violations **
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1000 mm; actual 0.0550 mm)
+    Rule: netclass 'Default'; error
+    @(133.2300 mm, 87.5100 mm): Track [CTRL_WIPER_08] on In2.Cu, length 1.8500 mm
+    @(132.4000 mm, 87.8000 mm): Via [CTRL_WIPER_06] on F.Cu - B.Cu
+
+** Found 7 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.4500 mm, 90.2250 mm): Track [CTRL_WIPER_13] on In2.Cu, length 5.6500 mm
+    @(160.5000 mm, 83.7800 mm): PTH pad 15 [CTRL_WIPER_13] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 83.7800 mm): PTH pad 16 [CTRL_WIPER_14] of J2
+    @(140.4000 mm, 87.8000 mm): Track [CTRL_WIPER_14] on B.Cu, length 0.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.2500 mm, 89.6750 mm): Track [CTRL_WIPER_15] on F.Cu, length 1.3500 mm
+    @(160.5000 mm, 86.3200 mm): PTH pad 17 [CTRL_WIPER_15] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_16] of C91 on B.Cu
+    @(135.7250 mm, 96.8625 mm): Pad 8 [CTRL_WIPER_16] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 86.3200 mm): PTH pad 18 [CTRL_WIPER_16] of J2
+    @(138.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_16] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.0550 mm, 94.0250 mm): Track [CTRL_WIPER_12] on B.Cu, length 0.0500 mm
+    @(163.0400 mm, 81.2400 mm): PTH pad 14 [CTRL_WIPER_12] of J2
+
+** Found 0 Footprint errors **
+
+** End of Report **

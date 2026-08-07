@@ -1,0 +1,5 @@
+Board,Variant,Copper,BOM,CPL,Use
+AFE,standard-smt,identical R4 PCB,AFE/assembly/standard-smt/AFE_BOM_JLCPCB.csv,AFE/assembly/standard-smt/AFE_CPL_JLCPCB.csv,"Two-sided SMT PCBA; customer hand-solders all THT parts, including underside J1"
+AFE,full-tht,identical R4 PCB,AFE/assembly/full-tht/AFE_BOM_JLCPCB_THT_QUOTE.csv,AFE/assembly/full-tht/AFE_CPL_JLCPCB_THT_QUOTE.csv,Two-sided SMT plus THT/manual quotation; underside J1 requires manual or special-process assembly
+HAT,standard-smt,identical R4 PCB,HAT/assembly/standard-smt/HAT_BOM_JLCPCB.csv,HAT/assembly/standard-smt/HAT_CPL_JLCPCB.csv,Standard two-sided SMT PCBA; customer fits all THT parts
+HAT,full-tht,identical R4 PCB,HAT/assembly/full-tht/HAT_BOM_JLCPCB_THT_QUOTE.csv,HAT/assembly/full-tht/HAT_CPL_JLCPCB_THT_QUOTE.csv,SMT plus THT/manual/special-process quotation; blank catalogue codes require sourcing or consignment

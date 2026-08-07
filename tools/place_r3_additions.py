@@ -162,20 +162,21 @@ def place_afe():
     place(board, paths, "J_CLEAN_OUT", 103.0, 75.0)
     place(board, paths, "J_MONO_OUT", 169.0, 97.0, 90)
 
-    # Mono summing circuitry is low-profile on the underside.  Input resistors
-    # form a straight row to simplify the eight taps from the existing buffer
-    # outputs; gain/phase/output parts remain local to U3.
-    place(board, paths, "U3_MONO_SUM", 112.0, 75.0, 90, "B")
-    place(board, paths, "C7_U3_BYP.C", 116.5, 70.5, 90, "B")
-    for number, x in enumerate((116.0, 121.0, 126.0, 131.0,
-                                136.0, 141.0, 146.0, 151.0), start=1):
-        place(board, paths, f"R_SUM_{number}.R", x,
-              90.0 if number == 8 else 87.0, 0, "B")
-    place(board, paths, "R_SUM_FEEDBACK.R", 108.5, 70.5, 90, "B")
-    place(board, paths, "R_SUM_PHASE_IN.R", 108.5, 75.0, 90, "B")
-    place(board, paths, "R_SUM_PHASE_FB.R", 108.5, 79.5, 90, "B")
-    place(board, paths, "R_MONO_ISO.R", 112.0, 83.5, 90, "B")
-    place(board, paths, "R_MONO_DISCHARGE.R", 169.0, 93.0, 90, "B")
+    # Keep all reflowed AFE parts on top.  The feedback and bypass parts stay
+    # local to U3; the input row occupies the strip vacated by the relocated
+    # output test pads.  J1 remains the sole underside component.
+    place(board, paths, "U3_MONO_SUM", 111.5, 89.0)
+    place(board, paths, "R_SUM_FEEDBACK.R", 109.5, 84.0)
+    place(board, paths, "R_SUM_PHASE_IN.R", 116.5, 82.5)
+    place(board, paths, "C7_U3_BYP.C", 117.0, 86.0, 90)
+    place(board, paths, "R_MONO_ISO.R", 118.0, 89.0, 90)
+    place(board, paths, "R_SUM_PHASE_FB.R", 119.0, 92.0, 90)
+    for number, x in enumerate(
+        (122.0, 126.0, 130.0, 134.0, 138.0, 142.0, 146.0, 150.0),
+        start=1,
+    ):
+        place(board, paths, f"R_SUM_{number}.R", x, 89.0)
+    place(board, paths, "R_MONO_DISCHARGE.R", 175.0, 90.5, 90)
     place(board, paths, "C_MONO_OUT", 179.0, 96.2)
 
     title = board.GetTitleBlock()

@@ -1,8 +1,9 @@
 [board]
-name = "PI_HAT_8X2_AFE_R3"
+name = "PI_HAT_8X2_AFE_R4"
 path = "AFE.zen"
 
 [dependencies]
+"github.com/local/pi-hat/components/Korean_Hroparts_Elec/Audio_Jacks" = "0.1.0"
 "github.com/local/pi-hat/components/Texas_Instruments/TL074HIDR" = "0.1.0"
 "github.com/local/pi-hat/modules" = "0.1.0"
 "github.com/local/pi-hat/symbols" = "0.1.0"

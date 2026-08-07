@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministically place the four-layer audio HAT on official Pi mechanics.
+"""Deterministically place the six-layer audio HAT on official Pi mechanics.
 
 Run this immediately after regenerating the KiCad board from HAT.zen.  The
 script deliberately uses the back side for low-profile codec bulk capacitors
@@ -14,13 +14,16 @@ import pcbnew
 ROOT = Path(__file__).resolve().parents[1]
 BOARD_PATH = ROOT / "boards" / "HAT" / "layout" / "layout.kicad_pcb"
 board = pcbnew.LoadBoard(str(BOARD_PATH))
-board.SetCopperLayerCount(4)
-# Reserve In1 exclusively for the continuous ground plane.  In2 remains a
-# routable power-distribution layer, with ground fill added after routing.
+board.SetCopperLayerCount(6)
+# Two uninterrupted internal ground references surround the two internal
+# signal layers, so every clock/audio route has a nearby solid return plane.
 board.SetLayerType(pcbnew.In1_Cu, pcbnew.LT_POWER)
 board.SetLayerType(pcbnew.In2_Cu, pcbnew.LT_SIGNAL)
+board.SetLayerType(pcbnew.In3_Cu, pcbnew.LT_SIGNAL)
+board.SetLayerType(pcbnew.In4_Cu, pcbnew.LT_POWER)
 footprints = {fp.GetReference(): fp for fp in board.GetFootprints()}
 paths = {}
+placed = set()
 for fp in footprints.values():
     fields = {field.GetName(): field.GetText() for field in fp.GetFields()}
     paths[fields.get("Path", fp.GetReference())] = fp
@@ -51,6 +54,8 @@ def place(item, x, y, rotation=0, side="F"):
     if fp.IsFlipped() != want_back:
         fp.Flip(fp.GetPosition(), False)
         fp.SetOrientationDegrees(rotation)
+    placed.add({field.GetName(): field.GetText()
+                for field in fp.GetFields()}.get("Path", item))
     return fp
 
 
@@ -92,8 +97,8 @@ def add_arc(start, mid, end):
 # Metadata and coordinate system use the official HAT template origin.
 title = board.GetTitleBlock()
 title.SetTitle("Raspberry Pi 5 eight-input / two-output audio HAT")
-title.SetRevision("R2")
-title.SetDate("2026-08-05")
+title.SetRevision("R4")
+title.SetDate("2026-08-06")
 title.SetCompany("Open hardware")
 board.GetDesignSettings().SetAuxOrigin(mm(100.0, 44.0))
 board.GetDesignSettings().SetGridOrigin(mm(100.0, 44.0))
@@ -101,13 +106,13 @@ board.GetDesignSettings().SetGridOrigin(mm(100.0, 44.0))
 # Replace generated geometry with the exact closed Edge.Cuts geometry from
 # KiCad's RaspberryPi-HAT template.  Reconstructing the arcs avoids stale SWIG
 # ownership pointers introduced by duplicating drawings from another board.
+if board.Tracks():
+    raise RuntimeError("place_hat.py requires a fresh unrouted generated layout")
 for drawing in list(board.GetDrawings()):
     if drawing.GetLayer() in (pcbnew.Edge_Cuts, pcbnew.F_SilkS, pcbnew.B_SilkS):
-        board.Remove(drawing)
-if board.GetTracks():
-    raise RuntimeError("place_hat.py requires a fresh unrouted generated layout")
+        board.Delete(drawing)
 for zone in list(board.Zones()):
-    board.Remove(zone)
+    board.Delete(zone)
 
 add_arc((100.5, 63.5), (100.146447, 63.353553), (100.0, 63.0))
 add_arc((162.0, 44.0), (164.12132, 44.87868), (165.0, 47.0))
@@ -148,15 +153,22 @@ def add_routing_keepout(name, layer, points):
     board.Add(zone)
 
 
-# Do not let the autorouter hide In2 tracks through the dense PTH header field.
-add_routing_keepout(
-    "PI_HEADER_IN2_ESCAPE_KEEP_OUT", pcbnew.In2_Cu,
-    ((106.4, 43.65), (158.6, 43.65), (158.6, 51.35), (106.4, 51.35)),
-)
+# Do not let the autorouter hide inner tracks through the dense PTH field.
+for layer, suffix in ((pcbnew.In2_Cu, "IN2"), (pcbnew.In3_Cu, "IN3")):
+    add_routing_keepout(
+        f"PI_HEADER_{suffix}_ESCAPE_KEEP_OUT", layer,
+        ((106.4, 43.65), (158.6, 43.65),
+         (158.6, 51.35), (106.4, 51.35)),
+    )
+    add_routing_keepout(
+        f"FOOTSWITCH_{suffix}_ESCAPE_KEEP_OUT", layer,
+        ((106.0, 96.2), (127.2, 96.2),
+         (127.2, 99.5), (106.0, 99.5)),
+    )
 # Maintain at least 0.35 mm copper clearance around the official cooler-access
 # slot on every routable layer (the router otherwise applies only net clearance).
 for layer, suffix in ((pcbnew.F_Cu, "F"), (pcbnew.In2_Cu, "IN2"),
-                      (pcbnew.B_Cu, "B")):
+                      (pcbnew.In3_Cu, "IN3"), (pcbnew.B_Cu, "B")):
     add_routing_keepout(
         f"COOLER_SLOT_{suffix}_KEEP_OUT", layer,
         ((143.55, 79.55), (146.45, 79.55),
@@ -176,9 +188,11 @@ place("H4", 161.5, 96.5)
 # face the short edge opposite the Pi USB/Ethernet connectors; their bodies
 # occupy the two solid sections above and below the official access notch.
 place("J_AFE", 153.0, 61.0)
-place("J_HEADPHONES", 102.5, 56.0, 90)
-place("J_LINE_OUT", 102.5, 88.0, 90)
-place("RV_HEADPHONE", 136.0, 95.0, 90)
+place("J_HEADPHONES", 100.0, 56.0)
+place("J_HEADPHONES_BREAKOUT", 114.0, 53.5)
+place("J_LINE_OUT", 100.0, 88.0)
+place("J_LINE_OUT_BREAKOUT", 114.0, 82.5)
+place("J_CONTROLS", 160.5, 66.0)
 
 # The footswitch breakout mounts below the HAT and projects beyond the bottom
 # edge, so its RJ45 body is outside both the Pi and the full-size AFE above.
@@ -192,12 +206,13 @@ footswitch.SetFPID(pcbnew.LIB_ID())
 for index, suffix in enumerate(("GPIO5", "GPIO6", "GPIO12", "GPIO13",
                                 "GPIO16", "GPIO17")):
     place(f"R_FOOTSW_{suffix}.R", 109.5 + index * 3.5, 94.0, 0, "B")
+place("R_FOOTSW_GPIO17.R", 126.0, 91.0, 0, "B")
 
 # These three edge-mounted footprints contain library silkscreen/board-edge
 # suggestions that intentionally project beyond the finished board.  Keep the
 # geometry as fabrication reference instead, and treat the placed copies as
 # board-local mechanical footprints so library comparison remains meaningful.
-for mechanical in ("J_HEADPHONES", "J_LINE_OUT", "RV_HEADPHONE"):
+for mechanical in ():
     fp = find(mechanical)
     for graphic in fp.GraphicalItems():
         if graphic.GetLayer() == pcbnew.F_SilkS:
@@ -236,30 +251,51 @@ def place_codec(channel, cx, cy):
         f"C{channel}_ADCVREF_BULK.C": (-3.7, -3.0),
         f"C{channel}_VMID_BULK.C": (0.0, -3.0),
         f"C{channel}_AVDD_BULK.C": (3.7, -3.0),
-        f"C{channel}_LIN1_TWEAK.C": (-5.3, 0.8),
-        f"C{channel}_RIN1_TWEAK.C": (-5.3, -0.8),
-        f"R{channel}_LIN2_DISABLE.R": (5.3, -0.8),
-        f"R{channel}_RIN2_DISABLE.R": (5.3, 0.8),
+        f"R{channel}_LIN2.R": (5.3, -0.8),
+        f"R{channel}_RIN2.R": (5.3, 0.8),
+        f"C{channel}_LIN2_RF.C": (8.8, -0.8),
+        f"C{channel}_RIN2_RF.C": (8.8, 0.8),
     }
     for suffix, (dx, dy) in bottom.items():
         place(f"{prefix}.{suffix}", cx + dx, cy + dy, 0, "B")
 
 
-# Codec #1 is upper-right to keep its DAC outputs beside the output stage.
+# Codec #1 is upper-left so its four raw DAC outputs do not cross the codec
+# field before reaching the output coupling capacitors.
 codec_centers = {
-    1: (137.0, 67.5),
-    2: (120.5, 67.5),
+    1: (120.5, 67.5),
+    2: (137.0, 67.5),
     3: (122.7, 82.5),
     4: (137.0, 82.5),
 }
 for number, center in codec_centers.items():
     place_codec(number, *center)
 
+# Optional LIN1 tuning capacitors are DNP by default.  A compact reverse-side
+# service bank keeps them clear of the fitted input resistors and output jacks.
+for index, path in enumerate(
+    f"CODEC{number}.C{number}_{suffix}_TWEAK.C"
+    for number in range(1, 5) for suffix in ("LIN1", "RIN1")
+):
+    place(path, 107.0 + 4.0 * index, 74.5, side="B")
+
+# The stack-side AC capacitors form an ordered bank beside J_AFE.  The
+# sensitive codec-side resistor/RF-cap nodes stay local underneath each QFN.
+alt_index = 0
+for number in range(1, 5):
+    for suffix in ("LIN2", "RIN2"):
+        place(f"CODEC{number}.C{number}_{suffix}_AC.C",
+              149.0, 61.0 + 2.54 * alt_index)
+        alt_index += 1
+
 # These two R2 escape adjustments are part of the routed placement, not
 # after-the-fact interactive edits.  They open the BCLK path beside codec 1
 # and the via-in-pad VREF approach beside codec 4 respectively.
-place("CODEC1.C1_PVDD_BULK.C", 137.3, 70.5, 0, "B")
+place("CODEC1.C1_PVDD_BULK.C", 120.8, 70.5, 0, "B")
 place("CODEC4.C4_VREF.C", 140.5, 82.5, 90)
+# Keep codec 4's alternate-input shunts clear of the official cooler slot.
+place("CODEC4.C4_LIN2_RF.C", 142.0, 74.5, 0, "B")
+place("CODEC4.C4_RIN2_RF.C", 142.0, 77.5, 0, "B")
 
 # Root control and rail generation occupy the strip below the Pi header.
 place("U_HAT_EEPROM.CAT24C32WI-GT3", 118.5, 54.8)
@@ -283,12 +319,12 @@ for path, x, y, rot in (
 ):
     place(path, x, y, rot)
 
-place("F1_PI5V", 157.5, 52.8)
+place("F1_PI5V", 152.0, 51.5)
 place("U_ANALOG_LDO.LP5907MFX-3_3_NOPB", 159.0, 56.5)
-place("C_LDO_IN_HF.C", 154.3, 55.5, 90)
-place("C_LDO_IN_BULK.C", 155.0, 58.0, 0)
-place("C_LDO_OUT_HF.C", 162.0, 55.2, 90)
-place("C_LDO_OUT_BULK.C", 163.0, 57.8, 0)
+place("C_LDO_IN_HF.C", 156.0, 56.5, 90)
+place("C_LDO_IN_BULK.C", 157.0, 53.8, 0, "B")
+place("C_LDO_OUT_HF.C", 162.0, 56.5, 90)
+place("C_LDO_OUT_BULK.C", 161.0, 53.8, 0, "B")
 place("FB1_DIGITAL.FB", 148.0, 53.0)
 place("C_DIGITAL_HF.C", 148.0, 55.2)
 place("C_DIGITAL_BULK.C", 151.5, 55.2)
@@ -300,12 +336,26 @@ for path, number in (("R_ADC0.R", 1), ("R_ADC1.R", 2),
     place(path, cx + 5.8, cy + 5.8, 90, "B")
 place("R_BCLK_SRC.R", 133.5, 73.6)
 place("R_LRCK_SRC.R", 136.7, 73.6)
-place("R_DAC0.R", 139.9, 73.6)
+place("R_DAC0.R", 156.6, 50.3)
+
+# Test access is deliberately at the source-side damping parts.  These pads
+# no longer create 25-50 mm unterminated clock stubs across the codec field.
+place("TP_MCLK.TP", 136.5, 60.5)
+place("TP_BCLK.TP", 133.5, 76.5)
+place("TP_LRCK.TP", 136.7, 76.5)
 
 # Branch pull-ups are low-profile bottom parts directly under each codec.
 for number, (cx, cy) in codec_centers.items():
     place(f"R_I2C{number - 1}_SCL.R", cx - 1.7, cy + 5.5, 0, "B")
     place(f"R_I2C{number - 1}_SDA.R", cx + 1.7, cy + 5.5, 0, "B")
+place("R_I2C2_SCL.R", 148.0, 91.0)
+place("R_I2C2_SDA.R", 152.0, 91.0)
+place("R_I2C3_SCL.R", 151.0, 88.0, 0, "B")
+place("R_I2C3_SDA.R", 155.0, 88.0, 0, "B")
+place("R_ADC0.R", 127.0, 71.0, 90, "B")
+place("R_ADC1.R", 145.5, 71.0, 90, "B")
+place("R_ADC2.R", 125.3, 88.0, 90, "B")
+place("R_ADC3.R", 147.0, 84.0, 90)
 
 # Codec #1 output coupling.  The headphone capacitors stand vertically in the
 # left access strip between the two jacks.  Large electrolytics stay on top for
@@ -331,35 +381,54 @@ for path, x, y in (
 test_positions = {
     "TP_3V3_A.TP": (109.5, 95.5, "F"),
     "TP_3V3_D.TP": (113.0, 94.5, "F"),
-    "TP_GND.TP": (129.5, 97.0, "F"),
+    "TP_GND.TP": (148.0, 88.0, "F"),
     "TP_ADC0.TP": (115.5, 75.5, "F"),
     "TP_ADC1.TP": (120.0, 75.5, "F"),
     "TP_ADC2.TP": (124.5, 75.5, "F"),
     "TP_ADC3.TP": (129.0, 75.5, "F"),
-    "TP_BCLK.TP": (148.5, 97.5, "F"),
-    "TP_LRCK.TP": (152.5, 97.5, "F"),
-    "TP_MCLK.TP": (156.5, 97.5, "F"),
-    "TP_I2C_SDA.TP": (148.5, 88.5, "B"),
-    "TP_I2C_SCL.TP": (152.5, 88.5, "B"),
-    "TP_I2C0_SDA.TP": (148.5, 92.0, "B"),
-    "TP_I2C0_SCL.TP": (152.5, 92.0, "B"),
+    "TP_I2C_SDA.TP": (148.0, 97.5, "F"),
+    "TP_I2C_SCL.TP": (151.0, 97.5, "F"),
+    "TP_I2C0_SDA.TP": (154.0, 97.5, "F"),
+    "TP_I2C0_SCL.TP": (157.0, 97.5, "F"),
 }
 for path, (x, y, side) in test_positions.items():
     place(path, x, y, 0, side)
 
-place("FID1", 163.0, 89.0)
-place("FID2", 149.0, 59.0)
-place("FID3", 163.0, 92.0, 0, "B")
+# The two controller ADCs and their input arrays sit together, but safely
+# inboard of H4; their 100 nF bypass capacitors are adjacent to the supply
+# pins.  This replaces the previous accidental placement against the screw.
+place("FB2_CONTROLS.FB", 147.5, 91.0, 90, "B")
+place("C_CONTROL_BULK.C", 147.5, 97.0, 90, "B")
+place("U_CONTROL_ADC1", 131.0, 94.0, 90, "B")
+place("C_ADC1_BYP.C", 131.0, 98.0)
+place("U_CONTROL_ADC2", 138.0, 94.0, 90, "B")
+place("C_ADC2_BYP.C", 138.0, 98.0)
+place("C_CTRL_1_4_FILTER_ARRAY", 128.0, 88.5, 90, "B")
+place("C_CTRL_5_8_FILTER_ARRAY", 132.0, 88.5, 90, "B")
+place("C_CTRL_9_12_FILTER_ARRAY", 136.0, 88.5, 90, "B")
+place("C_CTRL_13_16_FILTER_ARRAY", 140.0, 88.5, 90, "B")
+
+# A separate ferrite branch prevents codec-1 headphone output current from
+# modulating the shared codec analog rail.
+place("FB_HEADPHONE.FB", 111.0, 70.5, 90, "B")
+
+place("FID1", 143.0, 59.0)
+place("FID2", 145.0, 50.5)
+place("FID3", 143.0, 59.0, 0, "B")
 
 # Identification and mandatory user-facing labels.
-add_text("AFE STACK", 163.0, 72.5, 0.8, 90)
+add_text("AFE STACK", 158.0, 72.5, 0.8, 90)
 add_text("HEADPHONES", 105.5, 61.0, 0.8, justify="left")
 add_text("LINE OUT", 105.5, 82.0, 0.8, justify="left")
 add_text("GPIO PIN 1", 108.5, 51.0, 0.8)
 add_text("FOOTSW: 3V3  6xGPIO  GND", 118.0, 99.0, 0.8,
          layer=pcbnew.Dwgs_User)
-add_text("PI HAT 8x2 AUDIO - R2", 145.0, 54.0, 0.8,
+add_text("PI HAT 8x2 AUDIO - R4", 145.0, 54.0, 0.8,
          layer=pcbnew.B_SilkS)
 
+missing = sorted(set(paths) - placed)
+if missing:
+    raise RuntimeError("unplaced footprints: " + ", ".join(missing))
+
 pcbnew.SaveBoard(str(BOARD_PATH), board)
-print(f"Placed {len(footprints)} HAT footprints on official four-layer mechanics")
+print(f"Placed {len(footprints)} HAT footprints on official six-layer mechanics")

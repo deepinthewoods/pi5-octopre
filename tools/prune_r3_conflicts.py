@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COPPER_CONFLICTS = {
     "clearance", "shorting_items", "hole_clearance", "solder_mask_bridge",
     "tracks_crossing", "hole_to_hole", "holes_co_located",
+    "copper_edge_clearance",
 }
 
 

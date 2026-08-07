@@ -282,20 +282,20 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.16,
+        "track_width": 0.12,
         "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
         "clearance": 0.2,
-        "diff_pair_gap": 0.127,
-        "diff_pair_width": 0.1334,
+        "diff_pair_gap": 0.2286,
+        "diff_pair_width": 0.127,
         "name": "100Ohm Diff",
         "pcb_color": "rgb(194, 194, 0)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1334
+        "track_width": 0.127
       },
       {
         "clearance": 0.2,
@@ -303,27 +303,27 @@
         "pcb_color": "rgb(0, 0, 194)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2908
+        "track_width": 0.1461
       },
       {
         "clearance": 0.2,
         "diff_pair_gap": 0.127,
-        "diff_pair_width": 0.2235,
+        "diff_pair_width": 0.141,
         "name": "85Ohm Diff",
         "pcb_color": "rgb(194, 0, 194)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2235
+        "track_width": 0.141
       },
       {
         "clearance": 0.2,
-        "diff_pair_gap": 0.127,
-        "diff_pair_width": 0.1867,
+        "diff_pair_gap": 0.1524,
+        "diff_pair_width": 0.1359,
         "name": "90Ohm Diff",
         "pcb_color": "rgb(0, 194, 0)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1867
+        "track_width": 0.1359
       }
     ],
     "meta": {
@@ -331,7 +331,436 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "CODEC_3V3_A"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "CODEC_3V3_D"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "CODEC_3V3_HP"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_LIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_LIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_LIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_RIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH2"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_RIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1.CODEC1_RIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH2"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD0_CODEC"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "BCLK_CODEC1_SOURCE"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1_LOUT1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1_LOUT2"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1_ROUT1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC1_ROUT2"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "DAC_SD_CODEC1"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "LRCK_CODEC1_SOURCE"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "MCLK_CODEC1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_LIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_LIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_LIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_RIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH4"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_RIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2.CODEC2_RIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH4"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD1_CODEC"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "BCLK"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2_LOUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2_LOUT2_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2_ROUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC2_ROUT2_UNUSED"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "LRCK"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "MCLK_CODEC2"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_LIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH5"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_LIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_LIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_RIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH6"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_RIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3.CODEC3_RIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH5"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH6"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD2_CODEC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3_LOUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3_LOUT2_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3_ROUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC3_ROUT2_UNUSED"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "MCLK_CODEC3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_LIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH7"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_LIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_LIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_RIN1_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "ALT_CH8"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_RIN2_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4.CODEC4_RIN2_FILTERED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH7"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "SIG_CH8"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD3_CODEC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4_LOUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4_LOUT2_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4_ROUT1_UNUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CODEC4_ROUT2_UNUSED"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "MCLK_CODEC4"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "CONTROL_3V3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_13"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_14"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_15"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_16"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_01"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_02"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_03"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_04"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_05"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_06"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_07"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_08"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_09"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_10"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_11"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "CTRL_WIPER_12"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PI_3V3"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "HP_L_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "HP_R_AC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PI_5V_FUSED"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "LINE_L_AC"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "LINE_R_AC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PI_5V"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "HEADPHONE_LEFT"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "HEADPHONE_RIGHT"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "LINE_LEFT"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "LINE_RIGHT"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD0"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD1"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD2"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "ADC_SD3"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "DAC_SD_PI"
+      },
+      {
+        "netclass": "DigitalClock",
+        "pattern": "MCLK_12M288_RAW"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

@@ -5,6 +5,7 @@ Capacitor = Module("@stdlib/generics/Capacitor.zen")
 ES8388 = Module("../components/Everest/ES8388/ES8388.zen")
 
 VDDA = io("VDDA", Net)
+VDDH = io("VDDH", Net)
 VDDD = io("VDDD", Net)
 GND = io("GND", Net)
 MCLK = io("MCLK", Net)
@@ -16,6 +17,8 @@ I2C_SCL = io("I2C_SCL", Net)
 I2C_SDA = io("I2C_SDA", Net)
 SIG_L = io("SIG_L", Net)
 SIG_R = io("SIG_R", Net)
+ALT_L = io("ALT_L", Net)
+ALT_R = io("ALT_R", Net)
 LOUT1 = io("LOUT1", Net)
 ROUT1 = io("ROUT1", Net)
 LOUT2 = io("LOUT2", Net)
@@ -25,8 +28,10 @@ channel = config("channel", int)
 
 lin1 = Net("CODEC{}_LIN1_FILTERED".format(channel))
 rin1 = Net("CODEC{}_RIN1_FILTERED".format(channel))
-lin2 = Net("CODEC{}_LIN2_DISABLED".format(channel))
-rin2 = Net("CODEC{}_RIN2_DISABLED".format(channel))
+lin2_ac = Net("CODEC{}_LIN2_AC".format(channel))
+rin2_ac = Net("CODEC{}_RIN2_AC".format(channel))
+lin2 = Net("CODEC{}_LIN2_FILTERED".format(channel))
+rin2 = Net("CODEC{}_RIN2_FILTERED".format(channel))
 vref = Net("CODEC{}_VREF".format(channel))
 adcvref = Net("CODEC{}_ADCVREF".format(channel))
 vmid = Net("CODEC{}_VMID".format(channel))
@@ -50,7 +55,7 @@ ES8388(
     HPGND=GND,
     ROUT2=ROUT2,
     LOUT2=LOUT2,
-    HPVDD=VDDA,
+    HPVDD=VDDH,
     AVDD=VDDA,
     AGND=GND,
     ADCVREF=adcvref,
@@ -75,8 +80,8 @@ Capacitor(name="C{}_PVDD_HF".format(channel), value="100nF", voltage="16V", diel
 Capacitor(name="C{}_PVDD_BULK".format(channel), value="10uF", voltage="16V", dielectric="X5R", package="0805", P1=VDDA, P2=GND, mpn="0805X106M160NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C181790"})
 Capacitor(name="C{}_AVDD_HF".format(channel), value="100nF", voltage="16V", dielectric="X7R", package="0603", P1=VDDA, P2=GND, mpn="CL10B104KA8NNNC", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C1590"})
 Capacitor(name="C{}_AVDD_BULK".format(channel), value="10uF", voltage="16V", dielectric="X5R", package="0805", P1=VDDA, P2=GND, mpn="0805X106M160NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C181790"})
-Capacitor(name="C{}_HPVDD_HF".format(channel), value="100nF", voltage="16V", dielectric="X7R", package="0603", P1=VDDA, P2=GND, mpn="CL10B104KA8NNNC", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C1590"})
-Capacitor(name="C{}_HPVDD_BULK".format(channel), value="10uF", voltage="16V", dielectric="X5R", package="0805", P1=VDDA, P2=GND, mpn="0805X106M160NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C181790"})
+Capacitor(name="C{}_HPVDD_HF".format(channel), value="100nF", voltage="16V", dielectric="X7R", package="0603", P1=VDDH, P2=GND, mpn="CL10B104KA8NNNC", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C1590"})
+Capacitor(name="C{}_HPVDD_BULK".format(channel), value="10uF", voltage="16V", dielectric="X5R", package="0805", P1=VDDH, P2=GND, mpn="0805X106M160NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C181790"})
 
 # Reference/VMID bypassing follows the ES8388 typical application circuit.
 Capacitor(name="C{}_VREF".format(channel), value="10uF", voltage="16V", dielectric="X5R", package="0805", P1=vref, P2=GND, mpn="0805X106M160NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C181790"})
@@ -86,7 +91,10 @@ Capacitor(name="C{}_VMID_BULK".format(channel), value="10uF", voltage="16V", die
 Capacitor(name="C{}_VMID_HF".format(channel), value="100nF", voltage="16V", dielectric="X7R", package="0603", P1=vmid, P2=GND, mpn="CL10B104KA8NNNC", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C1590"})
 
 # AFE cable inputs: 1k series at the connector/codec boundary and a C0G-only
-# RF shunt at the codec pin. DNP 1nF footprints allow bench EMC tuning.
+# RF shunt at the codec pin. DNP 1nF footprints allow bench EMC tuning. The
+# alternate inputs are AC-coupled here so the same AFE header can accept line
+# sources or plug-in-power electret microphones without carrying DC into the
+# codec's internally biased input pins.
 Resistor(name="R{}_LIN1".format(channel), value="1k", package="0603", P1=SIG_L, P2=lin1, mpn="0603WAF1001T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C21190"})
 Resistor(name="R{}_RIN1".format(channel), value="1k", package="0603", P1=SIG_R, P2=rin1, mpn="0603WAF1001T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C21190"})
 Capacitor(name="C{}_LIN1_RF".format(channel), value="3.3nF", voltage="50V", dielectric="C0G", package="0603", P1=lin1, P2=GND, mpn="0603CG332J500NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C190576"})
@@ -94,5 +102,9 @@ Capacitor(name="C{}_RIN1_RF".format(channel), value="3.3nF", voltage="50V", diel
 Capacitor(name="C{}_LIN1_TWEAK".format(channel), value="1nF", voltage="50V", dielectric="C0G", package="0603", P1=lin1, P2=GND, mpn="CC0603JRNPO9BN102", manufacturer="Yageo", dnp=True, properties={"LCSC Part": "C106246"})
 Capacitor(name="C{}_RIN1_TWEAK".format(channel), value="1nF", voltage="50V", dielectric="C0G", package="0603", P1=rin1, P2=GND, mpn="CC0603JRNPO9BN102", manufacturer="Yageo", dnp=True, properties={"LCSC Part": "C106246"})
 
-Resistor(name="R{}_LIN2_DISABLE".format(channel), value="100k", package="0603", P1=lin2, P2=GND, mpn="0603WAF1003T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C25803"})
-Resistor(name="R{}_RIN2_DISABLE".format(channel), value="100k", package="0603", P1=rin2, P2=GND, mpn="0603WAF1003T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C25803"})
+Capacitor(name="C{}_LIN2_AC".format(channel), value="1uF", voltage="25V", dielectric="X7R", package="0805", P1=ALT_L, P2=lin2_ac, mpn="CL21B105KAFNNNE", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C28323", "Function": "alternate-input DC blocking"})
+Capacitor(name="C{}_RIN2_AC".format(channel), value="1uF", voltage="25V", dielectric="X7R", package="0805", P1=ALT_R, P2=rin2_ac, mpn="CL21B105KAFNNNE", manufacturer="Samsung Electro-Mechanics", properties={"LCSC Part": "C28323", "Function": "alternate-input DC blocking"})
+Resistor(name="R{}_LIN2".format(channel), value="1k", package="0603", P1=lin2_ac, P2=lin2, mpn="0603WAF1001T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C21190"})
+Resistor(name="R{}_RIN2".format(channel), value="1k", package="0603", P1=rin2_ac, P2=rin2, mpn="0603WAF1001T5E", manufacturer="UNI-ROYAL (Uniroyal Elec)", properties={"LCSC Part": "C21190"})
+Capacitor(name="C{}_LIN2_RF".format(channel), value="3.3nF", voltage="50V", dielectric="C0G", package="0603", P1=lin2, P2=GND, mpn="0603CG332J500NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C190576"})
+Capacitor(name="C{}_RIN2_RF".format(channel), value="3.3nF", voltage="50V", dielectric="C0G", package="0603", P1=rin2, P2=GND, mpn="0603CG332J500NT", manufacturer="FH (Guangdong Fenghua Advanced Tech)", properties={"LCSC Part": "C190576"})

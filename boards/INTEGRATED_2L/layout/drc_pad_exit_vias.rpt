@@ -1,0 +1,379 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T09:06:23+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 35 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0593 mm)
+    Local override; error
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+    @(184.0500 mm, 143.9300 mm): Track [LRCK] on F.Cu, length 0.4942 mm
+[shorting_items]: Items shorting two nets (nets GND and PI_5V)
+    Local override; error
+    @(146.7000 mm, 130.1600 mm): Via [GND] on F.Cu - B.Cu
+    @(146.5639 mm, 149.0117 mm): Track [PI_5V] on B.Cu, length 22.7258 mm
+[shorting_items]: Items shorting two nets (nets GND and CODEC4.CODEC4_ADCVREF)
+    Local override; error
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+    @(196.8858 mm, 139.3804 mm): Via [CODEC4.CODEC4_ADCVREF] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(146.5639 mm, 149.0117 mm): Track [PI_5V] on B.Cu, length 22.7258 mm
+    @(146.7000 mm, 130.1600 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1843 mm)
+    Rule: board setup constraints hole; error
+    @(184.0500 mm, 143.9300 mm): Track [LRCK] on F.Cu, length 0.4942 mm
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets MCLK_CODEC3 and GND)
+    Local override; error
+    @(194.4474 mm, 131.9983 mm): Track [MCLK_CODEC3] on B.Cu, length 6.0285 mm
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0792 mm)
+    Rule: board setup constraints hole; error
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+    @(196.8858 mm, 139.3804 mm): Via [CODEC4.CODEC4_ADCVREF] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GND and CODEC4.CODEC4_ADCVREF)
+    Local override; error
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+    @(196.8858 mm, 139.3804 mm): Via [CODEC4.CODEC4_ADCVREF] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0279 mm)
+    Rule: board setup constraints hole; error
+    @(194.4474 mm, 131.9983 mm): Track [MCLK_CODEC3] on B.Cu, length 6.0285 mm
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0731 mm)
+    Local override; error
+    @(203.5556 mm, 156.9008 mm): Via [GND] on F.Cu - B.Cu
+    @(203.1975 mm, 180.9377 mm): Track [ALT_CH7_MIC] on B.Cu, length 30.2685 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0792 mm)
+    Rule: board setup constraints hole; error
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+    @(196.8858 mm, 139.3804 mm): Via [CODEC4.CODEC4_ADCVREF] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1981 mm)
+    Rule: board setup constraints hole; error
+    @(203.1975 mm, 180.9377 mm): Track [ALT_CH7_MIC] on B.Cu, length 30.2685 mm
+    @(203.5556 mm, 156.9008 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0197 mm)
+    Local override; error
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+    @(197.3047 mm, 137.7276 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on B.Cu, length 5.6058 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1447 mm)
+    Rule: board setup constraints hole; error
+    @(197.3047 mm, 137.7276 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on B.Cu, length 5.6058 mm
+    @(197.0000 mm, 139.8200 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GND and ALT_CH2)
+    Local override; error
+    @(203.5556 mm, 156.9008 mm): Via [GND] on F.Cu - B.Cu
+    @(203.6393 mm, 158.8776 mm): Track [ALT_CH2] on B.Cu, length 8.3366 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(203.6393 mm, 158.8776 mm): Track [ALT_CH2] on B.Cu, length 8.3366 mm
+    @(203.5556 mm, 156.9008 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GND and LINE_LEFT)
+    Local override; error
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+    @(194.3555 mm, 131.7766 mm): Track [LINE_LEFT] on B.Cu, length 5.8449 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(194.3555 mm, 131.7766 mm): Track [LINE_LEFT] on B.Cu, length 5.8449 mm
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0045 mm)
+    Local override; error
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+    @(184.0500 mm, 143.9300 mm): Pad 7 [LRCK] of U7 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1295 mm)
+    Rule: board setup constraints hole; error
+    @(184.0500 mm, 143.9300 mm): Pad 7 [LRCK] of U7 on F.Cu
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GND and PI_GPIO12)
+    Local override; error
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+    @(183.6561 mm, 150.1364 mm): Track [PI_GPIO12] on B.Cu, length 30.0112 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)
+    Rule: board setup constraints hole; error
+    @(183.6561 mm, 150.1364 mm): Track [PI_GPIO12] on B.Cu, length 30.0112 mm
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets PI_GPIO13 and GND)
+    Local override; error
+    @(183.8778 mm, 149.9541 mm): Track [PI_GPIO13] on B.Cu, length 31.0361 mm
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets GND and PI_GPIO12)
+    Local override; error
+    @(183.4750 mm, 130.3000 mm): Via [GND] on F.Cu - B.Cu
+    @(183.6561 mm, 150.1364 mm): Track [PI_GPIO12] on B.Cu, length 30.0112 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0121 mm)
+    Rule: board setup constraints hole; error
+    @(183.8778 mm, 149.9541 mm): Track [PI_GPIO13] on B.Cu, length 31.0361 mm
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and GND)
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.0250 mm, 137.8000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0211 mm)
+    Rule: board setup constraints hole; error
+    @(183.6561 mm, 150.1364 mm): Track [PI_GPIO12] on B.Cu, length 30.0112 mm
+    @(183.4750 mm, 130.3000 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and GND)
+    Local override; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0018 mm)
+    Rule: board setup constraints hole; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.0250 mm, 137.8000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0956 mm)
+    Rule: board setup constraints hole; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(197.0000 mm, 129.1800 mm): Via [GND] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_LIN2_FILTERED and GND)
+    Local override; error
+    @(183.1973 mm, 131.4198 mm): Track [CODEC1.CODEC1_LIN2_FILTERED] on B.Cu, length 2.4377 mm
+    @(183.4750 mm, 130.3000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1177 mm)
+    Rule: board setup constraints hole; error
+    @(183.1973 mm, 131.4198 mm): Track [CODEC1.CODEC1_LIN2_FILTERED] on B.Cu, length 2.4377 mm
+    @(183.4750 mm, 130.3000 mm): Via [GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1295 mm)
+    Rule: board setup constraints hole; error
+    @(184.0500 mm, 143.9300 mm): Pad 7 [LRCK] of U7 on F.Cu
+    @(183.7057 mm, 144.1566 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1158 mm)
+    Rule: board setup constraints; warning
+    @(194.9990 mm, 153.9887 mm): Via [GND] on F.Cu - B.Cu
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1158 mm)
+    Rule: board setup constraints; warning
+    @(194.9990 mm, 153.9887 mm): Via [GND] on F.Cu - B.Cu
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+
+** Found 57 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only OR BSD-2-Clause
-// Raspberry Pi 5 Pi HAT 8x2 Audio R3 hardware description.
+// Raspberry Pi 5 Pi HAT 8x2 Audio R4 hardware description.
 /dts-v1/;
 /plugin/;
 

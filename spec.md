@@ -1,6 +1,6 @@
 # Raspberry Pi 5 8-Channel Guitar Preamp HAT — Definitive Specification
 
-**Version 1.2 / PCB R3 — 6 August 2026**
+**Version 1.3 / PCB R4 — 6 August 2026**
 
 **Status:** Design specification for schematic capture, PCB layout, firmware, Linux integration, and prototype acceptance.
 
@@ -21,7 +21,7 @@ The product is an eight-input, two-output Raspberry Pi sound card for independen
 1. **AFE board** — eight high-impedance, unity-gain pickup buffers powered by an external nominal 9 V source.
 2. **HAT board** — four ES8388 stereo codecs, Raspberry Pi 5 interface, clocking, control, stereo headphone output, and stereo line output.
 
-The Raspberry Pi performs all DSP. There are no ESP32 processors, slave processor sockets, routing multiplexers, battery charger, active footswitch electronics, or board-level synthesizer functions. R3 adds passive per-channel clean outputs, an active phase-correct mono sum on the AFE, six protected footswitch GPIOs, and 16 firmware control inputs.
+The Raspberry Pi performs all DSP. There are no ESP32 processors, slave processor sockets, routing multiplexers, battery charger, active footswitch electronics, or board-level synthesizer functions. R3 added passive per-channel clean outputs, an active phase-correct mono sum on the AFE, six protected footswitch GPIOs, and 16 firmware control inputs. R4 adds eight software-selectable alternate codec inputs: six mono line-input breakouts and two mono plug-in-power microphone breakouts.
 
 ### 1.1 Required operating modes
 
@@ -89,8 +89,8 @@ ES8388 #1 DAC -> headphone output + line output
 
 | Board | Layers | Target outline | Primary components | Power source |
 |---|---:|---:|---|---|
-| AFE | 2 | Raspberry Pi plan size, 85 × 56 mm | 2 × TL074H quad op-amp | External 6–10 V nominal-9-V source |
-| HAT | 4 | Standard HAT, 65 × 56 mm | 4 × ES8388, I2C mux, oscillator, LDO, EEPROM | Raspberry Pi header only |
+| AFE | 4 | Raspberry Pi plan size, 85 × 56 mm | 2 × TL074H quad op-amp | External 6–10 V nominal-9-V source |
+| HAT | 6 | Standard HAT, 65 × 56 mm | 4 × ES8388, I2C mux, oscillator, LDO, EEPROM | Raspberry Pi header only |
 
 The AFE and HAT must share signal ground through the inter-board cable. No positive supply rail crosses between the boards.
 
@@ -185,17 +185,24 @@ Both boards use one ground net. The design must not reproduce the old split AGND
 
 ### 4.1 Input connectors
 
-The AFE provides eight identical 2.54 mm two-pin headers:
+The AFE provides one compact 2 x 8, 2.54 mm pickup-input block (`J9`):
 
-| Reference | Pin 1 | Pin 2 |
-|---|---|---|
-| J_IN1 through J_IN8 | Pickup signal | Ground |
+| Odd pin | Net | Even pin | Net |
+|---:|---|---:|---|
+| 1 | Pickup 1 | 2 | Ground |
+| 3 | Pickup 2 | 4 | Ground |
+| 5 | Pickup 3 | 6 | Ground |
+| 7 | Pickup 4 | 8 | Ground |
+| 9 | Pickup 5 | 10 | Ground |
+| 11 | Pickup 6 | 12 | Ground |
+| 13 | Pickup 7 | 14 | Ground |
+| 15 | Pickup 8 | 16 | Ground |
 
-Pin 1 must be square on the footprint. Silkscreen must show the channel number and ground position.
+Pin 1 must be square on the footprint. Silkscreen must show channel order and the ground column.
 
 ### 4.2 Optional six-channel RJ45 pickup breakout
 
-The AFE has no onboard RJ45 footprint. `J_RJ45_BREAKOUT` (generated reference `J13`) is a single-row, 2.54 mm, eight-pad landing for a separate 34.00 × 27.81 mm RJ45 breakout. It is deliberately DNP in every assembly variant: no socket or header is fitted. If used, customer wiring connects the breakout above the AFE with its jack mouth flush with the AFE edge; its ninth shield terminal is ignored and is not connected to the AFE.
+The AFE has no onboard RJ45 footprint. `J_RJ45_BREAKOUT` (generated reference `J11`) is a single-row, 2.54 mm, eight-pad landing for a separate 34.00 × 27.81 mm RJ45 breakout. It is deliberately DNP in every assembly variant: no socket or header is fitted. If used, customer wiring connects the breakout above the AFE with its jack mouth flush with the AFE edge; its ninth shield terminal is ignored and is not connected to the AFE.
 
 | Breakout header pin | AFE net |
 |---:|---|
@@ -210,7 +217,13 @@ The AFE has no onboard RJ45 footprint. `J_RJ45_BREAKOUT` (generated reference `J
 
 Ground on both end pins makes a reversed unkeyed eight-way header connection electrically safe. Reversal changes only the pickup channel order: channels 1↔6, 2↔5, and 3↔4. The assembled harness must still be labeled **AUDIO ONLY — NOT ETHERNET**. The RJ45 harness and individual headers 1–6 must not be driven simultaneously; channels 7 and 8 always use their individual headers.
 
-### 4.3 Per-channel buffer circuit
+### 4.3 Alternate line and microphone inputs
+
+R4 provides six mono line-input signal/ground pairs on the edge-mounted 2 x 6 `J2` header. Two PJ-313E-8A CTIA sockets (`J5`/`J7`, LCSC C145815) accept mono computer or replacement-headset microphones. The CTIA sleeve is microphone signal plus plug-in power, ring 2 is ground, and tip/ring 1 are unused and isolated. Separate 1 x 3 solder-hole breakouts (`J4`/`J6`) expose `MIC`, `PIP`, and `GND` so a different socket or cable can be hand-wired. Each microphone input receives 3.3 V plug-in power through 2.2 kOhm and a normally closed solder jumper. Plug-in power is enabled as manufactured; cut the jumper trace to disable it and bridge the pads with solder to restore it.
+
+A local 3.3 V LP2985 supply powers both microphone bias outputs. Two four-channel low-capacitance ESD arrays protect all eight alternate signal inputs. The two CTIA sockets open through the AFE's upper-right edge; the parallel solder holes preserve support for custom panel or harness connectors.
+
+### 4.4 Per-channel buffer circuit
 
 Each of the eight channels uses one section of a TL074H. U1 handles channels 1–4 and U2 handles channels 5–8.
 
@@ -242,26 +255,26 @@ References:
 - [TI TL074H product page](https://www.ti.com/product/TL074H)
 - [LCSC TL074HIDR, C2878713](https://www.lcsc.com/product-detail/C2878713.html)
 
-### 4.4 AFE-to-HAT connector
+### 4.5 AFE-to-HAT connector
 
 The primary inter-board connection is a 2 × 10, 2.54 mm direct stack: a top-side male header on the HAT and an underside socket on the AFE occupy exactly coincident coordinates. Both boards use the same logical pin numbering. A straight-through keyed ribbon assembly may be used instead when the boards are not stacked.
 
 | Pin | Net | Pin | Net |
 |---:|---|---:|---|
-| 1 | SIG_CH1 | 2 | GND |
-| 3 | SIG_CH2 | 4 | GND |
-| 5 | SIG_CH3 | 6 | GND |
-| 7 | SIG_CH4 | 8 | GND |
-| 9 | SIG_CH5 | 10 | GND |
-| 11 | SIG_CH6 | 12 | GND |
-| 13 | SIG_CH7 | 14 | GND |
-| 15 | SIG_CH8 | 16 | GND |
+| 1 | SIG_CH1 | 2 | ALT_CH1 |
+| 3 | SIG_CH2 | 4 | ALT_CH2 |
+| 5 | SIG_CH3 | 6 | ALT_CH3 |
+| 7 | SIG_CH4 | 8 | ALT_CH4 |
+| 9 | SIG_CH5 | 10 | ALT_CH5 |
+| 11 | SIG_CH6 | 12 | ALT_CH6 |
+| 13 | SIG_CH7 | 14 | ALT_CH7 microphone |
+| 15 | SIG_CH8 | 16 | ALT_CH8 microphone |
 | 17 | GND | 18 | GND |
 | 19 | GND | 20 | GND |
 
-No power pin is present. A ribbon cable, when fitted, must be straight-through and keyed. Each signal/ground pair should occupy adjacent ribbon conductors.
+No power pin is present. A ribbon cable, when fitted, must be straight-through and keyed. R4 AFE and HAT boards form a matched pair because pins 2–16 changed from ground returns to alternate audio signals; do not mate either R4 board to an earlier revision.
 
-### 4.5 Standalone clean and mono outputs
+### 4.6 Standalone clean and mono outputs
 
 The AFE exposes all eight ground-referenced, AC-coupled `SIG_CHn` signals on a 2×5 header, with two ground pins. A separate two-pin header provides mono plus ground. The mono output is an active sum of all eight pre-coupling buffer outputs: eight 100 kOhm input resistors feed a TL072H inverting stage with 10 kOhm feedback, and its second section restores polarity at unity gain. A 100 Ohm isolator, 10 uF coupling capacitor, and 100 kOhm discharge resistor form the output. At equal inputs each channel contributes nominally 0.1 gain, preventing ordinary coherent sums from clipping the 9 V-powered stage.
 
@@ -303,6 +316,8 @@ References:
 
 Each `SIG_CHn` from the AFE stack connector feeds one codec `LIN1` or `RIN1` input through the ES8388 data-sheet-recommended line-input network.
 
+Each corresponding `ALT_CHn` feeds that codec's `LIN2` or `RIN2` input through a 1 uF AC-coupling capacitor, 1 kOhm series resistor, and 3.3 nF C0G RF shunt. Codec register programming selects input 1 or input 2 independently for each stereo codec pair. This selection changes the source for the existing eight ADC channels; it does not add simultaneous capture channels.
+
 The network must include:
 
 - 1 kOhm series resistance close to the codec.
@@ -312,7 +327,7 @@ The network must include:
 
 The 10 uF capacitor on the AFE is the channel's series input-coupling capacitor; do not fit a second bulk series capacitor on the HAT. The codec input establishes its own DC operating point on the HAT side of that capacitor.
 
-Only `LIN1` and `RIN1` are used. Unused analog inputs must be terminated or disabled as recommended by the codec data sheet; they must not be left as active floating inputs.
+Firmware must select `LIN1`/`RIN1` by default so an unconnected alternate header cannot become an active floating input.
 
 ### 5.4 Master clock and audio clock tree
 
@@ -426,6 +441,8 @@ LOUT1/ROUT1 -> 47 uF AC-coupling capacitors
 
 Requirements:
 
+- Fit PJ-313D-6A (LCSC C95463) at J4; DNP J5 provides parallel `L/R/GND`
+  solder holes for a custom socket.
 - Tip = left, ring = right, sleeve = ground.
 - Capacitor polarity must follow the codec output common-mode voltage.
 - Add 100 kOhm discharge resistors on the connector side to reduce pops.
@@ -445,7 +462,10 @@ LOUT2/ROUT2 -> 10 uF AC-coupling capacitors
              -> 3.5 mm TRS line jack
 ```
 
-Tip = left, ring = right, and sleeve = ground. The silkscreen must identify the jack as `LINE OUT`. The line path has no analog volume control; ALSA playback volume may attenuate it digitally.
+Fit PJ-313D-6A (LCSC C95463) at J6; DNP J7 provides parallel `L/R/GND`
+solder holes for a custom socket. Tip = left, ring = right, and sleeve = ground.
+The silkscreen must identify the jack as `LINE OUT`. The line path has no
+analog volume control; ALSA playback volume may attenuate it digitally.
 
 ### 5.12 Unused codec functions
 
@@ -572,7 +592,9 @@ The driver initialization must follow Section 6.5. It must treat loss of BCLK/LR
 |---|---|
 | F.Cu | Components and short signal routing |
 | In1.Cu | Continuous ground plane |
-| In2.Cu | Power distribution with ground fill where possible |
+| In2.Cu | Secondary signal routing referenced to In1 |
+| In3.Cu | Secondary signal routing referenced to In4 |
+| In4.Cu | Continuous ground plane |
 | B.Cu | Secondary signal routing and ground fill |
 
 ### 8.2 Placement order
@@ -600,6 +622,7 @@ Headphone and line output parts remain near their edge connectors and codec #1. 
 
 ### 8.4 AFE layout
 
+- Use four copper layers: F/B signal and ground fill, In1 solid ground, and In2 secondary signal routing with ground fill.
 - Place each input connector, coupling capacitor, bias resistor, and op-amp input close together.
 - Keep the buffer output side physically separate from high-impedance input nodes.
 - Use ground guard copper around input nodes without adding excessive parasitic capacitance.
@@ -636,8 +659,12 @@ Headphone and line output parts remain near their edge connectors and codec #1. 
 | 2 | 8-channel controller ADC | ADS7830IPWR | C161747 | JLCPCB SMT |
 | 4 | Four-element controller filter array | CA0612KRX7R9BB104 | C541605 | JLCPCB SMT |
 | 1 | AFE mono sum dual op-amp | TL072HIDR | C4370389 | JLCPCB SMT |
-| 8 | Pickup input | 2-pin 2.54 mm header | Select to footprint | Hand solder |
-| 2 | Stereo output jack | 3.5 mm TRS | Select to footprint | Hand solder |
+| 1 | Pickup input block | BOOMELE 2.54-2*8PPin | C68234 | JLCPCB THT / hand solder |
+| 1 | Alternate line-input block | 2 x 6, 2.54 mm header | Select to footprint | Hand solder |
+| 2 | CTIA plug-in-power microphone socket | PJ-313E-8A | C145815 | JLCPCB SMT |
+| 2 | Custom microphone wiring landing | 1 x 3, 2.54 mm holes | DNP | Customer wiring |
+| 2 | Stereo output jack | PJ-313D-6A | C95463 | JLCPCB SMT |
+| 2 | Custom stereo-output wiring landing | 1 x 3, 2.54 mm holes | DNP | Customer wiring |
 | 1 | Controller connector | 2×10, 2.54 mm | C3327242 | Assembly-variant dependent |
 
 Stock figures are time-sensitive. Before every PCBA order, verify stock, minimum order, assembly type, package, footprint, temperature range, and authorized manufacturer for every non-generic line.
@@ -773,4 +800,4 @@ A hardware revision is ready for prototype order only when all of the following 
 
 ---
 
-*End of Definitive Specification — Version 1.2*
+*End of Definitive Specification — Version 1.3*

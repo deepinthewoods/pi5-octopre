@@ -1,4 +1,4 @@
-"""Raspberry Pi 5 eight-input, two-output audio HAT, revision R3."""
+"""Raspberry Pi 5 eight-input, two-output audio HAT, revision R4."""
 
 load("@stdlib/units.zen", "Voltage")
 
@@ -19,6 +19,7 @@ pi5v = Power("PI_5V", voltage=Voltage("5V"))
 pi5v_fused = Power("PI_5V_FUSED", voltage=Voltage("5V"))
 pi3v3 = Power("PI_3V3", voltage=Voltage("3.3V"))
 vdda = Power("CODEC_3V3_A", voltage=Voltage("3.3V"))
+vddh = Power("CODEC_3V3_HP", voltage=Voltage("3.3V"))
 vddd = Power("CODEC_3V3_D", voltage=Voltage("3.3V"))
 ctrl3v3 = Power("CONTROL_3V3", voltage=Voltage("3.3V"))
 
@@ -101,6 +102,15 @@ sig_6 = Net("SIG_CH6")
 sig_7 = Net("SIG_CH7")
 sig_8 = Net("SIG_CH8")
 
+alt_1 = Net("ALT_CH1")
+alt_2 = Net("ALT_CH2")
+alt_3 = Net("ALT_CH3")
+alt_4 = Net("ALT_CH4")
+alt_5 = Net("ALT_CH5")
+alt_6 = Net("ALT_CH6")
+alt_7 = Net("ALT_CH7")
+alt_8 = Net("ALT_CH8")
+
 lo1_1 = Net("CODEC1_LOUT1")
 ro1_1 = Net("CODEC1_ROUT1")
 lo2_1 = Net("CODEC1_LOUT2")
@@ -174,8 +184,11 @@ Component(
 )
 
 # The top-side 6 mm male header mates directly with the AFE's bottom-side
-# 8.5 mm socket. The same odd-signal/even-ground mapping can still be used
-# with an IDC ribbon cable during bench testing.
+# 8.5 mm socket. R4 keeps the eight buffered pickup signals on odd pins and
+# uses even pins 2-16 for the codecs' software-selectable alternate inputs.
+# Pins 17-20 retain four ground returns. Direct stacking or a short harness is
+# preferred because the alternate-input mapping no longer gives every signal
+# its own adjacent ribbon-cable ground.
 Component(
     name="J_AFE",
     prefix="J",
@@ -183,21 +196,21 @@ Component(
     footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x10_P2.54mm_Vertical.kicad_mod"),
     pins={
         "Pin_1": sig_1,
-        "Pin_2": gnd,
+        "Pin_2": alt_1,
         "Pin_3": sig_2,
-        "Pin_4": gnd,
+        "Pin_4": alt_2,
         "Pin_5": sig_3,
-        "Pin_6": gnd,
+        "Pin_6": alt_3,
         "Pin_7": sig_4,
-        "Pin_8": gnd,
+        "Pin_8": alt_4,
         "Pin_9": sig_5,
-        "Pin_10": gnd,
+        "Pin_10": alt_5,
         "Pin_11": sig_6,
-        "Pin_12": gnd,
+        "Pin_12": alt_6,
         "Pin_13": sig_7,
-        "Pin_14": gnd,
+        "Pin_14": alt_7,
         "Pin_15": sig_8,
-        "Pin_16": gnd,
+        "Pin_16": alt_8,
         "Pin_17": gnd,
         "Pin_18": gnd,
         "Pin_19": gnd,
@@ -500,6 +513,21 @@ Capacitor(
     mpn="0805X106M160NT",
     manufacturer="FH (Guangdong Fenghua Advanced Tech)",
     properties={"LCSC Part": "C181790"},
+)
+
+# Keep codec 1 headphone-output current out of the ADC/AVDD distribution
+# impedance. The codec-local HPVDD capacitors sit on the filtered branch.
+FerriteBead(
+    name="FB_HEADPHONE",
+    package="0603",
+    value="220ohms",
+    frequency="100MHz",
+    current="1A",
+    P1=vdda,
+    P2=vddh,
+    mpn="MPZ1608S221ATA00",
+    manufacturer="TDK",
+    properties={"LCSC Part": "C76815", "Function": "headphone-supply isolation"},
 )
 
 FerriteBead(
@@ -836,6 +864,7 @@ CodecChannel(
     name="CODEC1",
     channel=1,
     VDDA=vdda,
+    VDDH=vddh,
     VDDD=vddd,
     GND=gnd,
     MCLK=mclk_1,
@@ -847,6 +876,8 @@ CodecChannel(
     I2C_SDA=i2c0_sda,
     SIG_L=sig_1,
     SIG_R=sig_2,
+    ALT_L=alt_1,
+    ALT_R=alt_2,
     LOUT1=lo1_1,
     ROUT1=ro1_1,
     LOUT2=lo2_1,
@@ -856,6 +887,7 @@ CodecChannel(
     name="CODEC2",
     channel=2,
     VDDA=vdda,
+    VDDH=vdda,
     VDDD=vddd,
     GND=gnd,
     MCLK=mclk_2,
@@ -867,6 +899,8 @@ CodecChannel(
     I2C_SDA=i2c1_sda,
     SIG_L=sig_3,
     SIG_R=sig_4,
+    ALT_L=alt_3,
+    ALT_R=alt_4,
     LOUT1=lo1_2,
     ROUT1=ro1_2,
     LOUT2=lo2_2,
@@ -876,6 +910,7 @@ CodecChannel(
     name="CODEC3",
     channel=3,
     VDDA=vdda,
+    VDDH=vdda,
     VDDD=vddd,
     GND=gnd,
     MCLK=mclk_3,
@@ -887,6 +922,8 @@ CodecChannel(
     I2C_SDA=i2c2_sda,
     SIG_L=sig_5,
     SIG_R=sig_6,
+    ALT_L=alt_5,
+    ALT_R=alt_6,
     LOUT1=lo1_3,
     ROUT1=ro1_3,
     LOUT2=lo2_3,
@@ -896,6 +933,7 @@ CodecChannel(
     name="CODEC4",
     channel=4,
     VDDA=vdda,
+    VDDH=vdda,
     VDDD=vddd,
     GND=gnd,
     MCLK=mclk_4,
@@ -907,6 +945,8 @@ CodecChannel(
     I2C_SDA=i2c3_sda,
     SIG_L=sig_7,
     SIG_R=sig_8,
+    ALT_L=alt_7,
+    ALT_R=alt_8,
     LOUT1=lo1_4,
     ROUT1=ro1_4,
     LOUT2=lo2_4,
@@ -1027,11 +1067,20 @@ Resistor(
 Component(
     name="J_HEADPHONES",
     prefix="J",
-    symbol=Symbol(library="../../symbols/pi_hat.kicad_sym", name="TRS_JACK"),
-    footprint=File("@kicad-footprints/Connector_Audio.pretty/Jack_3.5mm_CUI_SJ1-3533NG_Horizontal.kicad_mod"),
-    pins={"TIP": hp_l, "RING": hp_r, "SLEEVE": gnd},
-    part=Part(mpn="SJ1-3533NG", manufacturer="Same Sky"),
-    properties={"Value": "HEADPHONES", "Assembly": "HAND SOLDER"},
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("../../components/Korean_Hroparts_Elec/Audio_Jacks/PJ-313D-6A.kicad_mod"),
+    pins={"Pin_1": gnd, "Pin_2": hp_l, "Pin_3": hp_r},
+    part=Part(mpn="PJ-313D-6A", manufacturer="Korean Hroparts Elec"),
+    properties={"Value": "HEADPHONES", "LCSC Part": "C95463", "Assembly": "JLCPCB SMT"},
+)
+Component(
+    name="J_HEADPHONES_BREAKOUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": hp_l, "Pin_2": hp_r, "Pin_3": gnd},
+    properties={"Value": "HEADPHONE L / R / GND", "Assembly": "DNP - FOOTPRINT ONLY"},
+    dnp=True,
 )
 
 Component(
@@ -1095,11 +1144,20 @@ Resistor(
 Component(
     name="J_LINE_OUT",
     prefix="J",
-    symbol=Symbol(library="../../symbols/pi_hat.kicad_sym", name="TRS_JACK"),
-    footprint=File("@kicad-footprints/Connector_Audio.pretty/Jack_3.5mm_CUI_SJ1-3533NG_Horizontal.kicad_mod"),
-    pins={"TIP": line_l, "RING": line_r, "SLEEVE": gnd},
-    part=Part(mpn="SJ1-3533NG", manufacturer="Same Sky"),
-    properties={"Value": "LINE OUT", "Assembly": "HAND SOLDER"},
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("../../components/Korean_Hroparts_Elec/Audio_Jacks/PJ-313D-6A.kicad_mod"),
+    pins={"Pin_1": gnd, "Pin_2": line_l, "Pin_3": line_r},
+    part=Part(mpn="PJ-313D-6A", manufacturer="Korean Hroparts Elec"),
+    properties={"Value": "LINE OUT", "LCSC Part": "C95463", "Assembly": "JLCPCB SMT"},
+)
+Component(
+    name="J_LINE_OUT_BREAKOUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": line_l, "Pin_2": line_r, "Pin_3": gnd},
+    properties={"Value": "LINE L / R / GND", "Assembly": "DNP - FOOTPRINT ONLY"},
+    dnp=True,
 )
 
 # Labeled board-accessible signal probes.
@@ -1127,8 +1185,8 @@ Fiducial(name="FID2", variant="1mm_Mask2mm")
 Fiducial(name="FID3", variant="1mm_Mask2mm")
 
 Board(
-    name="PI_HAT_8X2_HAT_R3",
+    name="PI_HAT_8X2_HAT_R4",
     layout_path="layout",
-    layers=4,
+    layers=6,
     copper_finish="ENIG",
 )

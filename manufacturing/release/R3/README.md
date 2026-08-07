@@ -12,6 +12,12 @@ ASSEMBLY notes first. Never approve JLC automatic substitutions without electric
 - AFE: electrical DRC 0 violations / 0 real unconnected (reviewed exceptions listed in `AFE/documentation/AFE_DRC_WAIVERS.txt`); 113 procured components; 84 JLC SMT placements; BOM/CPL exact match (84 refs).
 - HAT: electrical DRC 0 violations / 0 real unconnected (reviewed exceptions listed in `HAT/documentation/HAT_DRC_WAIVERS.txt`); 160 procured components; 144 JLC SMT placements; BOM/CPL exact match (144 refs).
 
+## AFE order-critical options
+
+- 2 layers, 1.6 mm, ENIG, green mask.
+- Top-side SMT assembly only; the SMT CPL must contain zero bottom placements.
+- Hand-solder the underside J1 stack socket after reflow.
+
 ## HAT order-critical options
 
 - 4 layers, 1.6 mm, JLC04161H-7628, ENIG, green mask.

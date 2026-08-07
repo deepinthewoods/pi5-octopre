@@ -1,5 +1,5 @@
 Pi HAT 8x2 Audio - Analog Front End - R3
-JLC placed: 84 (68 top, 16 bottom)
+JLC placed: 84 (84 top, 0 bottom)
 DNP: D1, D2, D3, D4, D5, D6, D7, D8, J13
 Hand solder / consigned: C8, C10, C12, C14, C16, C18, C20, C22, J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12
 Full-THT quote candidates: J1, J2, J3, J4, J5, J6, J7, J8, J9, J10, J11, J12

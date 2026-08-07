@@ -1,0 +1,6 @@
+Pi HAT 8x2 Audio AFE_2L — R4-COST-4L2L
+Stack: 2-layer FR-4, 1.60 mm, 1 oz outer copper
+Finish: ENIG; green solder mask; white legend; 100% electrical test.
+Gerber, drill, IPC, and CPL coordinates use the board drill/plot origin.
+Both outer layers use broad stitched GND fill; there is no internal plane.
+Prototype noise and EMC performance before volume manufacture.

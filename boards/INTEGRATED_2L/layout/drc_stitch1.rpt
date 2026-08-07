@@ -1,0 +1,263 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T08:57:23+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1762 mm)
+    Rule: board setup constraints hole; error
+    @(142.1305 mm, 151.3394 mm): Via [GND] on F.Cu - B.Cu
+    @(142.5000 mm, 153.0000 mm): NPTH pad of H1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1762 mm)
+    Rule: board setup constraints hole; error
+    @(142.1305 mm, 151.3394 mm): Via [GND] on F.Cu - B.Cu
+    @(142.5000 mm, 153.0000 mm): NPTH pad of H1
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1158 mm)
+    Rule: board setup constraints; warning
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+    @(194.9990 mm, 153.9887 mm): Via [GND] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1158 mm)
+    Rule: board setup constraints; warning
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+    @(194.9990 mm, 153.9887 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 59 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(110.2500 mm, 103.8500 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

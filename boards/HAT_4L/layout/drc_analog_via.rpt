@@ -1,0 +1,162 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T06:14:47+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(112.4000 mm, 69.9000 mm): Via [CODEC_3V3_A] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.0000 mm, 71.3250 mm): Track [CODEC_3V3_A] on B.Cu, length 3.1058 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.6987 mm, 69.9916 mm): Via [CODEC_3V3_D] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(118.4766 mm, 92.5453 mm): Track [PI_GPIO13] on In2.Cu, length 20.6956 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(123.5451 mm, 53.8200 mm): Track [PI_GPIO6] on In2.Cu, length 5.8604 mm
+
+** Found 34 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.9624 mm, 71.4896 mm): Track [CODEC_3V3_A] on F.Cu, length 0.9144 mm
+    @(111.0000 mm, 71.3250 mm): Track [CODEC_3V3_A] on B.Cu, length 3.1058 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_13] of C91 on B.Cu
+    @(137.6750 mm, 96.8625 mm): Pad 5 [CTRL_WIPER_13] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 83.7800 mm): PTH pad 15 [CTRL_WIPER_13] of J2
+    @(141.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_13] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_14] of C91 on B.Cu
+    @(137.0250 mm, 96.8625 mm): Pad 6 [CTRL_WIPER_14] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 83.7800 mm): PTH pad 16 [CTRL_WIPER_14] of J2
+    @(140.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_14] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_15] of C91 on B.Cu
+    @(136.3750 mm, 96.8625 mm): Pad 7 [CTRL_WIPER_15] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 86.3200 mm): PTH pad 17 [CTRL_WIPER_15] of J2
+    @(139.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_15] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_16] of C91 on B.Cu
+    @(135.7250 mm, 96.8625 mm): Pad 8 [CTRL_WIPER_16] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 86.3200 mm): PTH pad 18 [CTRL_WIPER_16] of J2
+    @(138.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_16] of C91 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_01] of C88 on B.Cu
+    @(133.2750 mm, 96.8625 mm): Pad 1 [CTRL_WIPER_01] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 68.5400 mm): PTH pad 3 [CTRL_WIPER_01] of J2
+    @(129.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_01] of C88 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_02] of C88 on B.Cu
+    @(132.6250 mm, 96.8625 mm): Pad 2 [CTRL_WIPER_02] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 68.5400 mm): PTH pad 4 [CTRL_WIPER_02] of J2
+    @(128.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_02] of C88 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_03] of C88 on B.Cu
+    @(131.9750 mm, 96.8625 mm): Pad 3 [CTRL_WIPER_03] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 71.0800 mm): PTH pad 5 [CTRL_WIPER_03] of J2
+    @(127.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_03] of C88 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_04] of C88 on B.Cu
+    @(131.3250 mm, 96.8625 mm): Pad 4 [CTRL_WIPER_04] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 71.0800 mm): PTH pad 6 [CTRL_WIPER_04] of J2
+    @(126.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_04] of C88 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_05] of C89 on B.Cu
+    @(130.6750 mm, 96.8625 mm): Pad 5 [CTRL_WIPER_05] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 73.6200 mm): PTH pad 7 [CTRL_WIPER_05] of J2
+    @(133.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_05] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_06] of C89 on B.Cu
+    @(130.0250 mm, 96.8625 mm): Pad 6 [CTRL_WIPER_06] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 73.6200 mm): PTH pad 8 [CTRL_WIPER_06] of J2
+    @(132.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_06] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_07] of C89 on B.Cu
+    @(129.3750 mm, 96.8625 mm): Pad 7 [CTRL_WIPER_07] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 76.1600 mm): PTH pad 9 [CTRL_WIPER_07] of J2
+    @(131.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_07] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_08] of C89 on B.Cu
+    @(128.7250 mm, 96.8625 mm): Pad 8 [CTRL_WIPER_08] of U6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 76.1600 mm): PTH pad 10 [CTRL_WIPER_08] of J2
+    @(130.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_08] of C89 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_09] of C90 on B.Cu
+    @(140.2750 mm, 96.8625 mm): Pad 1 [CTRL_WIPER_09] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 78.7000 mm): PTH pad 11 [CTRL_WIPER_09] of J2
+    @(137.2700 mm, 87.8000 mm): Pad 8 [CTRL_WIPER_09] of C90 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_10] of C90 on B.Cu
+    @(139.6250 mm, 96.8625 mm): Pad 2 [CTRL_WIPER_10] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 78.7000 mm): PTH pad 12 [CTRL_WIPER_10] of J2
+    @(136.4000 mm, 87.8000 mm): Pad 7 [CTRL_WIPER_10] of C90 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_11] of C90 on B.Cu
+    @(138.9750 mm, 96.8625 mm): Pad 3 [CTRL_WIPER_11] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5000 mm, 81.2400 mm): PTH pad 13 [CTRL_WIPER_11] of J2
+    @(135.6000 mm, 87.8000 mm): Pad 6 [CTRL_WIPER_11] of C90 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_12] of C90 on B.Cu
+    @(138.3250 mm, 96.8625 mm): Pad 4 [CTRL_WIPER_12] of U7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.0400 mm, 81.2400 mm): PTH pad 14 [CTRL_WIPER_12] of J2
+    @(134.7300 mm, 87.8000 mm): Pad 5 [CTRL_WIPER_12] of C90 on B.Cu
+
+** Found 0 Footprint errors **
+
+** End of Report **
