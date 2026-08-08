@@ -30,7 +30,7 @@ def add_zone(net, layer, name):
     outline = zone.Outline()
     outline.NewOutline()
     for x, y in ((100.30, 44.30), (164.70, 44.30),
-                 (164.70, 99.70), (100.30, 99.70)):
+                 (164.70, 104.70), (100.30, 104.70)):
         outline.Append(pcbnew.FromMM(x), pcbnew.FromMM(y))
     board.Add(zone)
 

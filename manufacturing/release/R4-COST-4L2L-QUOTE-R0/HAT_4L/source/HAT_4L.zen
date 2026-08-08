@@ -1,0 +1,1343 @@
+"""Cost-reduced four-layer Raspberry Pi 5 eight-input/two-output R4 HAT."""
+
+load("@stdlib/units.zen", "Voltage")
+
+Resistor = Module("@stdlib/generics/Resistor.zen")
+Capacitor = Module("@stdlib/generics/Capacitor.zen")
+FerriteBead = Module("@stdlib/generics/FerriteBead.zen")
+TestPoint = Module("@stdlib/generics/TestPoint.zen")
+MountingHole = Module("@stdlib/generics/MountingHole.zen")
+Fiducial = Module("@stdlib/generics/Fiducial.zen")
+LP5907 = Module("../../components/Texas_Instruments/LP5907MFX-3_3_NOPB/LP5907MFX-3_3_NOPB.zen")
+TCA9548A = Module("../../components/Texas_Instruments/TCA9548APWR/TCA9548APWR.zen")
+Oscillator = Module("../../components/Shenzhen_Crystal_Technology_Industrial_Co/7N12288G33YC/7N12288G33YC.zen")
+EEPROM = Module("../../components/onsemi/CAT24C32WI-GT3/CAT24C32WI-GT3.zen")
+CodecChannel = Module("../../modules/CodecChannelLong.zen")
+
+gnd = Ground("GND")
+pi5v = Power("PI_5V", voltage=Voltage("5V"))
+pi5v_fused = Power("PI_5V_FUSED", voltage=Voltage("5V"))
+pi3v3 = Power("PI_3V3", voltage=Voltage("3.3V"))
+vdda = Power("CODEC_3V3_A", voltage=Voltage("3.3V"))
+vddh = Power("CODEC_3V3_HP", voltage=Voltage("3.3V"))
+vddd = Power("CODEC_3V3_D", voltage=Voltage("3.3V"))
+ctrl3v3 = Power("CONTROL_3V3", voltage=Voltage("3.3V"))
+
+i2c_sda = Net("I2C_ROOT_SDA")
+i2c_scl = Net("I2C_ROOT_SCL")
+id_sda = Net("ID_SD_EEPROM_ONLY")
+id_scl = Net("ID_SC_EEPROM_ONLY")
+
+bclk_src = Net("BCLK_CODEC1_SOURCE")
+lrck_src = Net("LRCK_CODEC1_SOURCE")
+bclk = Net("BCLK")
+lrck = Net("LRCK")
+dac_pi = Net("DAC_SD_PI")
+dac_codec1 = Net("DAC_SD_CODEC1")
+adc_raw_1 = Net("ADC_SD0_CODEC")
+adc_raw_2 = Net("ADC_SD1_CODEC")
+adc_raw_3 = Net("ADC_SD2_CODEC")
+adc_raw_4 = Net("ADC_SD3_CODEC")
+adc_sd_0 = Net("ADC_SD0")
+adc_sd_1 = Net("ADC_SD1")
+adc_sd_2 = Net("ADC_SD2")
+adc_sd_3 = Net("ADC_SD3")
+
+mclk_raw = Net("MCLK_12M288_RAW")
+mclk_1 = Net("MCLK_CODEC1")
+mclk_2 = Net("MCLK_CODEC2")
+mclk_3 = Net("MCLK_CODEC3")
+mclk_4 = Net("MCLK_CODEC4")
+
+i2c0_scl = Net("CODEC1_I2C_SCL")
+i2c0_sda = Net("CODEC1_I2C_SDA")
+i2c1_scl = Net("CODEC2_I2C_SCL")
+i2c1_sda = Net("CODEC2_I2C_SDA")
+i2c2_scl = Net("CODEC3_I2C_SCL")
+i2c2_sda = Net("CODEC3_I2C_SDA")
+i2c3_scl = Net("CODEC4_I2C_SCL")
+i2c3_sda = Net("CODEC4_I2C_SDA")
+
+# Six general-purpose footswitch inputs.  These avoid the I2S, I2C, ID EEPROM,
+# UART, and SPI pins used or reserved elsewhere on the HAT.
+pi_gpio5 = Net("PI_GPIO5")
+pi_gpio6 = Net("PI_GPIO6")
+pi_gpio12 = Net("PI_GPIO12")
+pi_gpio13 = Net("PI_GPIO13")
+pi_gpio16 = Net("PI_GPIO16")
+pi_gpio17 = Net("PI_GPIO17")
+pi_afe_power_enable = Net("PI_GPIO4_AFE_POWER_ENABLE")
+footsw_gpio5 = Net("FOOTSW_GPIO5")
+footsw_gpio6 = Net("FOOTSW_GPIO6")
+footsw_gpio12 = Net("FOOTSW_GPIO12")
+footsw_gpio13 = Net("FOOTSW_GPIO13")
+footsw_gpio16 = Net("FOOTSW_GPIO16")
+footsw_gpio17 = Net("FOOTSW_GPIO17")
+
+# Sixteen absolute-position controller inputs.  The panel pots share the
+# filtered CONTROL_3V3 and GND rails; only their wipers return to the HAT.
+ctrl_wiper_1 = Net("CTRL_WIPER_01")
+ctrl_wiper_2 = Net("CTRL_WIPER_02")
+ctrl_wiper_3 = Net("CTRL_WIPER_03")
+ctrl_wiper_4 = Net("CTRL_WIPER_04")
+ctrl_wiper_5 = Net("CTRL_WIPER_05")
+ctrl_wiper_6 = Net("CTRL_WIPER_06")
+ctrl_wiper_7 = Net("CTRL_WIPER_07")
+ctrl_wiper_8 = Net("CTRL_WIPER_08")
+ctrl_wiper_9 = Net("CTRL_WIPER_09")
+ctrl_wiper_10 = Net("CTRL_WIPER_10")
+ctrl_wiper_11 = Net("CTRL_WIPER_11")
+ctrl_wiper_12 = Net("CTRL_WIPER_12")
+ctrl_wiper_13 = Net("CTRL_WIPER_13")
+ctrl_wiper_14 = Net("CTRL_WIPER_14")
+ctrl_wiper_15 = Net("CTRL_WIPER_15")
+ctrl_wiper_16 = Net("CTRL_WIPER_16")
+
+ctrl_adc_swio = Net("CTRL_ADC_SWIO")
+ctrl_adc_reset = Net("CTRL_ADC_RESET")
+ctrl_adc_pd0_nc = Net("CTRL_ADC_PD0_NC")
+ctrl_adc_pc0_nc = Net("CTRL_ADC_PC0_NC")
+ctrl_adc_pc3_nc = Net("CTRL_ADC_PC3_NC")
+ctrl_adc_pc4_nc = Net("CTRL_ADC_PC4_NC")
+ctrl_adc_pc5_nc = Net("CTRL_ADC_PC5_NC")
+ctrl_adc_pc6_nc = Net("CTRL_ADC_PC6_NC")
+ctrl_adc_pc7_nc = Net("CTRL_ADC_PC7_NC")
+ctrl_mux_s0 = Net("CTRL_MUX_S0")
+ctrl_mux_s1 = Net("CTRL_MUX_S1")
+ctrl_mux_s2 = Net("CTRL_MUX_S2")
+ctrl_mux_bank1 = Net("CTRL_MUX_BANK1_COMMON")
+ctrl_mux_bank2 = Net("CTRL_MUX_BANK2_COMMON")
+
+
+sig_1 = Net("SIG_CH1")
+sig_2 = Net("SIG_CH2")
+sig_3 = Net("SIG_CH3")
+sig_4 = Net("SIG_CH4")
+sig_5 = Net("SIG_CH5")
+sig_6 = Net("SIG_CH6")
+sig_7 = Net("SIG_CH7")
+sig_8 = Net("SIG_CH8")
+
+alt_1 = Net("ALT_CH1")
+alt_2 = Net("ALT_CH2")
+alt_3 = Net("ALT_CH3")
+alt_4 = Net("ALT_CH4")
+alt_5 = Net("ALT_CH5")
+alt_6 = Net("ALT_CH6")
+alt_7 = Net("ALT_CH7")
+alt_8 = Net("ALT_CH8")
+alt_esd_nc_1 = Net("ALT_ESD_NC_1")
+alt_esd_nc_2 = Net("ALT_ESD_NC_2")
+alt_esd_pkg_nc_1 = Net("ALT_ESD_PKG_NC_1")
+alt_esd_pkg_nc_2 = Net("ALT_ESD_PKG_NC_2")
+
+lo1_1 = Net("CODEC1_LOUT1")
+ro1_1 = Net("CODEC1_ROUT1")
+lo2_1 = Net("CODEC1_LOUT2")
+ro2_1 = Net("CODEC1_ROUT2")
+lo1_2 = Net("CODEC2_LOUT1_UNUSED")
+ro1_2 = Net("CODEC2_ROUT1_UNUSED")
+lo2_2 = Net("CODEC2_LOUT2")
+ro2_2 = Net("CODEC2_ROUT2")
+lo1_3 = Net("CODEC3_LOUT1_UNUSED")
+ro1_3 = Net("CODEC3_ROUT1_UNUSED")
+lo2_3 = Net("CODEC3_LOUT2")
+ro2_3 = Net("CODEC3_ROUT2")
+lo1_4 = Net("CODEC4_LOUT1_UNUSED")
+ro1_4 = Net("CODEC4_ROUT1_UNUSED")
+lo2_4 = Net("CODEC4_LOUT2")
+ro2_4 = Net("CODEC4_ROUT2")
+codec_line_3_ac = Net("CODEC_LINE_OUT_3_AC")
+codec_line_3 = Net("CODEC_LINE_OUT_3")
+codec_line_4_ac = Net("CODEC_LINE_OUT_4_AC")
+codec_line_4 = Net("CODEC_LINE_OUT_4")
+codec_line_5_ac = Net("CODEC_LINE_OUT_5_AC")
+codec_line_5 = Net("CODEC_LINE_OUT_5")
+codec_line_6_ac = Net("CODEC_LINE_OUT_6_AC")
+codec_line_6 = Net("CODEC_LINE_OUT_6")
+codec_line_7_ac = Net("CODEC_LINE_OUT_7_AC")
+codec_line_7 = Net("CODEC_LINE_OUT_7")
+codec_line_8_ac = Net("CODEC_LINE_OUT_8_AC")
+codec_line_8 = Net("CODEC_LINE_OUT_8")
+
+# ---------------------------------------------------------------------------
+# Raspberry Pi header.  Six otherwise-unused GPIOs feed the protected
+# footswitch breakout; the assigned I2S/I2C/ID pins retain their established mapping.
+# ---------------------------------------------------------------------------
+Component(
+    name="J_PI",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x20_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/PinSocket_2x20_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": pi3v3,
+        "Pin_2": pi5v,
+        "Pin_3": i2c_sda,
+        "Pin_4": pi5v,
+        "Pin_5": i2c_scl,
+        "Pin_6": gnd,
+        "Pin_7": pi_afe_power_enable,
+        "Pin_8": Net("NC_GPIO14"),
+        "Pin_9": gnd,
+        "Pin_10": Net("NC_GPIO15"),
+        "Pin_11": pi_gpio17,
+        "Pin_12": bclk,
+        "Pin_13": Net("NC_GPIO27_I2S_SDO3"),
+        "Pin_14": gnd,
+        "Pin_15": adc_sd_1,
+        "Pin_16": Net("NC_GPIO23_I2S_SDO1"),
+        "Pin_17": pi3v3,
+        "Pin_18": adc_sd_2,
+        "Pin_19": Net("NC_GPIO10"),
+        "Pin_20": gnd,
+        "Pin_21": Net("NC_GPIO9"),
+        "Pin_22": Net("NC_GPIO25_I2S_SDO2"),
+        "Pin_23": Net("NC_GPIO11"),
+        "Pin_24": Net("NC_GPIO8"),
+        "Pin_25": gnd,
+        "Pin_26": Net("NC_GPIO7"),
+        "Pin_27": id_sda,
+        "Pin_28": id_scl,
+        "Pin_29": pi_gpio5,
+        "Pin_30": gnd,
+        "Pin_31": pi_gpio6,
+        "Pin_32": pi_gpio12,
+        "Pin_33": pi_gpio13,
+        "Pin_34": gnd,
+        "Pin_35": lrck,
+        "Pin_36": pi_gpio16,
+        "Pin_37": adc_sd_3,
+        "Pin_38": adc_sd_0,
+        "Pin_39": gnd,
+        "Pin_40": dac_pi,
+    },
+    part=Part(mpn="2.54-2*20", manufacturer="ZHOURI"),
+    properties={"Value": "RASPBERRY PI 40-PIN SOCKET 8.5mm", "Assembly": "HAND SOLDER"},
+)
+
+# The alternate line inputs 1-6 now live entirely on this HAT. The reduced
+# AFE stack carries eight buffered pickups, the two AFE microphone inputs,
+# three grounds, and the default-off GPIO4 preamp-power enable.
+Component(
+    name="J_AFE",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x07_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x07_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": sig_1,
+        "Pin_2": sig_2,
+        "Pin_3": sig_3,
+        "Pin_4": sig_4,
+        "Pin_5": gnd,
+        "Pin_6": sig_5,
+        "Pin_7": sig_6,
+        "Pin_8": sig_7,
+        "Pin_9": sig_8,
+        "Pin_10": gnd,
+        "Pin_11": alt_7,
+        "Pin_12": alt_8,
+        "Pin_13": gnd,
+        "Pin_14": pi_afe_power_enable,
+    },
+    part=Part(mpn="GENERIC-2X7-MALE-2.54-6MM", manufacturer="MANUAL FIT"),
+    properties={"Value": "AFE STACK 2x7 MALE 6mm", "Assembly": "HAND SOLDER"},
+)
+
+# Alternate line inputs 1-6 live on the HAT because they feed the codecs
+# directly. Two low-capacitance arrays sit beside this connector; unused I/O
+# pins remain isolated rather than being tied to an audio node.
+Component(
+    name="D_ALT_ESD_1",
+    prefix="D",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x06"),
+    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod"),
+    pins={"Pin_1": alt_1, "Pin_2": alt_2, "Pin_3": gnd, "Pin_4": alt_3, "Pin_5": alt_4, "Pin_6": alt_esd_pkg_nc_1},
+    part=Part(mpn="TPD4E1B06DCKR", manufacturer="Texas Instruments"),
+    properties={"Value": "TPD4E1B06", "LCSC Part": "C840093", "Function": "ALT1-4 connector ESD"},
+)
+Component(
+    name="D_ALT_ESD_2",
+    prefix="D",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x06"),
+    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod"),
+    pins={"Pin_1": alt_5, "Pin_2": alt_6, "Pin_3": gnd, "Pin_4": alt_esd_nc_1, "Pin_5": alt_esd_nc_2, "Pin_6": alt_esd_pkg_nc_2},
+    part=Part(mpn="TPD4E1B06DCKR", manufacturer="Texas Instruments"),
+    properties={"Value": "TPD4E1B06", "LCSC Part": "C840093", "Function": "ALT5-6 connector ESD"},
+)
+Component(
+    name="J_ALT_LINE",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x06_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x06_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": alt_1, "Pin_2": gnd,
+        "Pin_3": alt_2, "Pin_4": gnd,
+        "Pin_5": alt_3, "Pin_6": gnd,
+        "Pin_7": alt_4, "Pin_8": gnd,
+        "Pin_9": alt_5, "Pin_10": gnd,
+        "Pin_11": alt_6, "Pin_12": gnd,
+    },
+    properties={"Value": "ALT LINE INPUTS 1-6 / GND", "Assembly": "DNP / HAND SOLDER"},
+    dnp=True,
+)
+
+# Footswitch cable: 3V3, six GPIO inputs, and a mandatory ground return.  The
+# six 1k series resistors limit fault/ESD current from the external cable.  The
+# landing matches the same 2.54 mm wiring pitch as the AFE RJ45 adapter. It is
+# intentionally shipped empty; fit wires or a customer-selected connector only
+# if the optional footswitch interface is used.
+for suffix, pi_net, cable_net in (
+    ("GPIO5", pi_gpio5, footsw_gpio5),
+    ("GPIO6", pi_gpio6, footsw_gpio6),
+    ("GPIO12", pi_gpio12, footsw_gpio12),
+    ("GPIO13", pi_gpio13, footsw_gpio13),
+    ("GPIO16", pi_gpio16, footsw_gpio16),
+    ("GPIO17", pi_gpio17, footsw_gpio17),
+):
+    Resistor(
+        name="R_FOOTSW_" + suffix,
+        value="1k",
+        package="0603",
+        P1=pi_net,
+        P2=cable_net,
+        mpn="0603WAF1001T5E",
+        manufacturer="UniOhm",
+        properties={"LCSC Part": "C21190"},
+    )
+
+Component(
+    name="J_FOOTSWITCH_BREAKOUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x08"),
+    footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/PinSocket_1x08_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": pi3v3,
+        "Pin_2": footsw_gpio5,
+        "Pin_3": footsw_gpio6,
+        "Pin_4": footsw_gpio12,
+        "Pin_5": footsw_gpio13,
+        "Pin_6": footsw_gpio16,
+        "Pin_7": footsw_gpio17,
+        "Pin_8": gnd,
+    },
+    properties={
+        "Value": "FOOTSWITCH RJ45 BREAKOUT 1x8 LANDING",
+        "Assembly": "DNP - FOOTPRINT ONLY",
+    },
+    dnp=True,
+)
+
+# ---------------------------------------------------------------------------
+# Sixteen analog controls. One CH32V003 samples two banks selected by a pair
+# of inexpensive 74HC4051 analog multiplexers. Firmware exposes the same
+# ADS7830-compatible 8-bit reads at both 0x48 and 0x49.
+# ---------------------------------------------------------------------------
+FerriteBead(
+    name="FB2_CONTROLS",
+    package="0603",
+    value="220ohms",
+    frequency="100MHz",
+    current="1A",
+    P1=pi3v3,
+    P2=ctrl3v3,
+    mpn="MPZ1608S221ATA00",
+    manufacturer="TDK",
+    properties={"LCSC Part": "C76815"},
+)
+Capacitor(
+    name="C_CONTROL_BULK",
+    value="10uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="0805",
+    P1=ctrl3v3,
+    P2=gnd,
+    mpn="CL21A106KAYNNNE",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15850"},
+)
+Capacitor(
+    name="C_CONTROL_ADC_BYP",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=ctrl3v3,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+Capacitor(
+    name="C_CONTROL_MUX1_BYP",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=ctrl3v3,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+Capacitor(
+    name="C_CONTROL_MUX2_BYP",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=ctrl3v3,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+
+# Four isolated 4-capacitor arrays provide one 100 nF shunt per controller
+# channel in a fraction of the area of sixteen discrete 0603s.  In the 0612
+# package the independent elements are paired 1-8, 2-7, 3-6 and 4-5.
+for bank, wipers in (
+    ("1_4", (ctrl_wiper_1, ctrl_wiper_2, ctrl_wiper_3, ctrl_wiper_4)),
+    ("5_8", (ctrl_wiper_5, ctrl_wiper_6, ctrl_wiper_7, ctrl_wiper_8)),
+    ("9_12", (ctrl_wiper_9, ctrl_wiper_10, ctrl_wiper_11, ctrl_wiper_12)),
+    ("13_16", (ctrl_wiper_13, ctrl_wiper_14, ctrl_wiper_15, ctrl_wiper_16)),
+):
+    Component(
+        name="C_CTRL_{}_FILTER_ARRAY".format(bank),
+        prefix="C",
+        symbol=Symbol(
+            library="@kicad-symbols/Connector_Generic.kicad_sym",
+            name="Conn_02x04_Odd_Even",
+        ),
+        footprint=File("@kicad-footprints/Resistor_SMD.pretty/R_Array_Convex_4x0612.kicad_mod"),
+        pins={
+            "Pin_1": gnd,
+            "Pin_2": gnd,
+            "Pin_3": gnd,
+            "Pin_4": gnd,
+            "Pin_5": wipers[3],
+            "Pin_6": wipers[2],
+            "Pin_7": wipers[1],
+            "Pin_8": wipers[0],
+        },
+        part=Part(mpn="CA0612KRX7R9BB104", manufacturer="YAGEO"),
+        properties={
+            "Value": "4x100nF 50V X7R",
+            "LCSC Part": "C541605",
+            "Function": "four isolated control-input smoothing capacitors",
+        },
+    )
+
+Component(
+    name="U_CONTROL_ADC",
+    prefix="U",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x20"),
+    footprint=File("@kicad-footprints/Package_SO.pretty/TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod"),
+    pins={
+        "Pin_1": ctrl_mux_s0,
+        "Pin_2": ctrl_mux_s1,
+        "Pin_3": ctrl_mux_s2,
+        "Pin_4": ctrl_adc_reset,
+        "Pin_5": ctrl_mux_bank2,
+        "Pin_6": ctrl_mux_bank1,
+        "Pin_7": gnd,
+        "Pin_8": ctrl_adc_pd0_nc,
+        "Pin_9": ctrl3v3,
+        "Pin_10": ctrl_adc_pc0_nc,
+        "Pin_11": i2c_sda,
+        "Pin_12": i2c_scl,
+        "Pin_13": ctrl_adc_pc3_nc,
+        "Pin_14": ctrl_adc_pc4_nc,
+        "Pin_15": ctrl_adc_pc5_nc,
+        "Pin_16": ctrl_adc_pc6_nc,
+        "Pin_17": ctrl_adc_pc7_nc,
+        "Pin_18": ctrl_adc_swio,
+        "Pin_19": Net("CTRL_ADC_PD2_NC"),
+        "Pin_20": Net("CTRL_ADC_PD3_NC"),
+    },
+    part=Part(mpn="CH32V003F4P6", manufacturer="WCH(Jiangsu Qin Heng)"),
+    properties={
+        "Value": "CH32V003 16-CHANNEL MULTIPLEXED CONTROL ADC",
+        "LCSC Part": "C5187096",
+        "I2C address": "0x48 and 0x49 (dual-address slave)",
+        "Firmware": "control-adc-ch32v003; dual-bank ADS7830-compatible response",
+    },
+)
+Resistor(
+    name="R_CONTROL_ADC_RESET",
+    value="10k",
+    package="0603",
+    P1=ctrl_adc_reset,
+    P2=ctrl3v3,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804", "Function": "control ADC reset pull-up"},
+)
+
+# Two 8:1 switches share address lines and feed separate ADC inputs, allowing
+# both control banks to be sampled at each selector setting. The 100 nF input
+# filters dominate the switch resistance, so 7-bit control accuracy is ample.
+for suffix, common, channels in (
+    ("1", ctrl_mux_bank1, (ctrl_wiper_1, ctrl_wiper_2, ctrl_wiper_3, ctrl_wiper_4,
+                           ctrl_wiper_5, ctrl_wiper_6, ctrl_wiper_7, ctrl_wiper_8)),
+    ("2", ctrl_mux_bank2, (ctrl_wiper_9, ctrl_wiper_10, ctrl_wiper_11, ctrl_wiper_12,
+                           ctrl_wiper_13, ctrl_wiper_14, ctrl_wiper_15, ctrl_wiper_16)),
+):
+    Component(
+        name="U_CONTROL_MUX{}".format(suffix),
+        prefix="U",
+        symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x16"),
+        footprint=File("@kicad-footprints/Package_SO.pretty/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod"),
+        pins={
+            "Pin_1": channels[4], "Pin_2": channels[6], "Pin_3": common,
+            "Pin_4": channels[7], "Pin_5": channels[5], "Pin_6": gnd,
+            "Pin_7": gnd, "Pin_8": gnd,
+            "Pin_9": ctrl_mux_s2, "Pin_10": ctrl_mux_s1, "Pin_11": ctrl_mux_s0,
+            "Pin_12": channels[3], "Pin_13": channels[0], "Pin_14": channels[1],
+            "Pin_15": channels[2], "Pin_16": ctrl3v3,
+        },
+        part=Part(mpn="74HC4051DRG", manufacturer="HANSCHIP semiconductor"),
+        properties={
+            "Value": "74HC4051 8:1 CONTROL MUX",
+            "LCSC Part": "C19723806",
+            "Function": "eight analog controls to one MCU ADC input",
+        },
+    )
+
+# Bed-of-nails programming access. These are copper-only test pads.
+TestPoint(name="TP_CTRL_ADC_3V3", variant="Pad_1.5x1.5mm", P1=ctrl3v3)
+TestPoint(name="TP_CTRL_ADC_GND", variant="Pad_1.5x1.5mm", P1=gnd)
+TestPoint(name="TP_CTRL_ADC_SWIO", variant="Pad_1.5x1.5mm", P1=ctrl_adc_swio)
+
+Component(
+    name="J_CONTROLS",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x10_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x10_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": ctrl3v3,
+        "Pin_2": ctrl3v3,
+        "Pin_3": ctrl_wiper_1,
+        "Pin_4": ctrl_wiper_2,
+        "Pin_5": ctrl_wiper_3,
+        "Pin_6": ctrl_wiper_4,
+        "Pin_7": ctrl_wiper_5,
+        "Pin_8": ctrl_wiper_6,
+        "Pin_9": ctrl_wiper_7,
+        "Pin_10": ctrl_wiper_8,
+        "Pin_11": ctrl_wiper_9,
+        "Pin_12": ctrl_wiper_10,
+        "Pin_13": ctrl_wiper_11,
+        "Pin_14": ctrl_wiper_12,
+        "Pin_15": ctrl_wiper_13,
+        "Pin_16": ctrl_wiper_14,
+        "Pin_17": ctrl_wiper_15,
+        "Pin_18": ctrl_wiper_16,
+        "Pin_19": gnd,
+        "Pin_20": gnd,
+    },
+    part=Part(mpn="B-2100S20P-B110", manufacturer="Ckmtw(Shenzhen Cankemeng)"),
+    properties={"Value": "16 ANALOG CONTROLS 2x10 MALE 6mm", "Assembly": "JLCPCB THT / OPTIONAL"},
+)
+
+# ---------------------------------------------------------------------------
+# Analog and digital power domains. Grounds are intentionally never split.
+# ---------------------------------------------------------------------------
+Component(
+    name="F1_PI5V",
+    prefix="F",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="POLYFUSE"),
+    footprint=File("@kicad-footprints/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod"),
+    pins={"P1": pi5v, "P2": pi5v_fused},
+    part=Part(mpn="nSMD050", manufacturer="TECHFUSE"),
+    properties={"Value": "PTC 0.50A HOLD", "LCSC Part": "C69688"},
+)
+ldo_nc = Net("U_LDO_NC")
+LP5907(
+    name="U_ANALOG_LDO", IN=pi5v_fused, EN=pi5v_fused, GND=gnd, OUT=vdda, N_C=ldo_nc, properties={"LCSC Part": "C80670"}
+)
+Capacitor(
+    name="C_LDO_IN_HF",
+    value="1uF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=pi5v_fused,
+    P2=gnd,
+    mpn="CL10A105KB8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15849"},
+)
+Capacitor(
+    name="C_LDO_IN_BULK",
+    value="10uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="0805",
+    P1=pi5v_fused,
+    P2=gnd,
+    mpn="CL21A106KAYNNNE",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15850"},
+)
+Capacitor(
+    name="C_LDO_OUT_HF",
+    value="1uF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=vdda,
+    P2=gnd,
+    mpn="CL10A105KB8NNNC",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15849"},
+)
+Capacitor(
+    name="C_LDO_OUT_BULK",
+    value="10uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="0805",
+    P1=vdda,
+    P2=gnd,
+    mpn="CL21A106KAYNNNE",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15850"},
+)
+
+# Keep codec 1 headphone-output current out of the ADC/AVDD distribution
+# impedance. The codec-local HPVDD capacitors sit on the filtered branch.
+FerriteBead(
+    name="FB_HEADPHONE",
+    package="0603",
+    value="220ohms",
+    frequency="100MHz",
+    current="1A",
+    P1=vdda,
+    P2=vddh,
+    mpn="MPZ1608S221ATA00",
+    manufacturer="TDK",
+    properties={"LCSC Part": "C76815", "Function": "headphone-supply isolation"},
+)
+
+FerriteBead(
+    name="FB1_DIGITAL",
+    package="0603",
+    value="220ohms",
+    frequency="100MHz",
+    current="1A",
+    P1=pi3v3,
+    P2=vddd,
+    mpn="MPZ1608S221ATA00",
+    manufacturer="TDK",
+    properties={"LCSC Part": "C76815"},
+)
+Capacitor(
+    name="C_DIGITAL_BULK",
+    value="10uF",
+    voltage="16V",
+    dielectric="X5R",
+    package="0805",
+    P1=vddd,
+    P2=gnd,
+    mpn="CL21A106KAYNNNE",
+    manufacturer="Samsung Electro-Mechanics",
+    properties={"LCSC Part": "C15850"},
+)
+Capacitor(
+    name="C_DIGITAL_HF",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=vddd,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+
+# ---------------------------------------------------------------------------
+# Fixed master clock and codec #1-generated frame clock tree.
+# ---------------------------------------------------------------------------
+Oscillator(
+    name="Y1_MCLK",
+    VDD=vddd,
+    GND=gnd,
+    N_OE=gnd,
+    OUT=mclk_raw,
+    properties={"LCSC Part": "C252357", "Frequency": "12.288MHz"},
+)
+Capacitor(
+    name="C_OSC_BYP",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=vddd,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+Resistor(
+    name="R_MCLK1",
+    value="33ohms",
+    package="0603",
+    P1=mclk_raw,
+    P2=mclk_1,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_MCLK2",
+    value="33ohms",
+    package="0603",
+    P1=mclk_raw,
+    P2=mclk_2,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_MCLK3",
+    value="33ohms",
+    package="0603",
+    P1=mclk_raw,
+    P2=mclk_3,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_MCLK4",
+    value="33ohms",
+    package="0603",
+    P1=mclk_raw,
+    P2=mclk_4,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_BCLK_SRC",
+    value="33ohms",
+    package="0603",
+    P1=bclk_src,
+    P2=bclk,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_LRCK_SRC",
+    value="33ohms",
+    package="0603",
+    P1=lrck_src,
+    P2=lrck,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_ADC0",
+    value="33ohms",
+    package="0603",
+    P1=adc_raw_1,
+    P2=adc_sd_0,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_ADC1",
+    value="33ohms",
+    package="0603",
+    P1=adc_raw_2,
+    P2=adc_sd_1,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_ADC2",
+    value="33ohms",
+    package="0603",
+    P1=adc_raw_3,
+    P2=adc_sd_2,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_ADC3",
+    value="33ohms",
+    package="0603",
+    P1=adc_raw_4,
+    P2=adc_sd_3,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+Resistor(
+    name="R_DAC0",
+    value="33ohms",
+    package="0603",
+    P1=dac_pi,
+    P2=dac_codec1,
+    mpn="0603WAF330JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23140"},
+)
+
+# ---------------------------------------------------------------------------
+# I2C mux: root 0x70, branches 0-3 each host a codec at 0x10.
+# ---------------------------------------------------------------------------
+mux_reset = Net("I2C_MUX_RESET_N")
+TCA9548A(
+    name="U_I2C_MUX",
+    A0=gnd,
+    A1=gnd,
+    A2=gnd,
+    GND=gnd,
+    N_RESET=mux_reset,
+    SCL=i2c_scl,
+    SDA=i2c_sda,
+    VCC=vddd,
+    SC0=i2c0_scl,
+    SD0=i2c0_sda,
+    SC1=i2c1_scl,
+    SD1=i2c1_sda,
+    SC2=i2c2_scl,
+    SD2=i2c2_sda,
+    SC3=i2c3_scl,
+    SD3=i2c3_sda,
+    SC4=Net("MUX_SC4_NC"),
+    SD4=Net("MUX_SD4_NC"),
+    SC5=Net("MUX_SC5_NC"),
+    SD5=Net("MUX_SD5_NC"),
+    SC6=Net("MUX_SC6_NC"),
+    SD6=Net("MUX_SD6_NC"),
+    SC7=Net("MUX_SC7_NC"),
+    SD7=Net("MUX_SD7_NC"),
+    properties={"LCSC Part": "C130026", "I2C address": "0x70"},
+)
+Resistor(
+    name="R_MUX_RESET",
+    value="10k",
+    package="0603",
+    P1=mux_reset,
+    P2=vddd,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804"},
+)
+Resistor(
+    name="R_ROOT_SDA_OPTION",
+    value="10k",
+    package="0603",
+    P1=i2c_sda,
+    P2=vddd,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    dnp=True,
+    properties={"LCSC Part": "C25804", "Function": "optional root pull-up; Pi already fitted"},
+)
+Resistor(
+    name="R_ROOT_SCL_OPTION",
+    value="10k",
+    package="0603",
+    P1=i2c_scl,
+    P2=vddd,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    dnp=True,
+    properties={"LCSC Part": "C25804", "Function": "optional root pull-up; Pi already fitted"},
+)
+Capacitor(
+    name="C_MUX_HF",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=vddd,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+
+Resistor(
+    name="R_I2C0_SCL",
+    value="4.7k",
+    package="0603",
+    P1=i2c0_scl,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C0_SDA",
+    value="4.7k",
+    package="0603",
+    P1=i2c0_sda,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C1_SCL",
+    value="4.7k",
+    package="0603",
+    P1=i2c1_scl,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C1_SDA",
+    value="4.7k",
+    package="0603",
+    P1=i2c1_sda,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C2_SCL",
+    value="4.7k",
+    package="0603",
+    P1=i2c2_scl,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C2_SDA",
+    value="4.7k",
+    package="0603",
+    P1=i2c2_sda,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C3_SCL",
+    value="4.7k",
+    package="0603",
+    P1=i2c3_scl,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+Resistor(
+    name="R_I2C3_SDA",
+    value="4.7k",
+    package="0603",
+    P1=i2c3_sda,
+    P2=vddd,
+    mpn="0603WAF4701T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23162"},
+)
+
+# Codec #1 is the BCLK/LRCK master. The other codec DAC inputs are hard-muted.
+CodecChannel(
+    name="CODEC1",
+    channel=1,
+    VDDA=vdda,
+    VDDH=vddh,
+    VDDD=vddd,
+    GND=gnd,
+    MCLK=mclk_1,
+    BCLK=bclk_src,
+    LRCK=lrck_src,
+    ADC_DATA=adc_raw_1,
+    DAC_DATA=dac_codec1,
+    I2C_SCL=i2c0_scl,
+    I2C_SDA=i2c0_sda,
+    SIG_L=sig_1,
+    SIG_R=sig_2,
+    ALT_L=alt_1,
+    ALT_R=alt_2,
+    LOUT1=lo1_1,
+    ROUT1=ro1_1,
+    LOUT2=lo2_1,
+    ROUT2=ro2_1,
+)
+CodecChannel(
+    name="CODEC2",
+    channel=2,
+    VDDA=vdda,
+    VDDH=vdda,
+    VDDD=vddd,
+    GND=gnd,
+    MCLK=mclk_2,
+    BCLK=bclk,
+    LRCK=lrck,
+    ADC_DATA=adc_raw_2,
+    DAC_DATA=gnd,
+    I2C_SCL=i2c1_scl,
+    I2C_SDA=i2c1_sda,
+    SIG_L=sig_3,
+    SIG_R=sig_4,
+    ALT_L=alt_3,
+    ALT_R=alt_4,
+    LOUT1=lo1_2,
+    ROUT1=ro1_2,
+    LOUT2=lo2_2,
+    ROUT2=ro2_2,
+)
+CodecChannel(
+    name="CODEC3",
+    channel=3,
+    VDDA=vdda,
+    VDDH=vdda,
+    VDDD=vddd,
+    GND=gnd,
+    MCLK=mclk_3,
+    BCLK=bclk,
+    LRCK=lrck,
+    ADC_DATA=adc_raw_3,
+    DAC_DATA=gnd,
+    I2C_SCL=i2c2_scl,
+    I2C_SDA=i2c2_sda,
+    SIG_L=sig_5,
+    SIG_R=sig_6,
+    ALT_L=alt_5,
+    ALT_R=alt_6,
+    LOUT1=lo1_3,
+    ROUT1=ro1_3,
+    LOUT2=lo2_3,
+    ROUT2=ro2_3,
+)
+CodecChannel(
+    name="CODEC4",
+    channel=4,
+    VDDA=vdda,
+    VDDH=vdda,
+    VDDD=vddd,
+    GND=gnd,
+    MCLK=mclk_4,
+    BCLK=bclk,
+    LRCK=lrck,
+    ADC_DATA=adc_raw_4,
+    DAC_DATA=gnd,
+    I2C_SCL=i2c3_scl,
+    I2C_SDA=i2c3_sda,
+    SIG_L=sig_7,
+    SIG_R=sig_8,
+    ALT_L=alt_7,
+    ALT_R=alt_8,
+    LOUT1=lo1_4,
+    ROUT1=ro1_4,
+    LOUT2=lo2_4,
+    ROUT2=ro2_4,
+)
+
+# ---------------------------------------------------------------------------
+# HAT identity EEPROM on ID_SD/ID_SC only. WP is normally high and can be
+# driven low at TP_EEPROM_WP for service programming.
+# ---------------------------------------------------------------------------
+eeprom_wp = Net("EEPROM_WP")
+EEPROM(
+    name="U_HAT_EEPROM",
+    A0=gnd,
+    A1=gnd,
+    A2=gnd,
+    VSS=gnd,
+    VCC=pi3v3,
+    SDA=id_sda,
+    SCL=id_scl,
+    WP=eeprom_wp,
+    properties={"LCSC Part": "C81193", "I2C address": "0x50"},
+)
+Resistor(
+    name="R_EEPROM_WP",
+    value="1k",
+    package="0603",
+    P1=eeprom_wp,
+    P2=pi3v3,
+    mpn="0603WAF1001T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C21190"},
+)
+Capacitor(
+    name="C_EEPROM",
+    value="100nF",
+    voltage="16V",
+    dielectric="X7R",
+    package="0603",
+    P1=pi3v3,
+    P2=gnd,
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
+)
+TestPoint(name="TP_EEPROM_WP", variant="Pad_1.5x1.5mm", P1=eeprom_wp)
+
+# ---------------------------------------------------------------------------
+# Codec #1 headphone and fixed line outputs.
+# ---------------------------------------------------------------------------
+hp_l_ac = Net("HP_L_AC")
+hp_r_ac = Net("HP_R_AC")
+hp_l = Net("HEADPHONE_LEFT")
+hp_r = Net("HEADPHONE_RIGHT")
+line_l_ac = Net("LINE_L_AC")
+line_r_ac = Net("LINE_R_AC")
+line_l = Net("LINE_LEFT")
+line_r = Net("LINE_RIGHT")
+
+Component(
+    name="C_HP_L",
+    prefix="C",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="C_POLARIZED"),
+    footprint=File("@kicad-footprints/Capacitor_SMD.pretty/CP_Elec_6.3x5.8.kicad_mod"),
+    pins={"POS": lo1_1, "NEG": hp_l_ac},
+    part=Part(mpn="UWD1C470MCL1GS", manufacturer="Nichicon"),
+    properties={"Value": "47uF 16V", "LCSC Part": "C2163564", "Polarity note": "+ toward codec"},
+)
+Component(
+    name="C_HP_R",
+    prefix="C",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="C_POLARIZED"),
+    footprint=File("@kicad-footprints/Capacitor_SMD.pretty/CP_Elec_6.3x5.8.kicad_mod"),
+    pins={"POS": ro1_1, "NEG": hp_r_ac},
+    part=Part(mpn="UWD1C470MCL1GS", manufacturer="Nichicon"),
+    properties={"Value": "47uF 16V", "LCSC Part": "C2163564", "Polarity note": "+ toward codec"},
+)
+Resistor(
+    name="R_HP_L",
+    value="22ohms",
+    package="0603",
+    P1=hp_l_ac,
+    P2=hp_l,
+    mpn="0603WAF220JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23345"},
+)
+Resistor(
+    name="R_HP_R",
+    value="22ohms",
+    package="0603",
+    P1=hp_r_ac,
+    P2=hp_r,
+    mpn="0603WAF220JT5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C23345"},
+)
+Resistor(
+    name="R_HP_L_DIS",
+    value="100k",
+    package="0603",
+    P1=hp_l,
+    P2=gnd,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803"},
+)
+Resistor(
+    name="R_HP_R_DIS",
+    value="100k",
+    package="0603",
+    P1=hp_r,
+    P2=gnd,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803"},
+)
+Component(
+    name="J_HEADPHONES",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("../../components/Korean_Hroparts_Elec/Audio_Jacks/PJ-313D-6A.kicad_mod"),
+    pins={"Pin_1": gnd, "Pin_2": hp_l, "Pin_3": hp_r},
+    part=Part(mpn="PJ-313D-6A", manufacturer="Korean Hroparts Elec"),
+    properties={"Value": "HEADPHONES", "LCSC Part": "C95463", "Assembly": "JLCPCB SMT"},
+)
+Component(
+    name="J_HEADPHONES_BREAKOUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": hp_l, "Pin_2": hp_r, "Pin_3": gnd},
+    properties={"Value": "HEADPHONE L / R / GND", "Assembly": "DNP - FOOTPRINT ONLY"},
+    dnp=True,
+)
+
+Component(
+    name="C_LINE_L",
+    prefix="C",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="C_POLARIZED"),
+    footprint=File("@kicad-footprints/Capacitor_SMD.pretty/CP_Elec_4x5.7.kicad_mod"),
+    pins={"POS": lo2_1, "NEG": line_l_ac},
+    part=Part(mpn="16TZV10M4X6.1", manufacturer="Rubycon"),
+    properties={"Value": "10uF 16V", "LCSC Part": "C473154", "Polarity note": "+ toward codec"},
+)
+Component(
+    name="C_LINE_R",
+    prefix="C",
+    symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="C_POLARIZED"),
+    footprint=File("@kicad-footprints/Capacitor_SMD.pretty/CP_Elec_4x5.7.kicad_mod"),
+    pins={"POS": ro2_1, "NEG": line_r_ac},
+    part=Part(mpn="16TZV10M4X6.1", manufacturer="Rubycon"),
+    properties={"Value": "10uF 16V", "LCSC Part": "C473154", "Polarity note": "+ toward codec"},
+)
+Resistor(
+    name="R_LINE_L",
+    value="100ohms",
+    package="0603",
+    P1=line_l_ac,
+    P2=line_l,
+    mpn="0603WAF1000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22775"},
+)
+Resistor(
+    name="R_LINE_R",
+    value="100ohms",
+    package="0603",
+    P1=line_r_ac,
+    P2=line_r,
+    mpn="0603WAF1000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22775"},
+)
+Resistor(
+    name="R_LINE_L_DIS",
+    value="100k",
+    package="0603",
+    P1=line_l,
+    P2=gnd,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803"},
+)
+Resistor(
+    name="R_LINE_R_DIS",
+    value="100k",
+    package="0603",
+    P1=line_r,
+    P2=gnd,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803"},
+)
+Component(
+    name="J_LINE_OUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("../../components/Korean_Hroparts_Elec/Audio_Jacks/PJ-313D-6A.kicad_mod"),
+    pins={"Pin_1": gnd, "Pin_2": line_l, "Pin_3": line_r},
+    part=Part(mpn="PJ-313D-6A", manufacturer="Korean Hroparts Elec"),
+    properties={"Value": "LINE OUT", "LCSC Part": "C95463", "Assembly": "JLCPCB SMT"},
+)
+Component(
+    name="J_LINE_OUT_BREAKOUT",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x03_P2.54mm_Vertical.kicad_mod"),
+    pins={"Pin_1": line_l, "Pin_2": line_r, "Pin_3": gnd},
+    properties={"Value": "LINE L / R / GND", "Assembly": "DNP - FOOTPRINT ONLY"},
+    dnp=True,
+)
+
+# Six additional high-impedance line outputs from codecs 2-4. The 0805 10uF
+# coupling capacitors are sized for the >=10k loads expected at this pin
+# header; each output also has 100-ohm isolation and a 100k discharge path.
+for index, raw, coupled, output in (
+    (3, lo2_2, codec_line_3_ac, codec_line_3),
+    (4, ro2_2, codec_line_4_ac, codec_line_4),
+    (5, lo2_3, codec_line_5_ac, codec_line_5),
+    (6, ro2_3, codec_line_6_ac, codec_line_6),
+    (7, lo2_4, codec_line_7_ac, codec_line_7),
+    (8, ro2_4, codec_line_8_ac, codec_line_8),
+):
+    Capacitor(
+        name="C_CODEC_LINE_OUT{}".format(index),
+        value="10uF",
+        voltage="16V",
+        dielectric="X5R",
+        package="0805",
+        P1=raw,
+        P2=coupled,
+        mpn="CL21A106KAYNNNE",
+        manufacturer="Samsung Electro-Mechanics",
+        properties={"LCSC Part": "C15850", "Function": "high-impedance line-output AC coupling"},
+    )
+    Resistor(
+        name="R_CODEC_LINE_OUT{}_ISO".format(index),
+        value="100ohms",
+        package="0603",
+        P1=coupled,
+        P2=output,
+        mpn="0603WAF1000T5E",
+        manufacturer="UNI-ROYAL (Uniroyal Elec)",
+        properties={"LCSC Part": "C22775", "Function": "line-output isolation"},
+    )
+    Resistor(
+        name="R_CODEC_LINE_OUT{}_DIS".format(index),
+        value="100k",
+        package="0603",
+        P1=output,
+        P2=gnd,
+        mpn="0603WAF1003T5E",
+        manufacturer="UNI-ROYAL (Uniroyal Elec)",
+        properties={"LCSC Part": "C25803", "Function": "line-output discharge"},
+    )
+
+Component(
+    name="J_CODEC_LINE_OUTS",
+    prefix="J",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x06_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x06_P2.54mm_Vertical.kicad_mod"),
+    pins={
+        "Pin_1": codec_line_3, "Pin_2": gnd,
+        "Pin_3": codec_line_4, "Pin_4": gnd,
+        "Pin_5": codec_line_5, "Pin_6": gnd,
+        "Pin_7": codec_line_6, "Pin_8": gnd,
+        "Pin_9": codec_line_7, "Pin_10": gnd,
+        "Pin_11": codec_line_8, "Pin_12": gnd,
+    },
+    properties={"Value": "CODEC LINE OUT 3-8 / GND", "Assembly": "DNP / HAND SOLDER"},
+    dnp=True,
+)
+
+# Labeled board-accessible signal probes.
+TestPoint(name="TP_MCLK", variant="Pad_1.0x1.0mm", P1=mclk_raw)
+TestPoint(name="TP_BCLK", variant="Pad_1.0x1.0mm", P1=bclk)
+TestPoint(name="TP_LRCK", variant="Pad_1.0x1.0mm", P1=lrck)
+TestPoint(name="TP_ADC0", variant="Pad_1.0x1.0mm", P1=adc_sd_0)
+TestPoint(name="TP_ADC1", variant="Pad_1.0x1.0mm", P1=adc_sd_1)
+TestPoint(name="TP_ADC2", variant="Pad_1.0x1.0mm", P1=adc_sd_2)
+TestPoint(name="TP_ADC3", variant="Pad_1.0x1.0mm", P1=adc_sd_3)
+TestPoint(name="TP_I2C_SDA", variant="Pad_1.0x1.0mm", P1=i2c_sda)
+TestPoint(name="TP_I2C_SCL", variant="Pad_1.0x1.0mm", P1=i2c_scl)
+TestPoint(name="TP_I2C0_SDA", variant="Pad_1.0x1.0mm", P1=i2c0_sda)
+TestPoint(name="TP_I2C0_SCL", variant="Pad_1.0x1.0mm", P1=i2c0_scl)
+TestPoint(name="TP_3V3_A", variant="Pad_1.5x1.5mm", P1=vdda)
+TestPoint(name="TP_3V3_D", variant="Pad_1.5x1.5mm", P1=vddd)
+TestPoint(name="TP_GND", variant="Pad_1.5x1.5mm", P1=gnd)
+
+MountingHole(name="H1", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H2", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H3", diameter="M2.5", plating="Mechanical", P1=gnd)
+MountingHole(name="H4", diameter="M2.5", plating="Mechanical", P1=gnd)
+Fiducial(name="FID1", variant="1mm_Mask2mm")
+Fiducial(name="FID2", variant="1mm_Mask2mm")
+Fiducial(name="FID3", variant="1mm_Mask2mm")
+
+Board(
+    name="PI_HAT_8X2_HAT_R4_COST_4L",
+    layout_path="layout",
+    layers=4,
+    copper_finish="ENIG",
+)

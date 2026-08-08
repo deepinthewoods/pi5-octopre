@@ -1,0 +1,15 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T07:06:58+0100 **
+** Report includes: Errors **
+
+** Found 0 DRC violations **
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

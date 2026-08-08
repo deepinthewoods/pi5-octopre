@@ -9,11 +9,15 @@ TestPoint = Module("@stdlib/generics/TestPoint.zen")
 MountingHole = Module("@stdlib/generics/MountingHole.zen")
 Fiducial = Module("@stdlib/generics/Fiducial.zen")
 TL074H = Module("../../components/Texas_Instruments/TL074HIDR/TL074HIDR.zen")
-AFEChannel = Module("../../modules/AFEChannel.zen")
+AFEChannel = Module("../../modules/AFEChannelLong.zen")
 
 gnd = Ground("GND")
 v9_raw = Power("AFE_9V_RAW", voltage=Voltage("6-10V (9V nom.)"))
 v9_fused = Power("AFE_9V_FUSED", voltage=Voltage("6-10V (9V nom.)"))
+power_enable_contact = Net("AFE_POWER_ENABLE_CONTACT")
+power_gate = Net("AFE_POWER_GATE")
+power_gpio_base = Net("AFE_POWER_GPIO_BASE")
+pi_afe_power_enable = Net("PI_GPIO4_AFE_POWER_ENABLE")
 v9 = Power("AFE_9V", voltage=Voltage("6-10V (9V nom.)"))
 vref = Net("VREF")
 pip_3v3 = Power("PIP_3V3", voltage=Voltage("3.3V"))
@@ -47,12 +51,6 @@ sig_6 = Net("SIG_CH6")
 sig_7 = Net("SIG_CH7")
 sig_8 = Net("SIG_CH8")
 
-alt_1 = Net("ALT_CH1")
-alt_2 = Net("ALT_CH2")
-alt_3 = Net("ALT_CH3")
-alt_4 = Net("ALT_CH4")
-alt_5 = Net("ALT_CH5")
-alt_6 = Net("ALT_CH6")
 alt_7 = Net("ALT_CH7_MIC")
 alt_8 = Net("ALT_CH8_MIC")
 pip_1 = Net("MIC1_PIP")
@@ -61,6 +59,9 @@ mic_1_tip_nc = Net("MIC1_CTIA_TIP_NC")
 mic_1_ring1_nc = Net("MIC1_CTIA_RING1_NC")
 mic_2_tip_nc = Net("MIC2_CTIA_TIP_NC")
 mic_2_ring1_nc = Net("MIC2_CTIA_RING1_NC")
+mic_esd_nc_1 = Net("MIC_ESD_NC_1")
+mic_esd_nc_2 = Net("MIC_ESD_NC_2")
+mic_esd_pkg_nc = Net("MIC_ESD_PKG_NC")
 
 sum_node = Net("MONO_SUM_NODE")
 sum_inverted = Net("MONO_SUM_INVERTED")
@@ -113,20 +114,19 @@ Component(
     symbol=Symbol(library="../../symbols/pi_hat_passives.kicad_sym", name="POLYFUSE"),
     footprint=File("@kicad-footprints/Fuse.pretty/Fuse_1206_3216Metric.kicad_mod"),
     pins={"P1": v9_raw, "P2": v9_fused},
-    part=Part(mpn="FSMD010-1206-R", manufacturer="Fuzetec Technology"),
-    properties={"Value": "PTC 0.10A HOLD", "LCSC Part": "C220143", "Function": "input fault protection"},
+    part=Part(mpn="nSMD010", manufacturer="TECHFUSE"),
+    properties={"Value": "PTC 0.10A HOLD", "LCSC Part": "C70065", "Function": "input fault protection"},
 )
 
-Mosfet(
+Component(
     name="Q1_REVERSE_PROTECT",
-    package="SOT-23-3",
-    channel="P",
-    D=v9_fused,
-    S=v9,
-    G=gnd,
-    mpn="AO3401A",
-    manufacturer="Alpha & Omega Semiconductor",
-    properties={"LCSC Part": "C15127", "Function": "reverse-polarity high-side protection"},
+    prefix="M",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod"),
+    # AO3401A SOT-23: pin 1 gate, pin 2 source, pin 3 drain.
+    pins={"Pin_1": power_gate, "Pin_2": v9, "Pin_3": v9_fused},
+    part=Part(mpn="AO3401A", manufacturer="Alpha & Omega Semiconductor"),
+    properties={"Value": "AO3401A", "LCSC Part": "C15127", "Function": "reverse-polarity high-side battery switch"},
 )
 
 Capacitor(
@@ -149,9 +149,9 @@ Capacitor(
     package="0603",
     P1=v9,
     P2=gnd,
-    mpn="CL10B104KA8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"LCSC Part": "C1590", "Function": "power entry HF bypass"},
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663", "Function": "power entry HF bypass"},
 )
 
 # Mid-rail reference. Each buffer's 1M bias resistor returns here.
@@ -195,9 +195,9 @@ Capacitor(
     package="0603",
     P1=vref,
     P2=gnd,
-    mpn="CL10B104KA8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"LCSC Part": "C1590"},
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
 )
 
 # Two quad op-amps, each locally bypassed. Pin-to-section mapping is explicit.
@@ -245,9 +245,9 @@ Capacitor(
     package="0603",
     P1=v9,
     P2=gnd,
-    mpn="CL10B104KA8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"LCSC Part": "C1590"},
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
 )
 Capacitor(
     name="C6_U2_BYP",
@@ -257,9 +257,9 @@ Capacitor(
     package="0603",
     P1=v9,
     P2=gnd,
-    mpn="CL10B104KA8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"LCSC Part": "C1590"},
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
 )
 
 # Local mid-rail bypasses keep the distributed 1 Mohm input-bias network and
@@ -273,9 +273,9 @@ for suffix in ("U1", "U2", "SUM"):
         package="0603",
         P1=vref,
         P2=gnd,
-        mpn="CL10B104KA8NNNC",
-        manufacturer="Samsung Electro-Mechanics",
-        properties={"LCSC Part": "C1590", "Function": "local VREF HF bypass"},
+        mpn="CC0603KRX7R9BB104",
+        manufacturer="YAGEO",
+        properties={"LCSC Part": "C14663", "Function": "local VREF HF bypass"},
     )
 
 AFEChannel(
@@ -455,9 +455,9 @@ Capacitor(
     package="0603",
     P1=v9,
     P2=gnd,
-    mpn="CL10B104KA8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"LCSC Part": "C1590"},
+    mpn="CC0603KRX7R9BB104",
+    manufacturer="YAGEO",
+    properties={"LCSC Part": "C14663"},
 )
 Resistor(
     name="R_MONO_ISO",
@@ -511,26 +511,26 @@ Component(
 Capacitor(
     name="C_PIP_LDO_IN",
     value="2.2uF",
-    voltage="25V",
-    dielectric="X7R",
+    voltage="50V",
+    dielectric="X5R",
     package="0805",
     P1=v9,
     P2=gnd,
-    mpn="CL21B225KAFNNNE",
+    mpn="CL21A225KBQNNNE",
     manufacturer="Samsung Electro-Mechanics",
-    properties={"Function": "plug-in-power LDO input bypass"},
+    properties={"LCSC Part": "C377773", "Function": "plug-in-power LDO input bypass"},
 )
 Capacitor(
     name="C_PIP_LDO_OUT",
     value="2.2uF",
-    voltage="25V",
-    dielectric="X7R",
+    voltage="50V",
+    dielectric="X5R",
     package="0805",
     P1=pip_3v3,
     P2=gnd,
-    mpn="CL21B225KAFNNNE",
+    mpn="CL21A225KBQNNNE",
     manufacturer="Samsung Electro-Mechanics",
-    properties={"Function": "plug-in-power LDO stability"},
+    properties={"LCSC Part": "C377773", "Function": "plug-in-power LDO stability"},
 )
 Capacitor(
     name="C_PIP_LDO_BYPASS",
@@ -540,9 +540,9 @@ Capacitor(
     package="0603",
     P1=pip_bypass,
     P2=gnd,
-    mpn="CL10B103KB8NNNC",
-    manufacturer="Samsung Electro-Mechanics",
-    properties={"Function": "plug-in-power LDO noise bypass"},
+    mpn="0603B103K500NT",
+    manufacturer="FH (Guangdong Fenghua Advanced Tech)",
+    properties={"LCSC Part": "C57112", "Function": "plug-in-power LDO noise bypass"},
 )
 
 for suffix, signal, pip in (("1", alt_7, pip_1), ("2", alt_8, pip_2)):
@@ -565,49 +565,16 @@ for suffix, signal, pip in (("1", alt_7, pip_1), ("2", alt_8, pip_2)):
         properties={"Value": "PIP DEFAULT ON - CUT TO DISABLE", "Function": "cuttable and solder-restorable plug-in-power link"},
     )
 
-# Two low-capacitance, bidirectional arrays protect all eight alternate input
-# nodes. Pin 2 is the array's common connection and is returned directly to
-# the local AFE ground plane.
+# The six line-input connectors and their protection now live on the HAT.
+# Only the two local microphone nodes require ESD protection on the AFE.
 Component(
-    name="D_ALT_ESD_1",
+    name="D_MIC_ESD",
     prefix="D",
-    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x05"),
-    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-665.kicad_mod"),
-    pins={"Pin_1": alt_1, "Pin_2": gnd, "Pin_3": alt_2, "Pin_4": alt_3, "Pin_5": alt_4},
-    part=Part(mpn="PESD5V0U4BW,115", manufacturer="Nexperia"),
-    properties={"Value": "PESD5V0U4BW", "LCSC Part": "C552581", "Function": "four-channel low-capacitance alternate-input ESD"},
-)
-Component(
-    name="D_ALT_ESD_2",
-    prefix="D",
-    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x05"),
-    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-665.kicad_mod"),
-    pins={"Pin_1": alt_5, "Pin_2": gnd, "Pin_3": alt_6, "Pin_4": alt_7, "Pin_5": alt_8},
-    part=Part(mpn="PESD5V0U4BW,115", manufacturer="Nexperia"),
-    properties={"Value": "PESD5V0U4BW", "LCSC Part": "C552581", "Function": "four-channel low-capacitance alternate-input ESD"},
-)
-
-Component(
-    name="J_ALT_LINE",
-    prefix="J",
-    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x06_Odd_Even"),
-    footprint=File("@kicad-footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_2x06_P2.54mm_Vertical.kicad_mod"),
-    pins={
-        "Pin_1": alt_1,
-        "Pin_2": gnd,
-        "Pin_3": alt_2,
-        "Pin_4": gnd,
-        "Pin_5": alt_3,
-        "Pin_6": gnd,
-        "Pin_7": alt_4,
-        "Pin_8": gnd,
-        "Pin_9": alt_5,
-        "Pin_10": gnd,
-        "Pin_11": alt_6,
-        "Pin_12": gnd,
-    },
-    properties={"Value": "ALT LINE 1-6 / GND", "Assembly": "DNP - FOOTPRINT ONLY"},
-    dnp=True,
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x06"),
+    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-363_SC-70-6.kicad_mod"),
+    pins={"Pin_1": alt_7, "Pin_2": alt_8, "Pin_3": gnd, "Pin_4": mic_esd_nc_1, "Pin_5": mic_esd_nc_2, "Pin_6": mic_esd_pkg_nc},
+    part=Part(mpn="TPD4E1B06DCKR", manufacturer="Texas Instruments"),
+    properties={"Value": "TPD4E1B06", "LCSC Part": "C840093", "Function": "microphone connector ESD"},
 )
 Component(
     name="J_MIC1",
@@ -714,43 +681,38 @@ Component(
 )
 
 # The bottom-side 8.5 mm socket mates directly with the HAT's top-side male
-# header. R4 keeps buffered pickups on odd pins, adds alternate inputs on even
-# pins 2-16, and retains four ground returns on pins 17-20.
+# header. ALT1-6 are local to the HAT, so this reduced link carries the eight
+# buffered pickups, two AFE microphone inputs, three grounds, and GPIO4 enable.
 Component(
     name="J_AFE_TO_HAT",
     prefix="J",
-    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x10_Odd_Even"),
-    footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/PinSocket_2x10_P2.54mm_Vertical.kicad_mod"),
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x07_Odd_Even"),
+    footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/PinSocket_2x07_P2.54mm_Vertical.kicad_mod"),
     pins={
         "Pin_1": sig_1,
-        "Pin_2": alt_1,
-        "Pin_3": sig_2,
-        "Pin_4": alt_2,
-        "Pin_5": sig_3,
-        "Pin_6": alt_3,
-        "Pin_7": sig_4,
-        "Pin_8": alt_4,
-        "Pin_9": sig_5,
-        "Pin_10": alt_5,
-        "Pin_11": sig_6,
-        "Pin_12": alt_6,
-        "Pin_13": sig_7,
-        "Pin_14": alt_7,
-        "Pin_15": sig_8,
-        "Pin_16": alt_8,
-        "Pin_17": gnd,
-        "Pin_18": gnd,
-        "Pin_19": gnd,
-        "Pin_20": gnd,
+        "Pin_2": sig_2,
+        "Pin_3": sig_3,
+        "Pin_4": sig_4,
+        "Pin_5": gnd,
+        "Pin_6": sig_5,
+        "Pin_7": sig_6,
+        "Pin_8": sig_7,
+        "Pin_9": sig_8,
+        "Pin_10": gnd,
+        "Pin_11": alt_7,
+        "Pin_12": alt_8,
+        "Pin_13": gnd,
+        "Pin_14": pi_afe_power_enable,
     },
-    part=Part(mpn="B254M02-0B20P51-H85C32", manufacturer="JXTCONN"),
-    properties={"Value": "AFE STACK 2x10 SOCKET 8.5mm", "Assembly": "HAND SOLDER"},
+    part=Part(mpn="B254M02-0B14P51-H85C32", manufacturer="JXTCONN"),
+    properties={"Value": "AFE STACK 2x7 SOCKET 8.5mm", "Assembly": "HAND SOLDER"},
 )
 
 # Unpopulated reversible eight-way landing for a remote RJ45 breakout. Six
 # default-DNP links disconnect the unused landing from the passive pickups.
-# Pins 1 and 8 are both ground; reversing the wiring only reverses channels
-# 1-6. The breakout's ninth shield pin is deliberately left unused.
+# The pickup-side adapter bridges pins 1 and 8. Here pin 1 is ground and pin 8
+# is the power-enable contact, so reversing the wiring still enables power and
+# only reverses channels 1-6. The ninth shield pin remains unused.
 for number, pickup, breakout in (
     (1, pickup_1, pickup_breakout_1),
     (2, pickup_2, pickup_breakout_2),
@@ -771,6 +733,61 @@ for number, pickup, breakout in (
         properties={"LCSC Part": "C21189", "Function": "optional RJ45 pickup-link isolation"},
     )
 
+# Either the reversible pickup cable or Pi GPIO4 can enable the AFE battery.
+# The pickup-side RJ45 adapter bridges pins 1 and 8, so cable insertion pulls
+# the PFET gate low in either plug orientation. Q2 provides the same pull-down
+# under software control, with the preamp safely off while the Pi is resetting.
+Resistor(
+    name="R_POWER_ENABLE_SERIES",
+    value="10k",
+    package="0603",
+    P1=power_enable_contact,
+    P2=power_gate,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804", "Function": "RJ45 battery-enable gate protection"},
+)
+Resistor(
+    name="R_POWER_ENABLE_PULLUP",
+    value="100k",
+    package="0603",
+    P1=power_gate,
+    P2=v9_fused,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803", "Function": "battery switch default OFF"},
+)
+Resistor(
+    name="R_POWER_GPIO_BASE",
+    value="10k",
+    package="0603",
+    P1=pi_afe_power_enable,
+    P2=power_gpio_base,
+    mpn="0603WAF1002T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25804", "Function": "Pi GPIO4 preamp-enable base current limit"},
+)
+Resistor(
+    name="R_POWER_GPIO_PULLDOWN",
+    value="100k",
+    package="0603",
+    P1=power_gpio_base,
+    P2=gnd,
+    mpn="0603WAF1003T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C25803", "Function": "software-enable default OFF during Pi reset"},
+)
+Component(
+    name="Q2_SOFTWARE_ENABLE",
+    prefix="Q",
+    symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_01x03"),
+    footprint=File("@kicad-footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod"),
+    # MMBT3904 SOT-23: pin 1 base, pin 2 emitter, pin 3 collector.
+    pins={"Pin_1": power_gpio_base, "Pin_2": gnd, "Pin_3": power_gate},
+    part=Part(mpn="MMBT3904(RANGE:100-300)", manufacturer="JSCJ"),
+    properties={"Value": "MMBT3904", "LCSC Part": "C20526", "Function": "GPIO-isolated preamp power enable"},
+)
+
 Component(
     name="J_RJ45_BREAKOUT",
     prefix="J",
@@ -784,7 +801,7 @@ Component(
         "Pin_5": pickup_breakout_4,
         "Pin_6": pickup_breakout_5,
         "Pin_7": pickup_breakout_6,
-        "Pin_8": gnd,
+        "Pin_8": power_enable_contact,
     },
     properties={"Value": "RJ45 BREAKOUT 1x8 LANDING", "Assembly": "DNP - FOOTPRINT ONLY"},
     dnp=True,

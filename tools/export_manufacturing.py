@@ -50,6 +50,7 @@ BOARDS = {
 # BOM-freeze catalogue mapping. Each code was checked against its exact MPN.
 # Bare DNP landings are retained in the master BOM without an MPN.
 LCSC = {
+    "0603B103K500NT": "C57112",
     "0603B105K160CT": "C108463",
     "0603CG332J500NT": "C190576",
     "0603WAF0000T5E": "C21189",
@@ -69,27 +70,40 @@ LCSC = {
     "7N12288G33YC": "C252357",
     "AO3401A": "C15127",
     "ADS7830IPWR": "C161747",
+    "CH32V003F4P6": "C5187096",
+    "74HC4051DRG": "C19723806",
     "B2B-XH-A (LF)(SN)": "C158012",
     "B254M02-0B20P51-H85C32": "C41426889",
     "C2012C0G1V223J060AC": "C3839201",
+    "GRM21B5C1H223JA01L": "C77069",
     "CAT24C32WI-GT3": "C81193",
     "CA0612KRX7R9BB104": "C541605",
     "CC0603JRNPO9BN102": "C106246",
+    "CC0603KRX7R9BB104": "C14663",
+    "CL10A105KB8NNNC": "C15849",
     "CL10B104KA8NNNC": "C1590",
     "CL10B103KB8NNNC": "C1589",
     "CL21B225KAFNNNE": "C19110",
+    "CL21A225KBQNNNE": "C377773",
+    "CL21A106KAYNNNE": "C15850",
     "CL21B105KAFNNNE": "C116352",
+    "CL21B105KBFNNNE": "C28323",
     "ES8388": "C365736",
     "FSMD010-1206-R": "C220143",
+    "nSMD010": "C70065",
+    "nSMD050": "C69688",
+    "FH-00148": "C2685092",
     "LP5907MFX-3.3/NOPB": "C80670",
     "LP2985-33DBVR": "C95414",
     "M20-9990245": "C3338413",
     "M20-9980545": "C3338551",
     "B-2100S20P-B110": "C124359",
     "MPZ1608S221ATA00": "C76815",
+    "MMBT3904(RANGE:100-300)": "C20526",
     "0ZCJ0050AF2E": "C5118830",
     "PESD5V0U1UL,315": "C85401",
     "PESD5V0U4BW,115": "C552581",
+    "TPD4E1B06DCKR": "C840093",
     "RK09712200MC": "C444934",
     "PJ-313D-6A": "C95463",
     "PJ-313E-8A": "C145815",
@@ -399,7 +413,12 @@ def functional_diagram(board_name: str) -> str:
         <div class="flow"><b>SIG_CH1...8</b><span>J3 individual clean outputs</span>
         <span>active 8:1 phase-correct sum</span><b>J8 MONO OUT</b></div>
         """
-    return """
+    control_adc = (
+        '<span>2 x CH32V003, 10-bit sampled / 8-bit returned</span>'
+        if board_name == "LONG_2L"
+        else '<span>2 x ADS7830, 8-bit</span>'
+    )
+    return f"""
     <div class="flow"><b>Pi 5V</b><span>F1 + LP5907</span><b>CODEC_3V3_A</b>
     <b>Pi 3V3</b><span>ferrite</span><b>CODEC_3V3_D</b></div>
     <div class="flow"><b>AFE SIG_CH1...8 or ALT_CH1...8</b><span>software input selection</span>
@@ -414,7 +433,7 @@ def functional_diagram(board_name: str) -> str:
     <div class="flow"><b>ID_SD / ID_SC</b><span>CAT24C32 @ 0x50</span><b>HAT EEPROM only</b></div>
     <div class="flow"><b>GPIO5/6/12/13/16/17</b><span>6 x 1k series</span>
     <span>J3 unpopulated: 3V3 / six GPIO / GND</span><b>Optional footswitch wiring</b></div>
-    <div class="flow"><b>J2: 16 analog controls</b><span>2 x ADS7830, 8-bit</span>
+    <div class="flow"><b>J2: 16 analog controls</b>{control_adc}
     <span>I2C 0x48 / 0x49</span><b>Firmware controls</b></div>
     """
 

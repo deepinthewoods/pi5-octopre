@@ -1,0 +1,2039 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-07T19:02:42+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "9e1b6b5a-dd41-466e-bcb8-c9a7059a435d"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "70c2b05a-2ea7-4aca-b2c7-bc1a975541c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "8deec6e7-c288-45fe-87d4-cab8744075b5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}

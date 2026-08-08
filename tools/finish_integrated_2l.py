@@ -9,6 +9,13 @@ ROOT = Path(__file__).resolve().parents[1]
 BOARD_PATH = ROOT / "boards" / "INTEGRATED_2L" / "layout" / "layout.kicad_pcb"
 board = pcbnew.LoadBoard(str(BOARD_PATH))
 board.SetCopperLayerCount(2)
+
+# Keep this fabrication fiducial clear of the codec power fanout.  The same
+# coordinate is part of the deterministic placement script; setting it here
+# also makes route-finishing idempotent for sessions imported before the move.
+fid2 = board.FindFootprintByReference("FID2")
+if fid2 is not None:
+    fid2.SetPosition(pcbnew.VECTOR2I_MM(108.0, 108.0))
 # The north-edge fanout uses one 0.116 mm copper-to-edge transition.  The
 # enclosure keeps the PCB edge more than 3 mm from the cast wall, and the
 # intended prototype fab supports a 0.10 mm routed-edge rule.  Retaining that
@@ -53,11 +60,10 @@ for layer, name in ((pcbnew.F_Cu, "GND_TOP"),
         zones = {zone.GetZoneName(): zone for zone in board.Zones()}
     else:
         zones[name].SetNeedRefill(True)
-    # Discard floating copper polygons that do not contain any connected GND
-    # item.  They add no shielding value and create misleading DRC ratsnest
-    # records between otherwise-empty pour fragments.
-    zones[name].SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_AREA)
-    zones[name].SetMinIslandArea(int(5.0e12))  # internal nm²: 5 mm²
+    # Discard every floating copper polygon.  Area-only removal leaves dozens
+    # of disconnected pour fragments on this dense two-layer route, creating
+    # both antenna-like copper and misleading GND ratsnest records.
+    zones[name].SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
     zones[name].SetNeedRefill(True)
 
 # The generic filled-island stitcher finds a narrow candidate beside H1.  Its

@@ -62,6 +62,38 @@ def main():
         afe, 'name="PI_HAT_8X2_AFE_R4_COST_2L"', call="Board"
     )
 
+    # The Pi is below the integrated carrier.  Replace only this board's THT
+    # socket with the tall Samtec SMD socket on B.Cu; the separate R4 HAT
+    # sources and their released manufacturing files remain unchanged.
+    old_pi_footprint = (
+        'footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/'
+        'PinSocket_2x20_P2.54mm_Vertical.kicad_mod"),'
+    )
+    new_pi_footprint = (
+        'footprint=File("../../components/Samtec/'
+        'SSM-120-L-DV-LC-M-TR/'
+        'SSM-120-L-DV-LC-M-TR_Bottom.kicad_mod"),'
+    )
+    if hat.count(old_pi_footprint) != 1:
+        raise RuntimeError("Raspberry Pi footprint declaration changed")
+    hat = hat.replace(old_pi_footprint, new_pi_footprint, 1)
+    old_pi_part = (
+        'part=Part(mpn="2.54-2*20", manufacturer="ZHOURI"),\n'
+        '    properties={"Value": "RASPBERRY PI 40-PIN SOCKET 8.5mm", '
+        '"Assembly": "HAND SOLDER"},'
+    )
+    new_pi_part = (
+        'part=Part(mpn="SSM-120-L-DV-LC-M-TR", manufacturer="Samtec"),\n'
+        '    properties={\n'
+        '        "Value": "RASPBERRY PI 40-PIN SMD SOCKET 7.37mm",\n'
+        '        "Assembly": "JLCPCB GLOBAL SOURCING / CUSTOMER SUPPLIED",\n'
+        '        "LCSC Part": "C5820990",\n'
+        '    },'
+    )
+    if hat.count(old_pi_part) != 1:
+        raise RuntimeError("Raspberry Pi part declaration changed")
+    hat = hat.replace(old_pi_part, new_pi_part, 1)
+
     # Channels 7/8 are the two microphone alternate inputs on the AFE.  The
     # separate-board connector used pin position to bridge these differently
     # named local nets; the combined board names the direct copper explicitly.

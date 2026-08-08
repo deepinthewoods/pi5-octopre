@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 """Finish the two-layer AFE with ground-rich pours on both sides."""
 
+import argparse
 from pathlib import Path
 import pcbnew
 
 
 ROOT = Path(__file__).resolve().parents[1]
-BOARD_PATH = ROOT / "boards" / "AFE_2L" / "layout" / "layout.kicad_pcb"
+parser = argparse.ArgumentParser()
+parser.add_argument(
+    "--board",
+    type=Path,
+    default=ROOT / "boards" / "AFE_2L" / "layout" / "layout.kicad_pcb",
+)
+args = parser.parse_args()
+BOARD_PATH = args.board.resolve()
 board = pcbnew.LoadBoard(str(BOARD_PATH))
 board.SetCopperLayerCount(2)
 
@@ -43,9 +51,15 @@ for layer, name in (
 ):
     if name in zones:
         zones[name].SetPadConnection(pcbnew.ZONE_CONNECTION_FULL)
+        zones[name].SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
         zones[name].SetNeedRefill(True)
     else:
         add_zone(gnd, layer, name)
+
+for zone in board.Zones():
+    if zone.GetNetname() == "GND":
+        zone.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS)
+        zone.SetNeedRefill(True)
 
 pcbnew.ZONE_FILLER(board).Fill(board.Zones())
 pcbnew.SaveBoard(str(BOARD_PATH), board)

@@ -1,0 +1,27 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T11:03:07+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 4 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.1000 mm, 173.3050 mm): Pad 2 [CODEC_3V3_D] of U8 on F.Cu
+    @(194.3500 mm, 176.6250 mm): Pad 1 [CODEC_3V3_D] of C98 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.3500 mm, 173.3050 mm): Pad 7 [LRCK] of U8 on F.Cu
+    @(191.0015 mm, 171.9496 mm): Track [LRCK] on F.Cu, length 0.3693 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.6500 mm, 169.4450 mm): Pad 21 [CODEC4.CODEC4_RIN2_FILTERED] of U8 on F.Cu
+    @(207.5000 mm, 168.9000 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.3588 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(214.1750 mm, 181.0000 mm): Pad 1 [CODEC4_I2C_SDA] of R112 on F.Cu
+    @(197.7032 mm, 169.1029 mm): Track [CODEC4_I2C_SDA] on B.Cu, length 4.7168 mm
+
+** Found 0 Footprint errors **
+
+** End of Report **

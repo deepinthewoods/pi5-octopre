@@ -6,17 +6,34 @@ mix fabrication files between them.
 | Edition | HAT | AFE | Intended use |
 | --- | --- | --- | --- |
 | Premium `R4-6L4L` | 6 layers | 4 layers | Best reference-plane continuity, noise margin, and EMI robustness |
-| Cost `R4-COST-4L2L` | 4 layers | 2 layers | Lower bare-PCB cost with the same circuit and connector placement |
+| Cost `R4-COST-4L2L` | 4 layers | 2 layers | Lower bare-PCB cost and revised split-board connector placement |
 
 The preserved premium release is in `manufacturing/release/R4` and
 `manufacturing/pi-hat-8x2-R4-6L4L-premium-complete.zip`.
 
-The cost HAT retains a near-continuous In1 GND plane. A grouped channel carries
-the four quasi-static `CTRL_WIPER_13` through `CTRL_WIPER_16` nets, and a
-2.31 mm local LRCK bypass clears the codec-4 ground escape. Its In2 layer is
-used for secondary signals and ground-rich fill. The cost AFE relies on broad,
-stitched GND pours on both outer layers and therefore cannot provide the same
-continuous shielding as its four-layer counterpart.
+The current cost edition is fully routed. Both boards pass KiCad DRC with zero
+violations and zero unconnected items. The HAT has a solid outline with a 5 mm
+bottom I/O skirt, alternate line inputs 1-6 and codec line outputs 3-8 on the
+HAT edge, and a single CH32V003 plus two 74HC4051s for the 16 controls. The AFE
+and HAT mate through a straight-through 2x7 stack connector carrying eight
+buffered pickups, two microphone channels, three grounds, and GPIO4
+preamp-power enable.
+
+The cost AFE uses one-sided SMT assembly. Every fitted SMD part is on `B.Cu`;
+the through-hole headers are excluded from the standard JLCPCB CPL and remain
+manual-fit items. `F.Cu` carries crossovers and the primary ground-rich fill,
+with no fitted SMT placements.
+
+The completed HAT uses In1 as its primary ground reference and In2 for
+secondary signals with ground-rich fill. Dense ground-pad cleanup uses twenty
+0.40 mm diameter / 0.20 mm drill mechanically drilled through vias; these are
+within JLCPCB's multilayer capability but may invoke its high-density/extra-cost
+process. The cost AFE relies on broad, stitched GND pours on both outer layers
+and therefore cannot provide the same continuous shielding as its four-layer
+counterpart.
+
+The `R4-COST-4L2L-QUOTE-*` archives are pricing aids only. Their copper is
+incomplete and they must not be fabricated or assembled.
 
 Before volume manufacture of the cost edition, build at least one complete
 stack and compare it with the premium edition for:

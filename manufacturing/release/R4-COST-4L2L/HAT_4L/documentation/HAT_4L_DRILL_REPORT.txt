@@ -1,5 +1,5 @@
 Drill report for layout.kicad_pcb
-Created on 2026-08-07T07:26:10+0100
+Created on 2026-08-08T17:03:21+0100
 
 Copper Layer Stackup:
     =============================================================
@@ -12,12 +12,11 @@ Copper Layer Stackup:
 Drill file 'layout-PTH.drl' contains
     plated through holes:
     =============================================================
-    T1  0.150mm  0.0059"  (197 holes)
-    T2  0.200mm  0.0079"  (101 holes)
-    T3  0.300mm  0.0118"  (167 holes)
-    T4  1.000mm  0.0394"  (94 holes)
+    T1  0.200mm  0.0079"  (20 holes)
+    T2  0.300mm  0.0118"  (256 holes)
+    T3  1.000mm  0.0394"  (112 holes)
 
-    Total plated holes count 559
+    Total plated holes count 388
 
 
 Drill file 'layout-NPTH.drl' contains

@@ -1,0 +1,130 @@
+"""Long-board pickup buffer channel with production-stocked C0G coupling."""
+
+Resistor = Module("@stdlib/generics/Resistor.zen")
+Capacitor = Module("@stdlib/generics/Capacitor.zen")
+
+PICKUP = io("PICKUP", Net)
+VREF = io("VREF", Net)
+GND = io("GND", Net)
+OPAMP_IN_P = io("OPAMP_IN_P", Net)
+OPAMP_IN_N = io("OPAMP_IN_N", Net)
+OPAMP_OUT = io("OPAMP_OUT", Net)
+SIGNAL_OUT = io("SIGNAL_OUT", Net)
+
+channel = config("channel", int)
+
+ac_in = Net("CH{}_AC_IN".format(channel))
+buffered = Net("CH{}_BUFFERED".format(channel))
+ac_out = Net("CH{}_AC_OUT".format(channel))
+
+Component(
+    name="D{}_ESD".format(channel),
+    prefix="D",
+    symbol=Symbol(library="@kicad-symbols/Device.kicad_sym", name="D_TVS"),
+    footprint=File("@kicad-footprints/Diode_SMD.pretty/D_SOD-323.kicad_mod"),
+    pins={"A1": PICKUP, "A2": GND},
+    part=Part(mpn="PESD5V0U1UL,315", manufacturer="Nexperia"),
+    dnp=True,
+    properties={"Value": "LOW-C ESD (OPTIONAL)", "Function": "pickup ESD footprint"},
+)
+
+# Optional series input protection. Fitted by default; replace with 0R only
+# after confirming pickup loading/noise performance on a production harness.
+Resistor(
+    name="R{}_IN_PROTECT".format(channel),
+    value="1k",
+    package="0603",
+    P1=PICKUP,
+    P2=ac_in,
+    mpn="0603WAF1001T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C21190", "Function": "input protection"},
+)
+
+# C0G is mandatory here: microphonic/high-K dielectrics are not substitutes.
+# The 50 V Murata part is equal-or-better than the original 35 V TDK part and
+# is stocked for assembly under LCSC C77069.
+Capacitor(
+    name="C{}_IN_AC".format(channel),
+    value="22nF",
+    voltage="50V",
+    dielectric="C0G",
+    package="0805",
+    P1=ac_in,
+    P2=OPAMP_IN_P,
+    mpn="GRM21B5C1H223JA01L",
+    manufacturer="Murata Electronics",
+    properties={"LCSC Part": "C77069", "Function": "input AC coupling"},
+)
+
+Resistor(
+    name="R{}_BIAS".format(channel),
+    value="1M",
+    package="0603",
+    P1=OPAMP_IN_P,
+    P2=VREF,
+    mpn="0603WAF1004T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22935", "Function": "input bias"},
+)
+
+# Voltage follower: each TL074 section's inverting input senses its own output.
+Resistor(
+    name="R{}_FB".format(channel),
+    value="0ohms",
+    package="0603",
+    P1=OPAMP_IN_N,
+    P2=OPAMP_OUT,
+    mpn="0603WAF0000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C21189", "Function": "unity-gain feedback link"},
+)
+
+Resistor(
+    name="R{}_OUT_ISO".format(channel),
+    value="100ohms",
+    package="0603",
+    P1=OPAMP_OUT,
+    P2=buffered,
+    mpn="0603WAF1000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22775", "Function": "output isolation"},
+)
+
+Component(
+    name="C{}_OUT_AC".format(channel),
+    prefix="C",
+    symbol=Symbol(library="../symbols/pi_hat_passives.kicad_sym", name="C_POLARIZED"),
+    footprint=File("@kicad-footprints/Capacitor_SMD.pretty/CP_Elec_4x5.7.kicad_mod"),
+    pins={"POS": buffered, "NEG": ac_out},
+    part=Part(mpn="16TZV10M4X6.1", manufacturer="Rubycon"),
+    properties={
+        "Value": "10uF 16V",
+        "LCSC Part": "C473154",
+        "Polarity note": "+ toward op-amp",
+    },
+)
+
+Resistor(
+    name="R{}_OUT_DISCHARGE".format(channel),
+    value="1M",
+    package="0603",
+    P1=ac_out,
+    P2=GND,
+    mpn="0603WAF1004T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C22935", "Function": "standalone output reference/discharge"},
+)
+
+# Named signal-out net is separate from the capacitor pad only to preserve a
+# useful probeable boundary in the generated schematic; a 0R link joins them.
+Resistor(
+    name="R{}_OUT_LINK".format(channel),
+    value="0ohms",
+    package="0603",
+    P1=ac_out,
+    P2=SIGNAL_OUT,
+    mpn="0603WAF0000T5E",
+    manufacturer="UNI-ROYAL (Uniroyal Elec)",
+    properties={"LCSC Part": "C21189", "Function": "output routing link"},
+)

@@ -1,0 +1,4681 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-08T11:01:24+0100",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "candidate-063.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [MCLK_CODEC1] of U1 on F.Cu",
+                    "pos": {
+                        "x": 119.15,
+                        "y": 69.43
+                    },
+                    "uuid": "a3b29383-311a-40f2-9019-886faefee76b"
+                },
+                {
+                    "description": "Pad 2 [MCLK_CODEC1] of R60 on F.Cu",
+                    "pos": {
+                        "x": 140.825,
+                        "y": 52.5
+                    },
+                    "uuid": "98273e2e-37e9-4b56-bee0-61122825bacd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Pad 1 [CODEC_3V3_D] of C26 on B.Cu",
+                    "pos": {
+                        "x": 132.35,
+                        "y": 70.5
+                    },
+                    "uuid": "356943f6-2363-4d24-91f1-d06cbfef557e"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 4.6852 mm",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "6c31cadd-1da9-4479-a1bb-2324803a1f7e"
+                },
+                {
+                    "description": "Pad 1 [CODEC1.CODEC1_RIN2_FILTERED] of C18 on B.Cu",
+                    "pos": {
+                        "x": 128.525,
+                        "y": 68.3
+                    },
+                    "uuid": "0072c871-2ea3-4d3c-adb6-e31f2ff78cea"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 4.6852 mm",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "6c31cadd-1da9-4479-a1bb-2324803a1f7e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on B.Cu",
+                    "pos": {
+                        "x": 130.075,
+                        "y": 68.3
+                    },
+                    "uuid": "e97cfdf4-7acb-4c99-bfc2-71167643a725"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [CODEC2.CODEC2_LIN1_FILTERED] of C30 on F.Cu",
+                    "pos": {
+                        "x": 128.225,
+                        "y": 68.0
+                    },
+                    "uuid": "4eb4935e-ada9-41f7-947a-10bd6b8d735c"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Front solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [CODEC2.CODEC2_LIN1_FILTERED] of R5 on F.Cu",
+                    "pos": {
+                        "x": 133.024999,
+                        "y": 67.8
+                    },
+                    "uuid": "ba022631-4185-42e4-ac33-764eb4dbfede"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Track [CODEC2_I2C_SCL] on B.Cu, length 0.7436 mm",
+                    "pos": {
+                        "x": 131.6802,
+                        "y": 69.8149
+                    },
+                    "uuid": "2e3d2b57-8bdf-44d3-93da-73ddac70fdb8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0008 mm)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Track [CODEC2_I2C_SCL] on B.Cu, length 1.8391 mm",
+                    "pos": {
+                        "x": 132.206,
+                        "y": 69.2891
+                    },
+                    "uuid": "6b5473f2-b027-4b54-bf2e-00de0bd5dec0"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Track [CODEC2_I2C_SCL] on B.Cu, length 2.5586 mm",
+                    "pos": {
+                        "x": 133.4894,
+                        "y": 73.0
+                    },
+                    "uuid": "d56a2d77-d224-485d-8677-e56daaac2470"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Items shorting two nets (nets CODEC2.CODEC2_LIN1_FILTERED and CODEC1.CODEC1_RIN2_FILTERED)",
+            "items": [
+                {
+                    "description": "Via [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "62e636c4-0772-40df-aee8-e2bcaef717a5"
+                },
+                {
+                    "description": "Track [CODEC1.CODEC1_RIN2_FILTERED] on B.Cu, length 1.9000 mm",
+                    "pos": {
+                        "x": 128.525,
+                        "y": 68.3
+                    },
+                    "uuid": "95e3c47b-15d9-48c4-9f31-77eeac455e5f"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets CODEC3_I2C_SDA and CODEC2.CODEC2_LIN1_FILTERED)",
+            "items": [
+                {
+                    "description": "Track [CODEC3_I2C_SDA] on In1.Cu, length 4.9729 mm",
+                    "pos": {
+                        "x": 127.2699,
+                        "y": 70.4827
+                    },
+                    "uuid": "11e82210-bf9e-4cb3-bbbe-a610b0cd89a4"
+                },
+                {
+                    "description": "Via [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "62e636c4-0772-40df-aee8-e2bcaef717a5"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Tracks crossing",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Track [ADC_SD0] on B.Cu, length 4.8286 mm",
+                    "pos": {
+                        "x": 128.128199,
+                        "y": 68.9376
+                    },
+                    "uuid": "2d70dfa4-3182-4beb-8770-ba799cca09f8"
+                }
+            ],
+            "severity": "error",
+            "type": "tracks_crossing"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu, length 1.0201 mm",
+                    "pos": {
+                        "x": 128.225,
+                        "y": 68.0
+                    },
+                    "uuid": "4dbd2f23-0d5e-485a-bbce-f45f4f9c1065"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "62e636c4-0772-40df-aee8-e2bcaef717a5"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Via [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "62e636c4-0772-40df-aee8-e2bcaef717a5"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets CODEC2.CODEC2_LIN1_FILTERED and CODEC_3V3_D)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Pad 1 [CODEC_3V3_D] of C26 on B.Cu",
+                    "pos": {
+                        "x": 132.35,
+                        "y": 70.5
+                    },
+                    "uuid": "356943f6-2363-4d24-91f1-d06cbfef557e"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 3.6693 mm",
+                    "pos": {
+                        "x": 132.085199,
+                        "y": 68.6
+                    },
+                    "uuid": "1157b326-d577-4e4c-abe6-8c373660fa36"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets CODEC2.CODEC2_LIN1_FILTERED and GND)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 4.6852 mm",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "6c31cadd-1da9-4479-a1bb-2324803a1f7e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on B.Cu",
+                    "pos": {
+                        "x": 130.075,
+                        "y": 68.3
+                    },
+                    "uuid": "e97cfdf4-7acb-4c99-bfc2-71167643a725"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [CODEC2.CODEC2_LIN1_FILTERED] on B.Cu, length 4.6852 mm",
+                    "pos": {
+                        "x": 127.4,
+                        "y": 68.6
+                    },
+                    "uuid": "6c31cadd-1da9-4479-a1bb-2324803a1f7e"
+                },
+                {
+                    "description": "Zone 'GND_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "8e850d18-3c96-493b-9480-6b4931842798"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [CODEC2.CODEC2_LIN1_FILTERED] of C30 on F.Cu",
+                    "pos": {
+                        "x": 128.225,
+                        "y": 68.0
+                    },
+                    "uuid": "4eb4935e-ada9-41f7-947a-10bd6b8d735c"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (zone clearance 0.1600 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [CODEC2.CODEC2_LIN1_FILTERED] of R5 on F.Cu",
+                    "pos": {
+                        "x": 133.024999,
+                        "y": 67.8
+                    },
+                    "uuid": "ba022631-4185-42e4-ac33-764eb4dbfede"
+                },
+                {
+                    "description": "Zone 'GND_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 44.3
+                    },
+                    "uuid": "dd9a229a-a4f8-4dd3-9e1a-ed822be09d9b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C77",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 86.9
+                    },
+                    "uuid": "06a21edb-c482-479b-a163-733da24a83a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R63",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 55.0
+                    },
+                    "uuid": "0817c68e-e6ce-44ee-8747-1d4e3107e03e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'ES8388'.",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 82.5
+                    },
+                    "uuid": "09cb28a1-a6b0-451b-9d4b-e09b08e65f02"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R37",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 97.5
+                    },
+                    "uuid": "0d2eca65-3224-49d7-bfb1-392a64656168"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Fiducial_1mm_Mask2mm'.",
+            "items": [
+                {
+                    "description": "Footprint FID1",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 57.5
+                    },
+                    "uuid": "0db31bab-a25b-4502-9750-5417218b59f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 68.0
+                    },
+                    "uuid": "0ea3d372-b776-4495-a3c0-5d6386c0b62e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CP_Elec_4x5.7'.",
+            "items": [
+                {
+                    "description": "Footprint C108",
+                    "pos": {
+                        "x": 119.8,
+                        "y": 92.5
+                    },
+                    "uuid": "0eb7c403-92ff-426c-8073-d96847ea3ac1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'SOT-363_SC-70-6'.",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 136.5,
+                        "y": 97.0
+                    },
+                    "uuid": "10ea5d8d-1a62-4ae0-b7ca-ba393d7f1d1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R53",
+                    "pos": {
+                        "x": 139.5,
+                        "y": 89.0
+                    },
+                    "uuid": "131ab9f9-7ce6-4c17-8c0d-5adf4a424abb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TCA9548APWR'.",
+            "items": [
+                {
+                    "description": "Footprint U10",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 54.8
+                    },
+                    "uuid": "152cb142-ba7c-49b0-8a99-929bf8d947cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C14",
+                    "pos": {
+                        "x": 122.1,
+                        "y": 71.9
+                    },
+                    "uuid": "19752a11-d06b-4d40-9812-3dccbc8d87f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C44",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 78.3
+                    },
+                    "uuid": "19aa5622-7a9f-4856-b98b-c1eb5f397a83"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_2x06_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 103.0
+                    },
+                    "uuid": "19b7a0d4-1d89-4f8c-a950-2630d969188c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C100",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 55.2
+                    },
+                    "uuid": "1a98b0fb-7e60-42e0-9a83-6c4be489cde4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP5",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 75.5
+                    },
+                    "uuid": "1b84cdaf-63ef-445a-9975-54e3b21a2bd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C67",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 79.2
+                    },
+                    "uuid": "1ba394d2-9496-4e6c-b5bc-945b64eefac8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R41",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 97.5
+                    },
+                    "uuid": "1cd9d416-a4e2-47b8-a544-bcbb566dcaab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Fiducial_1mm_Mask2mm'.",
+            "items": [
+                {
+                    "description": "Footprint FID2",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 70.0
+                    },
+                    "uuid": "1e81c0a6-f934-4a63-8c49-da44e46472df"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C4",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 64.2
+                    },
+                    "uuid": "219e57e9-804c-4579-89c1-659e3451a45a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_2x06_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J3",
+                    "pos": {
+                        "x": 143.5,
+                        "y": 103.0
+                    },
+                    "uuid": "220764ce-7d5c-4e02-bc2c-8ac9f7b04f86"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C2",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 63.3
+                    },
+                    "uuid": "222069ec-d8c7-400e-9a87-06672b22db5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C62",
+                    "pos": {
+                        "x": 124.3,
+                        "y": 78.3
+                    },
+                    "uuid": "24358b8d-6565-43c8-aa4b-cdcbd49530a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C11",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 61.0
+                    },
+                    "uuid": "2581bb14-a6de-4165-ad63-bc3537d56037"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C110",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 53.5
+                    },
+                    "uuid": "29555197-d78b-47dc-b9f6-4856522c0f1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R51",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 89.0
+                    },
+                    "uuid": "2a8c0c92-f0bc-40c0-ad28-a7b6b88e2442"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C9",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 69.1
+                    },
+                    "uuid": "2ad171fc-3c47-4735-9fa3-f6767917b0d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C93",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 96.0
+                    },
+                    "uuid": "2b4f3391-a6a0-4268-a085-ce41c2a0aea7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R11",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 80.5
+                    },
+                    "uuid": "2e689079-dda2-4c51-acfe-39b792028f0f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C59",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 73.7
+                    },
+                    "uuid": "31d216f3-99b6-473e-af44-cddadc3364e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP3",
+                    "pos": {
+                        "x": 115.5,
+                        "y": 75.5
+                    },
+                    "uuid": "338a8387-bacf-4f53-971c-e8355f3d1fa1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C69",
+                    "pos": {
+                        "x": 135.3,
+                        "y": 86.9
+                    },
+                    "uuid": "3534b710-cda8-46d7-a82d-a6427f8ee805"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C51",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 84.1
+                    },
+                    "uuid": "3735c346-f77f-4326-93b0-09891b529214"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'Fuse_1206_3216Metric'.",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 51.5
+                    },
+                    "uuid": "37598725-8d30-4f0c-b2bd-48de7fff84a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CP_Elec_4x5.7'.",
+            "items": [
+                {
+                    "description": "Footprint C109",
+                    "pos": {
+                        "x": 126.7,
+                        "y": 92.5
+                    },
+                    "uuid": "3aa36265-1b43-4e10-9fea-691f34ab3727"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 135.3,
+                        "y": 71.9
+                    },
+                    "uuid": "3b1cca86-d7a2-4504-a02b-c61d7ab4b95b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R39",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 97.5
+                    },
+                    "uuid": "3cc12c10-fd2b-49ff-a9a9-e1d7a3f58d0c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R7",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 65.5
+                    },
+                    "uuid": "3dbf0f1e-ff67-4a8b-a5fb-3c1ffc86b0b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 89.5
+                    },
+                    "uuid": "3eb81157-56a7-4ae8-bd8a-bbefdc45b05c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_2x07_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 153.0,
+                        "y": 61.0
+                    },
+                    "uuid": "3f3091be-8a3a-4dd9-83e8-b60888ec87b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R54",
+                    "pos": {
+                        "x": 134.5,
+                        "y": 89.0
+                    },
+                    "uuid": "41202237-01ac-4ad5-8b24-24a3b6acb4e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R3",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 65.5
+                    },
+                    "uuid": "4340a4e6-b280-4308-b13f-cc1e5dcd099b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C83",
+                    "pos": {
+                        "x": 135.3,
+                        "y": 78.3
+                    },
+                    "uuid": "44501d20-9746-4f9e-b403-533848f658fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R1",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 67.3
+                    },
+                    "uuid": "44af5f83-ac24-48bf-aa75-4563534f86a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C50",
+                    "pos": {
+                        "x": 126.7,
+                        "y": 85.8
+                    },
+                    "uuid": "465d5d1f-2afd-438e-ac65-5d4de7372d93"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'LP5907MFX-3_3_NOPB'.",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 56.5
+                    },
+                    "uuid": "46e10f37-f399-4ad4-8016-6b026b4f8a10"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C36",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 70.9
+                    },
+                    "uuid": "47ba1520-1366-49ee-9e88-77cbbe52f190"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 70.8
+                    },
+                    "uuid": "4a02f400-98a6-4ca9-a246-ca5ccc1bd8e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R9",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 82.3
+                    },
+                    "uuid": "4abfbf0b-c8eb-4629-9636-c42b6eb3b9f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CAT24C32WI-GT3'.",
+            "items": [
+                {
+                    "description": "Footprint U9",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 54.8
+                    },
+                    "uuid": "4ad98f80-67c6-42db-bcce-3d390fc899fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C46",
+                    "pos": {
+                        "x": 126.7,
+                        "y": 79.2
+                    },
+                    "uuid": "4ca7edc5-53b9-493c-bd11-0ee044274928"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library '7N12288G33YC'.",
+            "items": [
+                {
+                    "description": "Footprint X1",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 54.5
+                    },
+                    "uuid": "54df3061-0239-43c3-aa1a-9a12803f0571"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C78",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 85.9
+                    },
+                    "uuid": "5a5a38f7-4b44-41a6-927c-68d66ca1f183"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C72",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 84.1
+                    },
+                    "uuid": "63d2fafc-02c9-4008-aa26-01599941960b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole_2.7mm_M2.5_DIN965'.",
+            "items": [
+                {
+                    "description": "Footprint H4",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 96.5
+                    },
+                    "uuid": "67c1dc8c-3d72-40ec-b057-423b6c144284"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R61",
+                    "pos": {
+                        "x": 143.2,
+                        "y": 52.5
+                    },
+                    "uuid": "6c136ff4-5ddf-4e5e-ac04-1dff52748400"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PJ-313D-6A'.",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 88.0
+                    },
+                    "uuid": "6d9a3398-f897-4e89-b17e-30da33395329"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole_2.7mm_M2.5_DIN965'.",
+            "items": [
+                {
+                    "description": "Footprint H3",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 96.5
+                    },
+                    "uuid": "6e09f05d-aef0-4ffc-ac2d-4fd86df22e40"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 135.3,
+                        "y": 63.3
+                    },
+                    "uuid": "70f25f5f-dd66-4189-8ed1-d7294a502cdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_2x10_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J4",
+                    "pos": {
+                        "x": 160.5,
+                        "y": 66.0
+                    },
+                    "uuid": "7393007c-cfec-4f99-a4de-48c92fa29892"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'ES8388'.",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 82.5
+                    },
+                    "uuid": "75ea40cc-5cfa-45ef-a3c7-70f976d36772"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CP_Elec_6.3x5.8'.",
+            "items": [
+                {
+                    "description": "Footprint C103",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 76.5
+                    },
+                    "uuid": "779ae272-1c69-4758-8111-9a7552364602"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'CP_Elec_6.3x5.8'.",
+            "items": [
+                {
+                    "description": "Footprint C102",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 66.5
+                    },
+                    "uuid": "7a24b2f3-5f27-409a-9400-b36de7e2f5d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C57",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 85.9
+                    },
+                    "uuid": "7d90a9be-236d-4a5b-ba2f-290bdc653cd7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R5",
+                    "pos": {
+                        "x": 132.199999,
+                        "y": 67.8
+                    },
+                    "uuid": "839fea44-d339-4435-b7dd-c3e8a19a2c6c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PJ-313D-6A'.",
+            "items": [
+                {
+                    "description": "Footprint J6",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 56.0
+                    },
+                    "uuid": "854c68f7-64bd-4fa2-bdfe-240c69fa5807"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_1x03_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J7",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 53.5
+                    },
+                    "uuid": "87066390-9f7c-4fc2-83c0-03f91748d9d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C6",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 71.9
+                    },
+                    "uuid": "881ffbb6-f5d0-47f4-a8d5-40e781e51ef4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP6",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 75.5
+                    },
+                    "uuid": "8913be2b-1d77-4732-8a83-6711748a228d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole_2.7mm_M2.5_DIN965'.",
+            "items": [
+                {
+                    "description": "Footprint H2",
+                    "pos": {
+                        "x": 161.5,
+                        "y": 47.5
+                    },
+                    "uuid": "8a915d66-3b14-49d1-a813-f5c07f126edd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP12",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 89.0
+                    },
+                    "uuid": "8b5cdee7-2f5a-4360-b0e7-d9a360d98f38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP16",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 60.5
+                    },
+                    "uuid": "8c74686b-4eac-45f7-bc68-8bd8087f4f56"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C42",
+                    "pos": {
+                        "x": 141.1,
+                        "y": 67.5
+                    },
+                    "uuid": "8f116a65-2d0b-403e-a584-09f5f6d48bca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C21",
+                    "pos": {
+                        "x": 124.6,
+                        "y": 67.5
+                    },
+                    "uuid": "90e85c9f-2cac-4c3e-8ba9-d2d99f2d9d5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C8",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 70.8
+                    },
+                    "uuid": "9108894f-7fc4-4935-8cd0-70e05f7182bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C111",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 58.2
+                    },
+                    "uuid": "91fb1aa9-9fdc-4928-ade7-3ee7c836f2bb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP2",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 94.5
+                    },
+                    "uuid": "93c6cc76-3500-450e-a73d-9386a1664d4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C25",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 64.2
+                    },
+                    "uuid": "94ec0d24-a808-410c-81d0-d15769eed2bd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R15",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 80.5
+                    },
+                    "uuid": "95823cc7-0e4f-42d6-918a-476783d8da09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 156.6,
+                        "y": 50.3
+                    },
+                    "uuid": "9a894f0e-d563-49d0-9648-71fb2c5c1ab9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C63",
+                    "pos": {
+                        "x": 126.8,
+                        "y": 82.5
+                    },
+                    "uuid": "9beaf9fc-855b-49e6-8593-0b7aa84f2d35"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TSSOP-20_4.4x6.5mm_P0.65mm'.",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 84.0
+                    },
+                    "uuid": "9ee6f7ba-604e-46ae-baa0-f3205a28b147"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C99",
+                    "pos": {
+                        "x": 151.5,
+                        "y": 55.2
+                    },
+                    "uuid": "9fda3e4e-ca2b-4d05-9718-6d8af542cd93"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R38",
+                    "pos": {
+                        "x": 112.5,
+                        "y": 97.5
+                    },
+                    "uuid": "a00a7f6a-2abe-4e20-ad53-46f62110143d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C53",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 71.16
+                    },
+                    "uuid": "a8120898-a459-49ad-b3f2-fe771492891a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C94",
+                    "pos": {
+                        "x": 147.0,
+                        "y": 94.0
+                    },
+                    "uuid": "a949f209-34b4-4aaf-a660-225a6ab71bf6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP7",
+                    "pos": {
+                        "x": 133.5,
+                        "y": 76.5
+                    },
+                    "uuid": "b210b55c-2c25-4bb4-8755-51b639144cb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'SOT-363_SC-70-6'.",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 97.0
+                    },
+                    "uuid": "b8008967-68be-4e5a-a038-aecd48e43bcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'MountingHole_2.7mm_M2.5_DIN965'.",
+            "items": [
+                {
+                    "description": "Footprint H1",
+                    "pos": {
+                        "x": 103.5,
+                        "y": 47.5
+                    },
+                    "uuid": "ba00997c-290e-473a-a2d8-76c973049798"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C84",
+                    "pos": {
+                        "x": 140.5,
+                        "y": 82.5
+                    },
+                    "uuid": "bcc5a274-dc07-4719-9530-7a1aa88b3451"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C17",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 63.54
+                    },
+                    "uuid": "be92a913-cecc-4f10-bf8a-0659083cbbcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'ES8388'.",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 67.5
+                    },
+                    "uuid": "be9b25d5-35ec-4582-a706-07139bf1990e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 63.3
+                    },
+                    "uuid": "c0d13e2c-f2bd-455d-a595-ada2fb2dd00a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R62",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 55.0
+                    },
+                    "uuid": "c15f27cd-3132-49b2-9cbd-d20f2a0dd9c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C15",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 70.9
+                    },
+                    "uuid": "c1e884dd-1345-4bde-a5a7-9803e4d50ece"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 68.62
+                    },
+                    "uuid": "c2afcf3c-e374-4eb5-b70f-d8c6b5ebb1d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C92",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 96.0
+                    },
+                    "uuid": "c3bc62e0-2313-4539-86e3-1bbdc2c5fb04"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C91",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 82.5
+                    },
+                    "uuid": "c5dca288-06c8-4413-9154-3eb40b180773"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R13",
+                    "pos": {
+                        "x": 132.1,
+                        "y": 82.3
+                    },
+                    "uuid": "c70564bd-2d1a-4eed-b37b-bc833734a276"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint FB1",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 53.0
+                    },
+                    "uuid": "cc37b59d-2e24-4f38-b85c-77c36787fc58"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint FB2",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 92.0
+                    },
+                    "uuid": "cdfb64ab-ddb8-48b8-a4e3-dc5b085c3d38"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C71",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 85.8
+                    },
+                    "uuid": "d005028f-1470-4eab-b339-6fe1f6cf45a7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R64",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 57.0
+                    },
+                    "uuid": "d195b3be-3a6e-401d-83b1-062370e01d4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C80",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 78.78
+                    },
+                    "uuid": "d200768f-3273-40b9-9aff-fcd5ddc3216d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinHeader_1x03_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 82.5
+                    },
+                    "uuid": "d2317ccd-3ce1-4740-8356-d958e3c7d968"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP1",
+                    "pos": {
+                        "x": 109.5,
+                        "y": 95.5
+                    },
+                    "uuid": "d3858105-7f5a-4d63-9c16-1780af8db1ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP18",
+                    "pos": {
+                        "x": 136.5,
+                        "y": 60.5
+                    },
+                    "uuid": "d3af8b73-592f-4939-9bd0-24599a2fae28"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 71.9
+                    },
+                    "uuid": "d4287cd0-94a0-4734-8cae-55411448c4ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP15",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 60.5
+                    },
+                    "uuid": "d5cc3230-2608-4141-8083-8db99df95a7e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'ES8388'.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 120.5,
+                        "y": 67.5
+                    },
+                    "uuid": "d62c31c4-f663-441a-8b3f-3e4505a5fd96"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C65",
+                    "pos": {
+                        "x": 138.6,
+                        "y": 78.3
+                    },
+                    "uuid": "d8e257e5-aedc-43e6-b60b-14277d3f1b85"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C107",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 56.5
+                    },
+                    "uuid": "db28e663-45bd-4d6d-b72f-9e0761667eeb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C32",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 66.08
+                    },
+                    "uuid": "e0a684f4-6239-4b68-91c0-1feadb9a41ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C74",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 76.24
+                    },
+                    "uuid": "e29ac33e-0aab-4078-869f-559163960162"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R20",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 83.5
+                    },
+                    "uuid": "e4ae057c-3993-49a2-868d-2cda77f010f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R59",
+                    "pos": {
+                        "x": 136.7,
+                        "y": 73.6
+                    },
+                    "uuid": "e9095ed3-a582-42bb-90fd-27423d4e6dce"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP4",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 75.5
+                    },
+                    "uuid": "eca82e7b-01f2-438f-84d9-1849be6f2482"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C56",
+                    "pos": {
+                        "x": 124.3,
+                        "y": 86.9
+                    },
+                    "uuid": "edf06bfc-6135-4ead-ba60-2d5ae27c932a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP17",
+                    "pos": {
+                        "x": 136.7,
+                        "y": 76.5
+                    },
+                    "uuid": "f050b666-cc02-411d-83d1-a353c0c1225f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C48",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 86.9
+                    },
+                    "uuid": "f06a97f8-d2bf-4914-b716-05a4b026fb16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C105",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 56.5
+                    },
+                    "uuid": "f74c78cb-97e2-4c5d-bd56-43bbf2289ba3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C20",
+                    "pos": {
+                        "x": 122.1,
+                        "y": 63.3
+                    },
+                    "uuid": "f7903e56-b160-47ea-bef2-88403a998c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R42",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 97.5
+                    },
+                    "uuid": "f7be1648-c6f9-4ff5-98d1-6b158f7fe549"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R40",
+                    "pos": {
+                        "x": 119.5,
+                        "y": 97.5
+                    },
+                    "uuid": "f92f21ff-a9c0-4e9a-bf2e-7b12b2f13523"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R21",
+                    "pos": {
+                        "x": 133.5,
+                        "y": 73.6
+                    },
+                    "uuid": "fa06120c-52cf-4a3c-957e-141536a2a592"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R52",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 89.0
+                    },
+                    "uuid": "fa639087-2a20-473d-8bb5-b340862813ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R60",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 52.5
+                    },
+                    "uuid": "fc71042b-6cb2-411c-af98-6b518e0486e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C70",
+                    "pos": {
+                        "x": 140.7,
+                        "y": 85.5
+                    },
+                    "uuid": "007887d4-48dd-430b-b2e3-3a2cc96f01f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R6",
+                    "pos": {
+                        "x": 142.3,
+                        "y": 66.7
+                    },
+                    "uuid": "00d55ccb-84dc-4486-a0fb-2f1b692d42b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C26",
+                    "pos": {
+                        "x": 133.3,
+                        "y": 70.5
+                    },
+                    "uuid": "02b175ef-1b4b-41fd-b701-69b5e4382bcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R55",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 91.0
+                    },
+                    "uuid": "04fbbaef-2868-488c-9133-d2b876ed0039"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R24",
+                    "pos": {
+                        "x": 155.5,
+                        "y": 88.4
+                    },
+                    "uuid": "0a739389-3375-4072-8999-ec8853cc31a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP9",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 80.0
+                    },
+                    "uuid": "0c68db23-531a-4885-85ff-76dad86b2cc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R44",
+                    "pos": {
+                        "x": 110.2,
+                        "y": 62.0
+                    },
+                    "uuid": "0de831a3-e6f5-4b9e-99ee-6e70a002e02d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP14",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 78.0
+                    },
+                    "uuid": "103b049f-3ff6-4af8-adc6-aa2d8e5f1b6b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 98.0
+                    },
+                    "uuid": "11102252-2813-4fcc-905e-017c92965254"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_Array_Convex_4x0612'.",
+            "items": [
+                {
+                    "description": "Footprint C98",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 88.5
+                    },
+                    "uuid": "112a6010-85d3-48b3-8ca0-2d2ef2f61591"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C45",
+                    "pos": {
+                        "x": 126.4,
+                        "y": 79.5
+                    },
+                    "uuid": "11a064dc-43d1-4a06-b6b5-47dc807a8d16"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_Array_Convex_4x0612'.",
+            "items": [
+                {
+                    "description": "Footprint C97",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 88.5
+                    },
+                    "uuid": "11a67b1e-bdd6-4a29-a587-ccee3133d240"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP8",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 80.0
+                    },
+                    "uuid": "19a532de-d997-481f-a099-dd704813fc43"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C101",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 58.0
+                    },
+                    "uuid": "1d86c785-148a-4040-86eb-af1fe66b04d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C58",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 74.5
+                    },
+                    "uuid": "1f69f1e3-bf66-4222-be91-abbc4403ff00"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R10",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 81.7
+                    },
+                    "uuid": "200cfe29-62c9-4956-a20b-a1374b7ee61e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R8",
+                    "pos": {
+                        "x": 142.3,
+                        "y": 68.3
+                    },
+                    "uuid": "215d474e-bb51-460c-95ea-f1c4c871c3ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C64",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 79.5
+                    },
+                    "uuid": "25cc5c01-e6ff-49dc-8d2e-2b08da2aa6a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R23",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 86.0
+                    },
+                    "uuid": "262f7317-98d3-46c0-b2ad-2ec2e2856a49"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C54",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 81.7
+                    },
+                    "uuid": "2964af2a-241d-46da-8659-50feef37b1cb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R17",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 71.0
+                    },
+                    "uuid": "2d86756c-f054-463d-94de-cb5794d3d077"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R30",
+                    "pos": {
+                        "x": 155.5,
+                        "y": 95.6
+                    },
+                    "uuid": "2df6a2a2-15f1-4c0b-820f-a2aee34cf16f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.0x1.0mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP13",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 78.0
+                    },
+                    "uuid": "335c48a9-d6b2-405a-8fee-c61351aba5e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C79",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 74.5
+                    },
+                    "uuid": "3b8cf8c6-12db-4b9a-ac78-ba34d2dacf20"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C85",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 86.0
+                    },
+                    "uuid": "3fd24ea2-fc10-4ec0-b789-98c4614eff0d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C81",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 77.5
+                    },
+                    "uuid": "402700fe-2ec6-4b2c-9118-2025e80a8ea8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C39",
+                    "pos": {
+                        "x": 145.8,
+                        "y": 68.3
+                    },
+                    "uuid": "469c656f-bf0d-42c9-9225-85561f7404b8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C22",
+                    "pos": {
+                        "x": 133.3,
+                        "y": 64.5
+                    },
+                    "uuid": "47afc27d-b178-4158-aef0-0e8ad839f0b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R16",
+                    "pos": {
+                        "x": 142.3,
+                        "y": 83.3
+                    },
+                    "uuid": "4942db61-fd12-4d7f-8d48-32f2ea938cae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C52",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 74.5
+                    },
+                    "uuid": "4e837ef1-d2cd-4ef7-9005-1e0d26257d29"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'SOIC-16_3.9x9.9mm_P1.27mm'.",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 94.0
+                    },
+                    "uuid": "509d2d7e-4b5d-493e-bf54-1737e1ddae53"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R29",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 93.2
+                    },
+                    "uuid": "59b83561-475f-4cad-9f75-b8ef99c92127"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C60",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 83.3
+                    },
+                    "uuid": "5b9792d5-5479-4b1b-bb7d-151b8d6dddb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R18",
+                    "pos": {
+                        "x": 145.5,
+                        "y": 71.0
+                    },
+                    "uuid": "61921756-be47-45c2-8e79-a75a5b4cfe49"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R45",
+                    "pos": {
+                        "x": 106.8,
+                        "y": 81.8
+                    },
+                    "uuid": "61eb307a-04b6-4787-8532-d454cdc61b9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C88",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 93.2
+                    },
+                    "uuid": "62f0ae2c-b5b7-4667-a2fb-f19731720349"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 70.5
+                    },
+                    "uuid": "6711d21c-5304-4d2e-8f93-8626485b9f8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R43",
+                    "pos": {
+                        "x": 106.8,
+                        "y": 62.0
+                    },
+                    "uuid": "67d520e1-5d1b-4e9d-93af-d2774b34c286"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R58",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 91.0
+                    },
+                    "uuid": "6840b868-2679-419a-9cc2-3a2e47a235e4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R27",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 90.8
+                    },
+                    "uuid": "689d4d2d-92f0-4ecf-a6da-7ab7bdd43a67"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C43",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 79.5
+                    },
+                    "uuid": "69683917-e0e7-4ca0-9fc9-dfe303fd23f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C16",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 74.5
+                    },
+                    "uuid": "6c04ebc9-6236-4519-9cf6-64f8b0d412cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 64.5
+                    },
+                    "uuid": "6f1c4f55-bc66-47bb-9ac1-a14250ec89a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C12",
+                    "pos": {
+                        "x": 129.3,
+                        "y": 66.7
+                    },
+                    "uuid": "70a0945f-3113-45e5-91ac-fbecd23cf7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R49",
+                    "pos": {
+                        "x": 135.3,
+                        "y": 73.0
+                    },
+                    "uuid": "7223c4a8-cf4d-445f-bec8-8067fe56ec81"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint FB3",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 70.5
+                    },
+                    "uuid": "730af71f-af93-4bfe-b206-bcf1ba218525"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C73",
+                    "pos": {
+                        "x": 131.0,
+                        "y": 74.5
+                    },
+                    "uuid": "76f4492f-eb31-4a38-bd75-a9c335189f7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R2",
+                    "pos": {
+                        "x": 125.8,
+                        "y": 66.7
+                    },
+                    "uuid": "78d24d34-f8b8-40a3-9153-4d76d4b0463c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R65",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 52.0
+                    },
+                    "uuid": "7e04084a-f881-4d33-8fa7-38880e4c565f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C7",
+                    "pos": {
+                        "x": 124.2,
+                        "y": 70.5
+                    },
+                    "uuid": "7fa56df5-d11d-4a25-bc50-524f0a3db392"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C10",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 74.5
+                    },
+                    "uuid": "806c3cae-ec6d-4120-9845-64d6dc2321d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R12",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 83.3
+                    },
+                    "uuid": "861f2336-e1a8-4770-bb2d-6b33b4d32741"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C18",
+                    "pos": {
+                        "x": 129.3,
+                        "y": 68.3
+                    },
+                    "uuid": "8638bf6c-3c0b-402d-85c7-e01e70044bb2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C68",
+                    "pos": {
+                        "x": 133.3,
+                        "y": 85.5
+                    },
+                    "uuid": "893c610a-9668-4311-9933-9f76a0dfac77"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R4",
+                    "pos": {
+                        "x": 125.8,
+                        "y": 68.3
+                    },
+                    "uuid": "8969bbe0-3611-4fff-b6a0-ced3f7d4e2fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'TestPoint_Pad_1.5x1.5mm'.",
+            "items": [
+                {
+                    "description": "Footprint TP11",
+                    "pos": {
+                        "x": 121.8,
+                        "y": 60.5
+                    },
+                    "uuid": "8dc4105b-ade9-41b1-8b88-b206d9b7c5f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'PinSocket_2x20_P2.54mm_Vertical'.",
+            "items": [
+                {
+                    "description": "Footprint J10",
+                    "pos": {
+                        "x": 108.37,
+                        "y": 48.77
+                    },
+                    "uuid": "8f5c5be9-515b-4d41-86e8-440091c527af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R50",
+                    "pos": {
+                        "x": 138.7,
+                        "y": 73.0
+                    },
+                    "uuid": "9425a916-83dc-4b29-848a-3a48eb7f5800"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 118.8,
+                        "y": 73.0
+                    },
+                    "uuid": "944d6a92-4422-4733-a62a-f4b7fa03899c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 74.5
+                    },
+                    "uuid": "98c25d57-2b32-4e27-ab35-33720e03c27c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C55",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 85.5
+                    },
+                    "uuid": "9928abc1-5e05-4a71-8903-263ffb0cfa14"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C86",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 88.4
+                    },
+                    "uuid": "9c55977d-ac9a-45d6-a3c0-dfb9872a6f42"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R19",
+                    "pos": {
+                        "x": 125.3,
+                        "y": 88.0
+                    },
+                    "uuid": "a6d90e32-6388-4751-b5f2-831eb9bbd150"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R28",
+                    "pos": {
+                        "x": 155.5,
+                        "y": 93.2
+                    },
+                    "uuid": "b09da98f-5ac4-4c88-9181-71564ea9dd5b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C66",
+                    "pos": {
+                        "x": 140.7,
+                        "y": 79.5
+                    },
+                    "uuid": "b3d1aa5c-9c8f-4827-931b-02e251c4cf18"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R14",
+                    "pos": {
+                        "x": 142.3,
+                        "y": 81.7
+                    },
+                    "uuid": "b5e9b883-9fa1-4681-8f93-7abde775de2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C5",
+                    "pos": {
+                        "x": 116.8,
+                        "y": 70.5
+                    },
+                    "uuid": "b69d6200-923d-4c40-8517-4af6baefeff0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R26",
+                    "pos": {
+                        "x": 155.5,
+                        "y": 90.8
+                    },
+                    "uuid": "b6fede89-d751-436f-95de-8ac7b854ff0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C90",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 98.0
+                    },
+                    "uuid": "b7cdf307-34fe-4528-a759-809404b676a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C75",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 74.5
+                    },
+                    "uuid": "b8d84cc6-3935-4912-9ae3-c432d4b2e104"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_0603_1608Metric'.",
+            "items": [
+                {
+                    "description": "Footprint R36",
+                    "pos": {
+                        "x": 120.2,
+                        "y": 58.0
+                    },
+                    "uuid": "b9829efe-1a24-42ba-8218-14f2b80fa599"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'R_Array_Convex_4x0612'.",
+            "items": [
+                {
+                    "description": "Footprint C95",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 88.5
+                    },
+                    "uuid": "bbbf4ca2-108a-4be1-bec1-5c7e2d635a1e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "The current configuration does not include the footprint library 'C_0805_2012Metric'.",
+            "items": [
+                {
+                    "description": "Footprint C104",
+                    "pos": {
+                        "x": 157.0,
+                        "y": 53.8
+                    },
+                    "uuid": "bdee20c6-a753-4969-9d50-9af28b903c47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        }
+    ]
+}

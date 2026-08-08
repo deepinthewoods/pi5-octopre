@@ -2,11 +2,13 @@
 """Place the single-board R4 AFE + HAT prototype for a Hammond 1590XX.
 
 The script starts from the generated, unrouted integrated board and reuses the
-verified local geometry of the cost AFE and HAT layouts.  The AFE is rotated
-through 90 degrees into the west side of the enclosure and the HAT is moved
-into the north-east side.  A handful of enclosure and Pi mechanical items are
-then placed explicitly.  Every fitted component is on the front side so the
-prototype can be assembled from one side.
+verified functional grouping of the cost AFE and HAT layouts.  The AFE is
+rotated through 90 degrees into the west side of the enclosure and both source
+layouts are expanded to use the full 1590XX PCB area.  The Raspberry Pi hangs
+below the carrier, so its projected board outline is a documentation reference,
+not a front-side component keepout.  Every fitted component is on the front
+side so the prototype can be assembled from one side.  The Pi mating socket is
+the sole exception: it is necessarily fitted to B.Cu, facing the Pi below.
 """
 
 from pathlib import Path
@@ -57,11 +59,30 @@ def put_front(fp, x, y, rotation):
     fp.Reference().SetVisible(True)
 
 
+def put_back(fp, x, y, rotation):
+    """Move the underside Pi mating connector to B.Cu."""
+    fp.SetPosition(mm(x, y))
+    if not fp.IsFlipped():
+        fp.Flip(fp.GetPosition(), False)
+    fp.SetOrientationDegrees(rotation % 360)
+    fp.Reference().SetLayer(pcbnew.B_Fab)
+    fp.Reference().SetVisible(True)
+
+
 def place_path(path, x, y, rotation=0):
     fp = integrated_paths.get(path)
     if fp is None:
         raise RuntimeError(f"missing integrated footprint path {path}")
     put_front(fp, x, y, rotation)
+    placed.add(path)
+    return fp
+
+
+def place_path_back(path, x, y, rotation=0):
+    fp = integrated_paths.get(path)
+    if fp is None:
+        raise RuntimeError(f"missing integrated footprint path {path}")
+    put_back(fp, x, y, rotation)
     placed.add(path)
     return fp
 
@@ -72,15 +93,24 @@ def source_pose(fp):
 
 
 def hat_transform(x, y, rotation):
-    # Original HAT x=100..165, y=44..100 -> enclosure north-east island.
-    return x + 60.0, y + 59.5, rotation
+    # Original HAT x=100..165, y=44..100 -> enclosure east side x=160..225,
+    # y=104..202.  Expanding the vertical pitch moves the second codec row and
+    # control circuitry into the area above the underside-mounted Pi instead
+    # of compressing the whole HAT into the north half of the carrier.
+    return x + 60.0, 104.0 + (y - 44.0) * 1.75, rotation
 
 
 def afe_transform(x, y, rotation):
-    # Screen-coordinate clockwise 90-degree rotation about (100, 44).
-    # Original AFE x=100..185, y=44..100 -> west island x=100..156,
-    # y=111..196.  The former stack edge faces the HAT.
-    return 156.0 - (y - 44.0), 111.0 + (x - 100.0), rotation - 90.0
+    # Screen-coordinate clockwise 90-degree rotation about (100, 44), expanded
+    # over nearly the full board height.  Original AFE x=100..185, y=44..100
+    # becomes approximately x=100..166, y=104..204.  The former stack edge
+    # still faces the HAT, but the two placement regions may share a broad
+    # central band rather than meeting at an artificial routing bottleneck.
+    return (
+        166.0 - (y - 44.0) * (66.0 / 56.0),
+        104.0 + (x - 100.0) * (100.0 / 85.0),
+        rotation - 90.0,
+    )
 
 
 # Generated layouts can carry auto-placement coordinates, but must not carry
@@ -112,10 +142,14 @@ for path, fp in afe_paths.items():
     place_path(integrated_path, *afe_transform(*source_pose(fp)))
 
 
-# Raspberry Pi 5 official mounting pattern.  The Pi board spans x=139..224,
-# y=149.5..205.5.  Its USB-C connector reaches the south enclosure wall and
-# the USB/Ethernet bank faces east, clear of the south-east screw boss.
-place_path("J_PI", 147.37, 154.27, 90)
+# Raspberry Pi 5 official mounting pattern.  The Pi hangs below the carrier
+# and spans x=139..224, y=149.5..205.5.  Front-side components are permitted
+# throughout that projection.  Its USB-C connector reaches the south enclosure
+# wall and the USB/Ethernet bank faces east, clear of the south-east screw boss.
+# The custom footprint origin is the header centre.  Its bottom-side-specific
+# numbering puts physical socket pin 1 at (147.37, 154.27), pin 2 directly
+# south at (147.37, 156.81), and pins 39/40 at the east end.
+place_path_back("J_PI", 171.5, 155.54, 0)
 for path, x, y in (
     ("H1.MH", 142.5, 153.0),
     ("H2.MH", 200.5, 153.0),
@@ -157,18 +191,18 @@ for index, suffix in enumerate((
     place_path(f"R_FOOTSW_{suffix}.R", 154.0 + (index % 3) * 3.2,
                112.0 + (index // 3) * 2.6)
 
-# Preserve four source-side placements that otherwise become unnecessarily
-# remote when the former underside passives are packed onto F.Cu.  These short
-# local links are more important than retaining the original reverse-side
-# visual pattern.
-critical_fixed = {
-    "AFE_CH2.R2_BIAS.R": (143.8, 148.0, 0),
-    "CODEC2.C2_RIN2_RF.C": (192.5, 123.0, 90),
-    "R_ADC2.R": (187.0, 143.35, 0),
-    "R_I2C0_SCL.R": (192.0, 118.5, 0),
-}
+# The earlier dense placement needed route-specific exceptions here.  The
+# expanded placement deliberately returns those parts to their functional
+# source groups; no routing workaround is baked into component placement.
+critical_fixed = {}
 for path, pose in critical_fixed.items():
     place_path(path, *pose)
+
+# Spread the assembly fiducials over the board.  FID2's transformed source
+# position sits in the codec fanout; the north-west corner is mechanically
+# clear and prevents the autorouted power trace from entering its 0.5 mm
+# copper/solder-mask clearance.
+place_path("FID2.FID", 108.0, 108.0, 0)
 
 
 def courtyard_box(fp):
@@ -187,7 +221,7 @@ def courtyard_box(fp):
     )
 
 
-def boxes_overlap(a, b, gap=0.20):
+def boxes_overlap(a, b, gap=0.35):
     return (
         a[0] < b[2] + gap and a[2] + gap > b[0]
         and a[1] < b[3] + gap and a[3] + gap > b[1]
@@ -286,8 +320,8 @@ def repack_front_passives():
         ox, oy = origin.x / 1e6, origin.y / 1e6
         original_rotation = fp.GetOrientationDegrees()
 
-        # Search in increasing distance.  AFE and HAT parts remain on their
-        # own side of the board except for the narrow direct-interface band.
+        # Search in increasing distance.  Functional AFE/HAT grouping is
+        # retained, but a broad shared band prevents a routing choke point.
         offsets = [(0.0, 0.0)]
         step = 0.5
         for ring in range(1, 49):
@@ -301,9 +335,9 @@ def repack_front_passives():
         found = None
         for dx, dy in offsets:
             candidate_x, candidate_y = ox + dx, oy + dy
-            if path.startswith("AFE_") and candidate_x > 158.5:
+            if path.startswith("AFE_") and candidate_x > 170.0:
                 continue
-            if not path.startswith("AFE_") and candidate_x < 157.5:
+            if not path.startswith("AFE_") and candidate_x < 148.0:
                 continue
             for rotation in (original_rotation, original_rotation + 90.0):
                 fp.SetPosition(mm(candidate_x, candidate_y))
@@ -371,20 +405,20 @@ def add_text(text, x, y, size=0.9, rotation=0, justify=None,
 for start, end in zip(outline, outline[1:] + outline[:1]):
     add_line(start, end)
 
-# Fabrication/mechanical references: Pi plan outline, connector faces, and the
-# enclosure's nominal 139 x 115 mm internal wall.  These do not create slots.
+# Fabrication/mechanical references: underside Pi plan outline, connector
+# faces, and the enclosure's nominal 139 x 115 mm internal wall.  The Pi
+# rectangle is explicitly not a top-side placement keepout.  These do not
+# create slots.
 add_rect(139.0, 149.5, 224.0, 205.5, pcbnew.Dwgs_User, 0.25)
 add_rect(93.5, 93.5, 232.5, 208.5, pcbnew.Cmts_User, 0.20)
-add_text("RASPBERRY PI 5 ABOVE", 181.5, 177.5, 1.0,
+add_text("RASPBERRY PI 5 BELOW - TOP COMPONENTS PERMITTED", 181.5, 199.0, 0.8,
          layer=pcbnew.Dwgs_User)
 add_text("USB-C -> SOUTH WALL", 160.0, 204.0, 0.8,
          layer=pcbnew.Dwgs_User)
 add_text("USB / ETHERNET -> EAST WALL", 222.5, 171.0, 0.8, 90,
          layer=pcbnew.Dwgs_User)
 
-add_text("AFE + PI HAT R4 2L PROTOTYPE", 112.0, 106.0, 0.9,
-         justify="left")
-add_text("1590XX / COMPONENTS THIS SIDE", 112.0, 108.0, 0.8,
+add_text("R4 INTEGRATED 2L / 1590XX", 153.0, 202.0, 0.8,
          justify="left")
 add_text("MIC 1", 116.0, 200.0, 0.8)
 add_text("MIC 2", 132.0, 200.0, 0.8)
@@ -399,6 +433,6 @@ board.GetDesignSettings().SetGridOrigin(mm(100.0, 103.5))
 
 pcbnew.SaveBoard(str(BOARD_PATH), board)
 print(
-    f"Placed {len(placed)} front-side footprints in a 1590XX envelope; "
-    f"repacked {moved_passives} passives"
+    f"Placed {len(placed) - 1} front-side footprints plus the B.Cu Pi socket "
+    f"in a 1590XX envelope; repacked {moved_passives} passives"
 )

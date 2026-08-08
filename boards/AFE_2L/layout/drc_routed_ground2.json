@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-08T01:22:46+0100",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.1600 mm; actual 0.1482 mm)",
+            "items": [
+                {
+                    "description": "Via [SIG_CH1] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 123.7867,
+                        "y": 73.2675
+                    },
+                    "uuid": "4c84bcd4-9684-41f1-a8cd-12fded7fd983"
+                },
+                {
+                    "description": "Track [GND] on F.Cu, length 1.4866 mm",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 73.265265
+                    },
+                    "uuid": "7fb2d18b-e065-4433-9999-7ab64d7a061e"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1600 mm; actual 0.1373 mm)",
+            "items": [
+                {
+                    "description": "Track [U2_OUT6] on B.Cu, length 4.7894 mm",
+                    "pos": {
+                        "x": 128.26,
+                        "y": 75.48
+                    },
+                    "uuid": "0891475f-a653-4959-aa63-dc5539844060"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 126.6,
+                        "y": 73.265265
+                    },
+                    "uuid": "68af7337-6100-4533-acf6-5996bc47e12b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

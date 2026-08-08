@@ -4,12 +4,14 @@
 from pathlib import Path
 import math
 import re
+import sys
 import pcbnew
 
 
 ROOT = Path(__file__).resolve().parents[1]
 BOARD_PATH = ROOT / "boards" / "INTEGRATED_2L" / "layout" / "layout.kicad_pcb"
 DSN_PATH = ROOT / "boards" / "INTEGRATED_2L" / "layout" / "integrated_2l_unrouted.dsn"
+INCLUDE_GROUND = "--include-ground" in sys.argv[1:]
 
 board = pcbnew.LoadBoard(str(BOARD_PATH))
 board.SetCopperLayerCount(2)
@@ -71,9 +73,10 @@ for net in board.GetNetsByNetcode().values():
 
 pcbnew.SaveBoard(str(BOARD_PATH), board)
 
-# Broad ground fills are added after signal routing.  Removing GND from the
-# temporary network prevents the autorouter from building a dense ground-tree
-# that would split both reference pours before the important audio paths run.
+# Broad ground fills are added after routing.  The normal first pass removes
+# GND so important audio paths run before the plane is poured.  A final
+# co-optimised pass can retain GND when the completed signal route would
+# otherwise fragment the two-layer fill into disconnected pockets.
 dsn_board = pcbnew.LoadBoard(str(BOARD_PATH))
 for zone in list(dsn_board.Zones()):
     dsn_board.Delete(zone)
@@ -132,14 +135,16 @@ if not pcbnew.ExportSpecctraDSN(dsn_board, str(DSN_PATH)):
     raise RuntimeError("KiCad failed to export integrated-board DSN")
 
 dsn_text = DSN_PATH.read_text()
-pattern = r"\n    \(net GND\n      \(pins [^)]*\)\n    \)"
-dsn_text, count = re.subn(pattern, "", dsn_text)
-if count != 1:
-    raise RuntimeError(f"expected one DSN GND network entry, found {count}")
-dsn_text = re.sub(r"(?<!\S)GND(?!\S)", "", dsn_text)
+if not INCLUDE_GROUND:
+    pattern = r"\n    \(net GND\n      \(pins [^)]*\)\n    \)"
+    dsn_text, count = re.subn(pattern, "", dsn_text)
+    if count != 1:
+        raise RuntimeError(f"expected one DSN GND network entry, found {count}")
+    dsn_text = re.sub(r"(?<!\S)GND(?!\S)", "", dsn_text)
 DSN_PATH.write_text(dsn_text)
 
 print(
     f"Exported {DSN_PATH.relative_to(ROOT)} with two-layer "
-    "Power/Analog/SensitiveAnalog/DigitalClock/Control rules"
+    "Power/Analog/SensitiveAnalog/DigitalClock/Control rules "
+    f"({'including' if INCLUDE_GROUND else 'excluding'} GND)"
 )

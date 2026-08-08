@@ -5,6 +5,7 @@ path = "INTEGRATED_2L.zen"
 [dependencies]
 "github.com/local/pi-hat/components/Everest/ES8388" = "0.1.0"
 "github.com/local/pi-hat/components/Korean_Hroparts_Elec/Audio_Jacks" = "0.1.0"
+"github.com/local/pi-hat/components/Samtec/SSM-120-L-DV-LC-M-TR" = "0.1.0"
 "github.com/local/pi-hat/components/Shenzhen_Crystal_Technology_Industrial_Co/7N12288G33YC" = "0.1.0"
 "github.com/local/pi-hat/components/Texas_Instruments/LP5907MFX-3_3_NOPB" = "0.1.0"
 "github.com/local/pi-hat/components/Texas_Instruments/TCA9548APWR" = "0.1.0"

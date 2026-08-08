@@ -1,0 +1,9 @@
+Designator,Comment,Footprint,Manufacturer,Manufacturer Part Number,LCSC Part #,Assembly,Side
+J1,AFE STACK 2x7 SOCKET 8.5mm,PinSocket_2x07_P2.54mm_Vertical,JXTCONN,B254M02-0B14P51-H85C32,,HAND SOLDER / FULL-THT QUOTE,Bottom
+J2,8 CLEAN OUTPUTS,PinHeader_2x05_P2.54mm_Vertical,Harwin,M20-9980545,C3338551,HAND SOLDER / FULL-THT QUOTE,Top
+J3,MIC1 / PIP / GND,PinHeader_1x03_P2.54mm_Vertical,,,,DNP,Top
+J5,MIC2 / PIP / GND,PinHeader_1x03_P2.54mm_Vertical,,,,DNP,Top
+J7,MONO SUM / GND,PinHeader_1x02_P2.54mm_Vertical,Harwin,M20-9990245,C3338413,HAND SOLDER / FULL-THT QUOTE,Top
+J8,PICKUPS 1-8 / GND,PinHeader_2x08_P2.54mm_Vertical,BOOMELE(Boom Precision Elec),2.54-2*8PPin,C68234,HAND SOLDER / FULL-THT QUOTE,Top
+J9,6-10V DC (PIN 1 +),JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,JST,B2B-XH-A (LF)(SN),C158012,HAND SOLDER / FULL-THT QUOTE,Top
+J10,RJ45 BREAKOUT 1x8 LANDING,PinSocket_1x08_P2.54mm_Vertical,,,,DNP,Top

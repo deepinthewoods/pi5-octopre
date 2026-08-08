@@ -1,0 +1,22 @@
+Quantity,Designator,Function / Path,Comment,Footprint,Manufacturer Part Number,LCSC Part #,Fit
+1,ACCESSORY-A,Compact fold option / main board,1x20 2.54 mm male straight header,Accessory,,,Fit to J_AFE_LINK_MAIN only for stacked configuration
+1,ACCESSORY-B,Compact fold option / AFE,1x20 2.54 mm female straight socket,Accessory,,,Fit to J_AFE_LINK_AFE only for stacked configuration
+4,ACCESSORY-C,Folded-board support,"M2.5 standoff, selected height to match link sockets",Accessory,,,Manual with eight M2.5 screws
+1,ACCESSORY-D,Cable option,Keyed straight-through 20-way female-to-female ribbon,Accessory,,,Alternative to compact fold hardware
+1,J1,AFE_J_CLEAN_OUT,8 CLEAN OUTPUTS,M20-9980545,M20-9980545,C3338551,Manual after reflow; DNP in JLC files
+1,J2,AFE_J_MIC1,MIC1 / PIP / GND,MIC1 / PIP / GND,,,Manual after reflow; DNP in JLC files
+1,J4,AFE_J_MIC2,MIC2 / PIP / GND,MIC2 / PIP / GND,,,Manual after reflow; DNP in JLC files
+1,J6,AFE_J_MONO_OUT,MONO SUM / GND,M20-9990245,M20-9990245,C3338413,Manual after reflow; DNP in JLC files
+1,J7,AFE_J_PICKUPS,PICKUPS 1-8 / GND,2.54-2*8PPin,2.54-2*8PPin,C68234,Manual after reflow; DNP in JLC files
+1,J8,AFE_J_PWR,6-10V DC (PIN 1 +),B2B-XH-A (LF)(SN),B2B-XH-A (LF)(SN),C158012,Manual after reflow; DNP in JLC files
+1,J9,AFE_J_RJ45_BREAKOUT,RJ45 BREAKOUT 1x8 LANDING,RJ45 BREAKOUT 1x8 LANDING,,,Manual after reflow; DNP in JLC files
+1,J10,J_AFE_LINK_AFE,AFE LINK 1x20 - AFE SIDE - DNP,B254M02-0B20P51-H85C32,B254M02-0B20P51-H85C32,C41426889,Manual after reflow; DNP in JLC files
+1,J11,J_AFE_LINK_MAIN,AFE LINK 1x20 - MAIN SIDE - DNP,B-2100S20P-B110,B-2100S20P-B110,C124359,Manual after reflow; DNP in JLC files
+1,J12,J_ALT_LINE,ALT LINE INPUTS 1-6 / GND,ALT LINE INPUTS 1-6 / GND,,,Manual after reflow; DNP in JLC files
+1,J13,J_CODEC_LINE_OUTS,CODEC LINE OUT 3-8 / GND,CODEC LINE OUT 3-8 / GND,,,Manual after reflow; DNP in JLC files
+1,J14,J_CONTROLS,16 ANALOG CONTROLS 2x10 MALE 6mm,B-2100S20P-B110,B-2100S20P-B110,C124359,Manual after reflow; DNP in JLC files
+1,J15,J_FOOTSWITCH_BREAKOUT,FOOTSWITCH RJ45 BREAKOUT 1x8 LANDING,FOOTSWITCH RJ45 BREAKOUT 1x8 LANDING,,,Manual after reflow; DNP in JLC files
+1,J17,J_HEADPHONES_BREAKOUT,HEADPHONE L / R / GND,HEADPHONE L / R / GND,,,Manual after reflow; DNP in JLC files
+1,J19,J_LINE_OUT_BREAKOUT,LINE L / R / GND,LINE L / R / GND,,,Manual after reflow; DNP in JLC files
+1,JP1,AFE_JP_MIC1_PIP,PIP DEFAULT ON - CUT TO DISABLE,PIP DEFAULT ON - CUT TO DISABLE,,,Manual after reflow; DNP in JLC files
+1,JP2,AFE_JP_MIC2_PIP,PIP DEFAULT ON - CUT TO DISABLE,PIP DEFAULT ON - CUT TO DISABLE,,,Manual after reflow; DNP in JLC files

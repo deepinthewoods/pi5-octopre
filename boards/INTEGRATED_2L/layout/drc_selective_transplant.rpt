@@ -1,0 +1,2208 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T09:41:22+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 321 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2171 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(185.6164 mm, 103.8659 mm): Track [SIG_CH7] on F.Cu, length 0.1256 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2171 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(127.6029 mm, 103.7771 mm): Track [SIG_CH7] on F.Cu, length 14.4574 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2171 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(185.5276 mm, 103.7771 mm): Track [SIG_CH7] on F.Cu, length 57.9247 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.1159 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(185.6164 mm, 103.8659 mm): Via [SIG_CH7] on F.Cu - B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2605 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(164.7169 mm, 103.8205 mm): Track [CODEC_3V3_HP] on B.Cu, length 16.5696 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2605 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(162.8732 mm, 104.0622 mm): Track [CODEC_3V3_HP] on B.Cu, length 0.3418 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2605 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(163.1149 mm, 103.8205 mm): Track [CODEC_3V3_HP] on B.Cu, length 1.6020 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2235 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(187.7035 mm, 103.7835 mm): Track [MCLK_CODEC1] on B.Cu, length 1.9496 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2235 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(189.2867 mm, 103.7835 mm): Track [MCLK_CODEC1] on B.Cu, length 1.5832 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2235 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(193.8095 mm, 108.3063 mm): Track [MCLK_CODEC1] on B.Cu, length 6.3962 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2590 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(155.4862 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 0.0615 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2590 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(206.4190 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 50.9328 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.2590 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(213.5000 mm, 110.9000 mm): Track [PI_5V] on F.Cu, length 10.0140 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.3000 mm; actual 0.1125 mm)
+    Rule: board setup constraints edge; error
+    @(110.0000 mm, 103.5000 mm): Segment on Edge.Cuts
+    @(155.4427 mm, 103.8625 mm): Via [PI_5V] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(124.5609 mm, 117.5589 mm): Track [SIG_CH6] on F.Cu, length 1.1749 mm
+    @(123.9883 mm, 116.5401 mm): Track [SIG_CH8] on F.Cu, length 1.4306 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(120.9317 mm, 115.5283 mm): Track [SIG_CH6] on F.Cu, length 1.4308 mm
+    @(121.4483 mm, 116.5398 mm): Track [SIG_CH8] on F.Cu, length 1.4472 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and CODEC_3V3_D)
+    Local override; error
+    @(185.5232 mm, 144.0386 mm): Via [SIG_CH7] on F.Cu - B.Cu
+    @(191.5235 mm, 144.0300 mm): Track [CODEC_3V3_D] on B.Cu, length 9.0628 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(209.7750 mm, 114.2361 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 9.6041 mm
+    @(212.7071 mm, 122.2621 mm): Track [PI_3V3] on B.Cu, length 9.8120 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(206.9431 mm, 113.2811 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 4.8431 mm
+    @(209.7750 mm, 114.2361 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 9.6041 mm
+[shorting_items]: Items shorting two nets (nets ALT_CH2 and CODEC3.CODEC3_LIN2_AC)
+    Local override; error
+    @(209.5870 mm, 124.3841 mm): Via [ALT_CH2] on F.Cu - B.Cu
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and CODEC1_I2C_SCL)
+    Local override; error
+    @(208.8101 mm, 107.3711 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 5.9001 mm
+    @(208.8100 mm, 111.2222 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 0.4268 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(170.4002 mm, 118.8044 mm): Track [CODEC3.CODEC3_RIN1_FILTERED] on B.Cu, length 5.4286 mm
+    @(169.9661 mm, 123.4239 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 2.6266 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(170.4002 mm, 124.2330 mm): Track [CODEC3.CODEC3_RIN1_FILTERED] on B.Cu, length 4.2021 mm
+    @(171.8234 mm, 125.2812 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.6925 mm
+[shorting_items]: Items shorting two nets (nets ALT_CH2 and CODEC3.CODEC3_LIN2_AC)
+    Local override; error
+    @(209.5870 mm, 124.3841 mm): Via [ALT_CH2] on F.Cu - B.Cu
+    @(209.7750 mm, 123.8402 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.5565 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(177.5323 mm, 151.0677 mm): Track [LINE_L_AC] on F.Cu, length 2.2171 mm
+    @(176.4630 mm, 150.4630 mm): Track [CODEC1_LOUT2] on F.Cu, length 3.8718 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and ADC_SD2)
+    Local override; error
+    @(188.2347 mm, 137.5597 mm): Via [CODEC1.CODEC1_RIN2_AC] on F.Cu - B.Cu
+    @(188.4580 mm, 142.7182 mm): Track [ADC_SD2] on B.Cu, length 6.6012 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.8238 mm, 133.5443 mm): Track [CODEC2.CODEC2_RIN1_FILTERED] on B.Cu, length 1.1241 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(179.9454 mm, 132.5259 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on B.Cu, length 3.8547 mm
+    @(181.6997 mm, 133.5443 mm): Track [CODEC2.CODEC2_RIN1_FILTERED] on B.Cu, length 3.5805 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and CODEC4.CODEC4_LIN2_FILTERED)
+    Local override; error
+    @(188.8330 mm, 144.2420 mm): Track [SIG_CH7] on F.Cu, length 3.4535 mm
+    @(189.7660 mm, 146.2068 mm): Track [CODEC4.CODEC4_LIN2_FILTERED] on F.Cu, length 2.8294 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(122.4600 mm, 116.5400 mm): Track [SIG_CH4] on F.Cu, length 1.7961 mm
+    @(123.7301 mm, 116.3544 mm): Track [SIG_CH6] on F.Cu, length 1.1683 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_LIN2_FILTERED and SIG_CH7)
+    Local override; error
+    @(189.7660 mm, 143.3774 mm): Via [CODEC4.CODEC4_LIN2_FILTERED] on F.Cu - B.Cu
+    @(188.8330 mm, 144.2420 mm): Track [SIG_CH7] on F.Cu, length 3.4535 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(208.8614 mm, 138.4196 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 2.8342 mm
+    @(207.9932 mm, 139.8122 mm): Track [ALT_CH8_MIC] on B.Cu, length 1.0433 mm
+[shorting_items]: Items shorting two nets (nets CODEC_3V3_HP and CODEC1_LOUT2)
+    Local override; error
+    @(181.4000 mm, 124.5758 mm): Track [CODEC_3V3_HP] on F.Cu, length 3.0919 mm
+    @(182.4208 mm, 124.5758 mm): Track [CODEC1_LOUT2] on F.Cu, length 0.5708 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and ALT_CH1)
+    Local override; error
+    @(210.0119 mm, 118.6434 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 3.7591 mm
+    @(212.4104 mm, 121.1124 mm): Track [ALT_CH1] on F.Cu, length 0.6341 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0794 mm)
+    Local override; error
+    @(128.3453 mm, 114.9149 mm): Via [SIG_CH1] on F.Cu - B.Cu
+    @(144.3863 mm, 115.3043 mm): Track [SIG_CH6] on F.Cu, length 16.6390 mm
+[shorting_items]: Items shorting two nets (nets PI_5V and SIG_CH7)
+    Local override; error
+    @(155.4862 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 0.0615 mm
+    @(185.5276 mm, 103.7771 mm): Track [SIG_CH7] on F.Cu, length 57.9247 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.6164 mm, 103.8659 mm): Track [SIG_CH7] on F.Cu, length 0.1256 mm
+    @(206.4190 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 50.9328 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0309 mm)
+    Local override; error
+    @(182.0000 mm, 135.9750 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu, length 0.5739 mm
+    @(182.1376 mm, 137.1376 mm): Track [ADC_SD1] on F.Cu, length 2.0872 mm
+[shorting_items]: Items shorting two nets (nets CODEC2.CODEC2_RIN2_FILTERED and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(203.5407 mm, 119.1317 mm): Track [CODEC2.CODEC2_RIN2_FILTERED] on F.Cu, length 1.1384 mm
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+[shorting_items]: Items shorting two nets (nets PI_5V and SIG_CH7)
+    Local override; error
+    @(155.4427 mm, 103.8625 mm): Via [PI_5V] on F.Cu - B.Cu
+    @(185.5276 mm, 103.7771 mm): Track [SIG_CH7] on F.Cu, length 57.9247 mm
+[shorting_items]: Items shorting two nets (nets CODEC2.CODEC2_RIN2_FILTERED and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(205.4567 mm, 119.1317 mm): Track [CODEC2.CODEC2_RIN2_FILTERED] on F.Cu, length 1.9160 mm
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and ADC_SD3)
+    Local override; error
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+    @(190.8925 mm, 134.7981 mm): Via [ADC_SD3] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(212.0000 mm, 123.2750 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 1.1490 mm
+    @(212.4622 mm, 123.9280 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.6242 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN1_FILTERED and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(211.1875 mm, 124.0875 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 4.4356 mm
+    @(212.0000 mm, 127.7750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.4033 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(187.2470 mm, 142.9331 mm): Track [CODEC_3V3_A] on F.Cu, length 2.3669 mm
+    @(185.7266 mm, 144.2420 mm): Track [SIG_CH7] on F.Cu, length 3.1064 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN1_FILTERED and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(211.1875 mm, 128.5231 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 1.0448 mm
+    @(212.0000 mm, 127.7750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.4033 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_FILTERED and CODEC_3V3_D)
+    Local override; error
+    @(175.9991 mm, 132.5259 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu, length 3.9463 mm
+    @(177.9052 mm, 132.2304 mm): Via [CODEC_3V3_D] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets SIG_CH8 and SIG_CH6)
+    Local override; error
+    @(123.9883 mm, 116.5401 mm): Track [SIG_CH8] on F.Cu, length 1.4306 mm
+    @(123.7301 mm, 116.7281 mm): Track [SIG_CH6] on F.Cu, length 0.3737 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1376 mm, 137.1376 mm): Track [ADC_SD1] on F.Cu, length 2.0872 mm
+    @(181.5942 mm, 136.3808 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu, length 1.6486 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0944 mm)
+    Local override; error
+    @(186.0966 mm, 130.0570 mm): Via [CODEC_3V3_HP] on F.Cu - B.Cu
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+    @(190.8925 mm, 134.7981 mm): Track [ADC_SD3] on B.Cu, length 0.1988 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(164.7169 mm, 103.8205 mm): Track [CODEC_3V3_HP] on B.Cu, length 16.5696 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+    @(202.7357 mm, 119.9367 mm): Track [CODEC2.CODEC2_RIN2_FILTERED] on F.Cu, length 2.7692 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.1112 mm, 129.0716 mm): Track [CODEC_3V3_HP] on B.Cu, length 1.3936 mm
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(210.3006 mm, 129.4744 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.9688 mm
+    @(207.6965 mm, 129.2619 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 2.3985 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(127.9300 mm, 115.5283 mm): Track [SIG_CH8] on F.Cu, length 3.3489 mm
+    @(127.7473 mm, 115.3043 mm): Track [SIG_CH6] on F.Cu, length 3.1885 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0688 mm)
+    Local override; error
+    @(212.8588 mm, 121.5609 mm): Track [ALT_CH1] on F.Cu, length 11.7038 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH5 and SIG_CH6)
+    Local override; error
+    @(119.0070 mm, 118.8151 mm): Track [SIG_CH5] on B.Cu, length 24.7083 mm
+    @(119.2472 mm, 132.0496 mm): Via [SIG_CH6] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and ALT_CH1)
+    Local override; error
+    @(210.0119 mm, 118.6434 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 3.7591 mm
+    @(211.2825 mm, 121.1124 mm): Track [ALT_CH1] on F.Cu, length 1.1279 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0575 mm)
+    Local override; error
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+    @(191.0331 mm, 134.9387 mm): Track [ADC_SD3] on B.Cu, length 0.4638 mm
+[shorting_items]: Items shorting two nets (nets CODEC2.CODEC2_RIN2_FILTERED and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(198.6823 mm, 123.4076 mm): Via [CODEC2.CODEC2_RIN2_FILTERED] on F.Cu - B.Cu
+    @(198.9114 mm, 120.9834 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.0308 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(199.9665 mm, 122.1234 mm): Track [CODEC2.CODEC2_RIN2_FILTERED] on B.Cu, length 1.8161 mm
+    @(198.9114 mm, 120.9834 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.0308 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(175.6493 mm, 138.5796 mm): Track [CODEC1_I2C_SDA] on B.Cu, length 3.8517 mm
+    @(176.2187 mm, 140.0000 mm): Track [SIG_CH6] on B.Cu, length 5.9291 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and CODEC1_I2C_SDA)
+    Local override; error
+    @(181.4943 mm, 147.8114 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+    @(180.7967 mm, 147.5787 mm): Track [CODEC1_I2C_SDA] on B.Cu, length 2.3549 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0961 mm)
+    Local override; error
+    @(118.8986 mm, 115.0214 mm): Track [SIG_CH5] on B.Cu, length 3.6853 mm
+    @(119.9200 mm, 116.5400 mm): Track [SIG_CH6] on B.Cu, length 1.1389 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH6 and SIG_CH5)
+    Local override; error
+    @(119.1147 mm, 117.3453 mm): Track [SIG_CH6] on B.Cu, length 14.5718 mm
+    @(119.0070 mm, 118.8151 mm): Track [SIG_CH5] on B.Cu, length 24.7083 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0676 mm)
+    Local override; error
+    @(179.9160 mm, 140.2062 mm): Via [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu - B.Cu
+    @(180.2758 mm, 141.1000 mm): Track [CODEC3.CODEC3_RIN1_FILTERED] on F.Cu, length 1.5556 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(172.4358 mm, 134.5419 mm): Track [CODEC1_ROUT1] on B.Cu, length 1.5644 mm
+    @(172.0262 mm, 135.8075 mm): Track [SIG_CH6] on B.Cu, length 9.0173 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH5 and SIG_CH6)
+    Local override; error
+    @(119.0070 mm, 118.8151 mm): Track [SIG_CH5] on B.Cu, length 24.7083 mm
+    @(119.1147 mm, 131.9171 mm): Track [SIG_CH6] on B.Cu, length 0.1874 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH6 and ADC_SD1)
+    Local override; error
+    @(176.2187 mm, 140.0000 mm): Track [SIG_CH6] on B.Cu, length 5.9291 mm
+    @(172.6887 mm, 136.7368 mm): Via [ADC_SD1] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_VMID and CODEC3.CODEC3_LIN2_FILTERED)
+    Local override; error
+    @(179.8645 mm, 139.2021 mm): Track [CODEC3.CODEC3_VMID] on B.Cu, length 1.2455 mm
+    @(179.9160 mm, 140.2062 mm): Via [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC2.CODEC2_VMID)
+    Local override; error
+    @(200.6655 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 9.4276 mm
+    @(204.1545 mm, 133.9500 mm): Via [CODEC2.CODEC2_VMID] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(179.9160 mm, 140.2062 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on B.Cu, length 0.0745 mm
+    @(179.8645 mm, 139.2021 mm): Track [CODEC3.CODEC3_VMID] on B.Cu, length 1.2455 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(197.5358 mm, 127.3313 mm): Track [CODEC2.CODEC2_VMID] on B.Cu, length 9.3603 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_FILTERED and CODEC3.CODEC3_VMID)
+    Local override; error
+    @(179.8633 mm, 140.1535 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on B.Cu, length 1.5506 mm
+    @(179.8645 mm, 139.2021 mm): Via [CODEC3.CODEC3_VMID] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(179.9454 mm, 132.5259 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on B.Cu, length 3.8547 mm
+    @(181.6818 mm, 132.2447 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 3.9319 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(171.0972 mm, 109.1969 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 8.0563 mm
+    @(171.9862 mm, 112.5930 mm): Track [HEADPHONE_LEFT] on B.Cu, length 1.7438 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0032 mm)
+    Local override; error
+    @(182.5250 mm, 137.8000 mm): Via [GND] on F.Cu - B.Cu
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(211.6108 mm, 126.9900 mm): Track [ADC_SD1_CODEC] on B.Cu, length 10.0754 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(209.1753 mm, 124.5545 mm): Track [ADC_SD1_CODEC] on B.Cu, length 3.4443 mm
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0925 mm)
+    Local override; error
+    @(210.3006 mm, 129.4744 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.9688 mm
+    @(210.4487 mm, 129.2619 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 2.7522 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0688 mm)
+    Local override; error
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+    @(212.8588 mm, 121.5608 mm): Track [ALT_CH1] on F.Cu, length 0.0001 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_LIN2_AC and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(190.3896 mm, 135.4930 mm): Via [CODEC1.CODEC1_LIN2_AC] on F.Cu - B.Cu
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and CODEC1.CODEC1_LIN2_AC)
+    Local override; error
+    @(210.0119 mm, 118.6434 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 3.7591 mm
+    @(210.3677 mm, 119.3375 mm): Via [CODEC1.CODEC1_LIN2_AC] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0872 mm)
+    Local override; error
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+    @(205.2859 mm, 120.3240 mm): Track [ADC_SD1_CODEC] on B.Cu, length 5.5004 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(207.3698 mm, 132.3086 mm): Track [CTRL_WIPER_08] on F.Cu, length 10.6510 mm
+    @(217.5529 mm, 129.3100 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 4.1851 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+    @(193.7624 mm, 134.3729 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on B.Cu, length 11.0329 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0862 mm)
+    Local override; error
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+    @(209.1753 mm, 124.2134 mm): Track [ADC_SD1_CODEC] on B.Cu, length 0.3411 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+    @(190.3896 mm, 133.2940 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 2.1990 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+    @(185.5551 mm, 137.1497 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 0.3114 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.7578 mm, 132.2447 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 1.0760 mm
+[shorting_items]: Items shorting two nets (nets MCLK_CODEC1 and LINE_LEFT)
+    Local override; error
+    @(200.5000 mm, 113.6750 mm): Track [MCLK_CODEC1] on F.Cu, length 6.0219 mm
+    @(195.4027 mm, 113.6129 mm): Track [LINE_LEFT] on F.Cu, length 2.7398 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(211.1147 mm, 144.9961 mm): Track [CODEC4.CODEC4_RIN2_AC] on B.Cu, length 9.4044 mm
+[shorting_items]: Items shorting two nets (nets MCLK_CODEC1 and LINE_LEFT)
+    Local override; error
+    @(200.5000 mm, 113.6750 mm): Track [MCLK_CODEC1] on F.Cu, length 6.0219 mm
+    @(196.5156 mm, 112.5000 mm): Track [LINE_LEFT] on F.Cu, length 1.5739 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_02 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(221.7311 mm, 129.3489 mm): Track [CTRL_WIPER_02] on F.Cu, length 7.7566 mm
+    @(221.5208 mm, 128.4959 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 1.1513 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC4.CODEC4_VMID)
+    Local override; error
+    @(195.6500 mm, 140.0700 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 0.4942 mm
+    @(196.1000 mm, 139.8799 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 1.0273 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT1 and CODEC1_LOUT2)
+    Local override; error
+    @(182.6681 mm, 125.8925 mm): Track [CODEC1_LOUT1] on B.Cu, length 2.2646 mm
+    @(182.4208 mm, 124.5758 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and CODEC1.CODEC1_LIN2_AC)
+    Local override; error
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+    @(185.2437 mm, 137.1497 mm): Track [CODEC1.CODEC1_LIN2_AC] on B.Cu, length 2.4281 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(186.3249 mm, 110.2804 mm): Track [MCLK_CODEC1] on F.Cu, length 12.4439 mm
+    @(183.4667 mm, 116.5700 mm): Track [I2C_ROOT_SCL] on F.Cu, length 9.3503 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0589 mm)
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(183.0985 mm, 126.3229 mm): Track [CODEC1_LOUT1] on B.Cu, length 0.6087 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(176.9058 mm, 129.3831 mm): Track [MCLK_CODEC1] on B.Cu, length 5.3784 mm
+    @(173.5420 mm, 126.7926 mm): Track [CODEC1_LOUT1] on B.Cu, length 3.8248 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.7319 mm, 105.5539 mm): Track [LINE_RIGHT] on F.Cu, length 1.8690 mm
+    @(190.2232 mm, 105.3200 mm): Track [CODEC3.CODEC3_LIN2_AC] on F.Cu, length 8.1348 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and BCLK)
+    Local override; error
+    @(181.4943 mm, 147.8114 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+    @(181.4109 mm, 148.3326 mm): Track [BCLK] on F.Cu, length 2.4667 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0557 mm)
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.5525 mm, 132.6750 mm): Via [CODEC_3V3_A] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0855 mm)
+    Local override; error
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+    @(212.4854 mm, 127.2825 mm): Track [ALT_CH2] on B.Cu, length 4.0990 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0628 mm)
+    Local override; error
+    @(220.7067 mm, 129.3100 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.1538 mm
+    @(218.3680 mm, 128.9372 mm): Via [CODEC_3V3_D] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC4.CODEC4_RIN1_FILTERED)
+    Local override; error
+    @(212.0000 mm, 127.7750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.4033 mm
+    @(210.4487 mm, 129.2619 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 2.7522 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(212.4854 mm, 137.5463 mm): Track [ALT_CH2] on B.Cu, length 10.2638 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(179.2782 mm, 125.1655 mm): Track [CODEC1.CODEC1_LIN2_FILTERED] on B.Cu, length 7.8274 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(117.0748 mm, 120.1730 mm): Track [SIG_CH7] on B.Cu, length 9.0199 mm
+    @(110.4330 mm, 134.0323 mm): Track [U2_OUT7] on B.Cu, length 11.3684 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0707 mm)
+    Local override; error
+    @(175.4599 mm, 150.6537 mm): Track [ID_SD_EEPROM_ONLY] on F.Cu, length 1.3138 mm
+    @(175.5000 mm, 149.5000 mm): Track [CODEC1_LOUT2] on F.Cu, length 1.3619 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and BCLK)
+    Local override; error
+    @(185.5232 mm, 144.0386 mm): Track [SIG_CH7] on F.Cu, length 0.2877 mm
+    @(185.6547 mm, 144.4678 mm): Via [BCLK] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and CODEC_3V3_D)
+    Local override; error
+    @(180.3348 mm, 150.4630 mm): Track [CODEC1_LOUT2] on F.Cu, length 0.3360 mm
+    @(179.5671 mm, 151.2894 mm): Track [CODEC_3V3_D] on F.Cu, length 1.9563 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(180.5724 mm, 148.7333 mm): Track [CODEC1_LOUT2] on F.Cu, length 1.3038 mm
+    @(180.9504 mm, 149.9061 mm): Track [CODEC_3V3_D] on F.Cu, length 4.7799 mm
+[shorting_items]: Items shorting two nets (nets BCLK and SIG_CH7)
+    Local override; error
+    @(185.6547 mm, 144.4678 mm): Via [BCLK] on F.Cu - B.Cu
+    @(185.5232 mm, 144.0386 mm): Via [SIG_CH7] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and CODEC_3V3_D)
+    Local override; error
+    @(176.4630 mm, 150.4630 mm): Track [CODEC1_LOUT2] on F.Cu, length 3.8718 mm
+    @(179.5671 mm, 151.2894 mm): Track [CODEC_3V3_D] on F.Cu, length 1.9563 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(190.1918 mm, 146.3080 mm): Track [CODEC4.CODEC4_ADCVREF] on F.Cu, length 4.4388 mm
+    @(188.8330 mm, 144.2420 mm): Track [SIG_CH7] on F.Cu, length 3.4535 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and CODEC_3V3_D)
+    Local override; error
+    @(180.5724 mm, 150.2254 mm): Track [CODEC1_LOUT2] on F.Cu, length 1.4921 mm
+    @(179.5671 mm, 151.2894 mm): Track [CODEC_3V3_D] on F.Cu, length 1.9563 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(181.8500 mm, 125.0700 mm): Track [CODEC1_LOUT2] on F.Cu, length 0.4942 mm
+    @(181.4000 mm, 124.5758 mm): Track [CODEC_3V3_HP] on F.Cu, length 3.0919 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0564 mm)
+    Local override; error
+    @(185.6164 mm, 103.8659 mm): Via [SIG_CH7] on F.Cu - B.Cu
+    @(188.4103 mm, 104.2323 mm): Track [LINE_RIGHT] on F.Cu, length 25.0916 mm
+[shorting_items]: Items shorting two nets (nets PI_5V and SIG_CH7)
+    Local override; error
+    @(206.4190 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 50.9328 mm
+    @(185.5276 mm, 103.7771 mm): Track [SIG_CH7] on F.Cu, length 57.9247 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(188.0966 mm, 143.6216 mm): Track [ADC_SD2] on F.Cu, length 2.0836 mm
+    @(185.7266 mm, 144.2420 mm): Track [SIG_CH7] on F.Cu, length 3.1064 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and PI_GPIO16)
+    Local override; error
+    @(181.4943 mm, 147.8114 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+    @(180.3643 mm, 147.8004 mm): Track [PI_GPIO16] on B.Cu, length 2.6691 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and PI_5V)
+    Local override; error
+    @(185.6164 mm, 103.8659 mm): Via [SIG_CH7] on F.Cu - B.Cu
+    @(206.4190 mm, 103.8190 mm): Track [PI_5V] on F.Cu, length 50.9328 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0310 mm)
+    Local override; error
+    @(206.8847 mm, 150.3047 mm): Track [CODEC3.CODEC3_RIN2_AC] on B.Cu, length 8.8249 mm
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and CODEC_3V3_HP)
+    Local override; error
+    @(182.4208 mm, 124.5758 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+    @(181.4000 mm, 124.5758 mm): Track [CODEC_3V3_HP] on F.Cu, length 3.0919 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_ROUT2 and CODEC1_LOUT2)
+    Local override; error
+    @(182.2563 mm, 126.2095 mm): Track [CODEC1_ROUT2] on B.Cu, length 2.7855 mm
+    @(182.4208 mm, 124.5758 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and MCLK_CODEC3)
+    Local override; error
+    @(185.5232 mm, 144.0386 mm): Via [SIG_CH7] on F.Cu - B.Cu
+    @(192.3601 mm, 143.8083 mm): Track [MCLK_CODEC3] on B.Cu, length 11.0121 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC3.CODEC3_RIN2_AC)
+    Local override; error
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(206.8847 mm, 141.4798 mm): Track [CODEC3.CODEC3_RIN2_AC] on B.Cu, length 2.1838 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(212.4877 mm, 122.3609 mm): Track [CODEC_3V3_D] on F.Cu, length 8.3160 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(186.3249 mm, 110.2804 mm): Track [MCLK_CODEC1] on F.Cu, length 12.4439 mm
+    @(184.0899 mm, 116.5968 mm): Track [I2C_ROOT_SDA] on F.Cu, length 9.0117 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.8574 mm, 135.0607 mm): Track [SIG_CH7] on B.Cu, length 0.7395 mm
+    @(185.4021 mm, 134.0467 mm): Track [CODEC1.CODEC1_RIN2_FILTERED] on B.Cu, length 2.6729 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.3345 mm, 143.8499 mm): Track [SIG_CH7] on B.Cu, length 0.2669 mm
+    @(191.5235 mm, 144.0300 mm): Track [CODEC_3V3_D] on B.Cu, length 9.0628 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and U2_OUT8)
+    Local override; error
+    @(118.4181 mm, 118.8297 mm): Track [SIG_CH7] on B.Cu, length 1.8997 mm
+    @(118.0375 mm, 119.6116 mm): Via [U2_OUT8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0961 mm)
+    Local override; error
+    @(118.8986 mm, 115.0214 mm): Track [SIG_CH5] on B.Cu, length 3.6853 mm
+    @(119.1147 mm, 117.3453 mm): Track [SIG_CH6] on B.Cu, length 14.5718 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(117.0748 mm, 120.1730 mm): Track [SIG_CH7] on B.Cu, length 9.0199 mm
+    @(108.7186 mm, 134.7505 mm): Track [PICKUP_6] on B.Cu, length 12.4968 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH6 and SIG_CH5)
+    Local override; error
+    @(119.1147 mm, 117.3453 mm): Track [SIG_CH6] on B.Cu, length 14.5718 mm
+    @(118.8986 mm, 118.7067 mm): Track [SIG_CH5] on B.Cu, length 0.1533 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0655 mm)
+    Local override; error
+    @(197.4417 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.2238 mm
+    @(200.6381 mm, 136.9415 mm): Track [ADC_SD1] on F.Cu, length 0.7084 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(221.7311 mm, 129.3489 mm): Track [CTRL_WIPER_02] on F.Cu, length 7.7566 mm
+    @(217.5529 mm, 129.3100 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 4.1851 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0445 mm)
+    Local override; error
+    @(182.4208 mm, 124.5758 mm): Track [CODEC1_LOUT2] on B.Cu, length 0.0967 mm
+    @(182.2563 mm, 126.2095 mm): Track [CODEC1_ROUT2] on B.Cu, length 2.7855 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_VMID and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(196.1000 mm, 139.8799 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 1.0273 mm
+    @(195.6500 mm, 139.5758 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 0.0446 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(212.6603 mm, 129.3318 mm): Track [ALT_CH4] on F.Cu, length 6.4773 mm
+    @(212.0000 mm, 127.7750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 1.0718 mm
+[shorting_items]: Items shorting two nets (nets ALT_CH4 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(212.6603 mm, 129.3318 mm): Track [ALT_CH4] on F.Cu, length 6.4773 mm
+    @(212.7579 mm, 127.0171 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 8.2213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(179.0641 mm, 124.3328 mm): Track [SIG_CH8] on B.Cu, length 10.0426 mm
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(192.3601 mm, 143.8083 mm): Track [MCLK_CODEC3] on B.Cu, length 11.0121 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0023 mm)
+    Local override; error
+    @(206.5454 mm, 141.1249 mm): Track [CTRL_WIPER_09] on F.Cu, length 0.6817 mm
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(180.7967 mm, 147.5787 mm): Track [CODEC1_I2C_SDA] on B.Cu, length 2.3549 mm
+    @(182.1868 mm, 147.1189 mm): Track [CODEC1_LOUT2] on B.Cu, length 0.9793 mm
+[shorting_items]: Items shorting two nets (nets ADC_SD0 and SIG_CH6)
+    Local override; error
+    @(172.0005 mm, 134.1465 mm): Via [ADC_SD0] on F.Cu - B.Cu
+    @(172.0262 mm, 135.8075 mm): Track [SIG_CH6] on B.Cu, length 9.0173 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(188.2397 mm, 104.6440 mm): Track [SIG_CH3] on F.Cu, length 1.4747 mm
+    @(190.2232 mm, 105.3200 mm): Track [CODEC3.CODEC3_LIN2_AC] on F.Cu, length 8.1348 mm
+[shorting_items]: Items shorting two nets (nets ADC_SD0 and SIG_CH6)
+    Local override; error
+    @(172.0005 mm, 130.2436 mm): Track [ADC_SD0] on B.Cu, length 3.9029 mm
+    @(172.0262 mm, 135.8075 mm): Track [SIG_CH6] on B.Cu, length 9.0173 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0601 mm)
+    Local override; error
+    @(191.5235 mm, 144.0300 mm): Track [CODEC_3V3_D] on B.Cu, length 9.0628 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[shorting_items]: Items shorting two nets (nets BCLK_CODEC1_SOURCE and SIG_CH7)
+    Local override; error
+    @(185.6894 mm, 132.7327 mm): Via [BCLK_CODEC1_SOURCE] on F.Cu - B.Cu
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.1488 mm, 105.2074 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 5.5470 mm
+    @(185.6164 mm, 103.8659 mm): Track [SIG_CH7] on B.Cu, length 6.2882 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(173.3233 mm, 120.1202 mm): Track [CODEC1_ROUT1] on B.Cu, length 1.0822 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0133 mm)
+    Local override; error
+    @(197.5086 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 4.4819 mm
+    @(193.7736 mm, 120.4410 mm): Track [CODEC3_I2C_SDA] on F.Cu, length 11.0024 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH6 and ADC_SD0)
+    Local override; error
+    @(172.0262 mm, 135.8075 mm): Track [SIG_CH6] on B.Cu, length 9.0173 mm
+    @(168.8830 mm, 127.1261 mm): Track [ADC_SD0] on B.Cu, length 4.4088 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(199.3558 mm, 121.0744 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 1.5347 mm
+    @(198.9114 mm, 120.9834 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.0308 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4549 mm, 146.2999 mm): Track [CODEC3.CODEC3_RIN2_FILTERED] on B.Cu, length 2.5703 mm
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(198.2706 mm, 122.1596 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 5.2462 mm
+    @(198.9114 mm, 126.0142 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 1.0218 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and ALT_CH4)
+    Local override; error
+    @(210.8380 mm, 123.9280 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.2558 mm
+    @(210.9091 mm, 123.2646 mm): Track [ALT_CH4] on F.Cu, length 5.2233 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_02 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(221.7311 mm, 129.3489 mm): Track [CTRL_WIPER_02] on F.Cu, length 7.7566 mm
+    @(220.7067 mm, 129.3100 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.1538 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0004 mm)
+    Local override; error
+    @(197.2117 mm, 138.0587 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 0.7017 mm
+    @(197.8250 mm, 137.8000 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 0.9764 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0990 mm)
+    Local override; error
+    @(170.3836 mm, 117.8774 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.5904 mm
+    @(170.5882 mm, 118.3527 mm): Track [CODEC1_ROUT1] on B.Cu, length 0.3702 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(197.2117 mm, 137.3570 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 0.3253 mm
+    @(197.8250 mm, 137.8000 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 0.9764 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0623 mm)
+    Local override; error
+    @(211.0663 mm, 122.3609 mm): Track [CODEC_3V3_D] on F.Cu, length 1.4214 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_10 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(206.8448 mm, 141.1391 mm): Track [CTRL_WIPER_10] on F.Cu, length 1.1577 mm
+    @(208.1924 mm, 142.4750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 1.8881 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(196.1000 mm, 139.8799 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 1.0273 mm
+    @(195.6946 mm, 139.5758 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.1455 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_08 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(207.3698 mm, 132.3086 mm): Track [CTRL_WIPER_08] on F.Cu, length 10.6510 mm
+    @(214.5936 mm, 132.2693 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CONTROL_3V3)
+    Local override; error
+    @(214.5936 mm, 132.2693 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(220.2113 mm, 126.5117 mm): Track [CONTROL_3V3] on B.Cu, length 9.5657 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(169.9612 mm, 125.3654 mm): Track [CODEC1_ROUT1] on B.Cu, length 3.4996 mm
+    @(172.0262 mm, 135.8075 mm): Track [SIG_CH6] on B.Cu, length 9.0173 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and CODEC1_ROUT1)
+    Local override; error
+    @(169.9661 mm, 123.4239 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 2.6266 mm
+    @(169.9612 mm, 118.6095 mm): Track [CODEC1_ROUT1] on B.Cu, length 6.7559 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CTRL_WIPER_10)
+    Local override; error
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(206.8448 mm, 141.1391 mm): Track [CTRL_WIPER_10] on F.Cu, length 1.1577 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and ALT_CH4)
+    Local override; error
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(207.3281 mm, 141.2959 mm): Track [ALT_CH4] on B.Cu, length 1.4504 mm
+[shorting_items]: Items shorting two nets (nets ADC_SD1 and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(190.0745 mm, 137.5507 mm): Track [ADC_SD1] on F.Cu, length 4.7387 mm
+    @(189.3000 mm, 138.6250 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.5066 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN1_FILTERED and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(207.6965 mm, 129.2619 mm): Track [CODEC4.CODEC4_RIN1_FILTERED] on F.Cu, length 2.3985 mm
+    @(207.3318 mm, 129.4744 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC2_I2C_SDA)
+    Local override; error
+    @(207.3318 mm, 129.4744 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(209.2682 mm, 131.6336 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 3.6515 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and ADC_SD1)
+    Local override; error
+    @(200.6655 mm, 137.1270 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(200.6381 mm, 136.9415 mm): Track [ADC_SD1] on F.Cu, length 0.7084 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0023 mm)
+    Local override; error
+    @(206.1289 mm, 141.5414 mm): Track [CTRL_WIPER_09] on F.Cu, length 0.5890 mm
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0228 mm)
+    Local override; error
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+    @(207.6355 mm, 128.8169 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 3.6058 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0414 mm)
+    Local override; error
+    @(207.1064 mm, 150.3966 mm): Track [ALT_CH3] on B.Cu, length 9.0088 mm
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0990 mm)
+    Local override; error
+    @(170.3836 mm, 117.8774 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.5904 mm
+    @(170.2180 mm, 118.3527 mm): Track [CODEC1_ROUT1] on B.Cu, length 0.3632 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and ALT_CH3)
+    Local override; error
+    @(206.8573 mm, 141.1399 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+    @(207.1064 mm, 141.3878 mm): Track [ALT_CH3] on B.Cu, length 1.4504 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0110 mm)
+    Local override; error
+    @(199.9685 mm, 136.8839 mm): Track [CODEC3_I2C_SCL] on B.Cu, length 5.3381 mm
+    @(200.6655 mm, 137.1270 mm): Via [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0568 mm)
+    Local override; error
+    @(189.2825 mm, 105.6868 mm): Via [SIG_CH3] on F.Cu - B.Cu
+    @(190.2232 mm, 105.3200 mm): Track [CODEC3.CODEC3_LIN2_AC] on F.Cu, length 8.1348 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0960 mm)
+    Local override; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(198.2706 mm, 127.4058 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 1.9956 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(209.2682 mm, 139.5104 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 7.8768 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(210.1852 mm, 131.3666 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 16.1498 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0133 mm)
+    Local override; error
+    @(193.7736 mm, 120.4410 mm): Track [CODEC3_I2C_SDA] on F.Cu, length 11.0024 mm
+    @(197.3635 mm, 120.7194 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 0.2052 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(197.4417 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.2238 mm
+    @(200.6381 mm, 137.5861 mm): Track [ADC_SD1] on F.Cu, length 0.6446 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(200.6655 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 9.4276 mm
+    @(206.0808 mm, 140.3622 mm): Track [ALT_CH3] on B.Cu, length 10.3746 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.4922 mm, 137.8028 mm): Track [SIG_CH8] on F.Cu, length 4.5466 mm
+    @(189.3000 mm, 138.6250 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.5066 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0851 mm)
+    Local override; error
+    @(184.9394 mm, 138.9811 mm): Via [CODEC3.CODEC3_VMID] on F.Cu - B.Cu
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0397 mm)
+    Local override; error
+    @(207.7715 mm, 141.1121 mm): Track [ALT_CH7_MIC] on B.Cu, length 1.3885 mm
+    @(206.8573 mm, 140.4237 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 0.7162 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0621 mm)
+    Local override; error
+    @(199.9452 mm, 119.4093 mm): Track [CODEC_3V3_D] on F.Cu, length 2.9527 mm
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(200.6655 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 9.4276 mm
+    @(197.5358 mm, 127.3313 mm): Track [CODEC2.CODEC2_VMID] on B.Cu, length 9.3603 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CONTROL_3V3)
+    Local override; error
+    @(214.5936 mm, 132.2693 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 0.5589 mm
+    @(220.2113 mm, 126.5117 mm): Track [CONTROL_3V3] on B.Cu, length 9.5657 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(207.3318 mm, 130.4607 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 0.9863 mm
+    @(209.2682 mm, 131.6336 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 3.6515 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(207.7715 mm, 141.1121 mm): Track [ALT_CH7_MIC] on B.Cu, length 1.3885 mm
+    @(208.8614 mm, 138.4196 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 2.8342 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0707 mm)
+    Local override; error
+    @(175.4599 mm, 150.6537 mm): Track [ID_SD_EEPROM_ONLY] on F.Cu, length 1.3138 mm
+    @(176.4630 mm, 150.4630 mm): Track [CODEC1_LOUT2] on F.Cu, length 3.8718 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(205.1716 mm, 117.8354 mm): Track [CODEC_3V3_D] on F.Cu, length 2.6053 mm
+    @(203.9214 mm, 118.6434 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 6.0905 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(118.0375 mm, 126.1142 mm): Track [U2_OUT8] on B.Cu, length 11.0679 mm
+    @(117.0748 mm, 120.1730 mm): Track [SIG_CH7] on B.Cu, length 9.0199 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(180.4702 mm, 144.0304 mm): Track [CODEC1_ROUT2] on B.Cu, length 6.4768 mm
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(186.5770 mm, 131.1449 mm): Track [CODEC1_ROUT2] on B.Cu, length 3.7573 mm
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(176.2187 mm, 140.0000 mm): Track [SIG_CH6] on B.Cu, length 5.9291 mm
+    @(172.6887 mm, 136.7368 mm): Track [ADC_SD1] on B.Cu, length 1.9403 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0621 mm)
+    Local override; error
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+    @(202.8979 mm, 119.4093 mm): Track [CODEC_3V3_D] on F.Cu, length 2.2258 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0598 mm)
+    Local override; error
+    @(181.8170 mm, 138.8494 mm): Via [CODEC3.CODEC3_VMID] on F.Cu - B.Cu
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[shorting_items]: Items shorting two nets (nets ALT_CH4 and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(212.6603 mm, 129.3318 mm): Track [ALT_CH4] on F.Cu, length 6.4773 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(212.4622 mm, 123.9280 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.6242 mm
+    @(210.9091 mm, 123.2646 mm): Track [ALT_CH4] on F.Cu, length 5.2233 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_FILTERED and CODEC3.CODEC3_VMID)
+    Local override; error
+    @(179.8633 mm, 140.1535 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on B.Cu, length 1.5506 mm
+    @(179.8645 mm, 139.2021 mm): Track [CODEC3.CODEC3_VMID] on B.Cu, length 1.2455 mm
+[shorting_items]: Items shorting two nets (nets CTRL_WIPER_10 and CODEC4.CODEC4_RIN2_FILTERED)
+    Local override; error
+    @(206.8448 mm, 140.4574 mm): Track [CTRL_WIPER_10] on F.Cu, length 0.6817 mm
+    @(208.1924 mm, 142.4750 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 1.8881 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_VMID and CODEC3.CODEC3_LIN2_FILTERED)
+    Local override; error
+    @(179.8645 mm, 140.4476 mm): Track [CODEC3.CODEC3_VMID] on B.Cu, length 0.3137 mm
+    @(179.9160 mm, 140.2062 mm): Via [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(184.9394 mm, 139.1198 mm): Track [CODEC3.CODEC3_VMID] on B.Cu, length 6.8437 mm
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0471 mm)
+    Local override; error
+    @(185.0500 mm, 139.4506 mm): Track [CODEC1_ROUT2] on B.Cu, length 0.1174 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH8 and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(189.4922 mm, 137.8028 mm): Track [SIG_CH8] on F.Cu, length 4.5466 mm
+    @(188.2347 mm, 137.5597 mm): Via [CODEC1.CODEC1_RIN2_AC] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(183.9202 mm, 127.8734 mm): Track [CODEC1_ROUT2] on B.Cu, length 2.3531 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.1674 mm, 139.4506 mm): Track [CODEC1_ROUT2] on B.Cu, length 3.2412 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(182.4170 mm, 145.6721 mm): Track [CODEC1_ROUT2] on B.Cu, length 0.7220 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0781 mm)
+    Local override; error
+    @(212.6603 mm, 129.3318 mm): Track [ALT_CH4] on F.Cu, length 6.4773 mm
+    @(212.4622 mm, 123.9280 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 1.6242 mm
+[shorting_items]: Items shorting two nets (nets ALT_CH4 and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(212.6603 mm, 122.8545 mm): Track [ALT_CH4] on F.Cu, length 0.2819 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(186.3249 mm, 110.2804 mm): Track [MCLK_CODEC1] on F.Cu, length 12.4439 mm
+    @(186.7750 mm, 109.0000 mm): Track [CODEC_3V3_D] on F.Cu, length 3.3544 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.5653 mm, 104.4768 mm): Track [DAC_SD_CODEC1] on B.Cu, length 18.1155 mm
+    @(193.8095 mm, 108.3063 mm): Track [MCLK_CODEC1] on B.Cu, length 6.3962 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0546 mm)
+    Local override; error
+    @(175.5000 mm, 149.5000 mm): Track [CODEC1_LOUT2] on F.Cu, length 1.3619 mm
+    @(176.7737 mm, 150.6537 mm): Via [ID_SD_EEPROM_ONLY] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(175.5821 mm, 118.4600 mm): Track [DAC_SD_CODEC1] on B.Cu, length 19.7752 mm
+    @(185.6164 mm, 103.8659 mm): Track [SIG_CH7] on B.Cu, length 6.2882 mm
+[shorting_items]: Items shorting two nets (nets CODEC4.CODEC4_RIN2_FILTERED and CODEC3_I2C_SCL)
+    Local override; error
+    @(197.4417 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.2238 mm
+    @(199.9685 mm, 136.8839 mm): Via [CODEC3_I2C_SCL] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0133 mm)
+    Local override; error
+    @(193.8047 mm, 120.8527 mm): Track [CODEC2_I2C_SDA] on F.Cu, length 4.2436 mm
+    @(197.3635 mm, 120.7194 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 0.2052 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(170.2782 mm, 109.7265 mm): Track [ID_SD_EEPROM_ONLY] on B.Cu, length 7.3047 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0621 mm)
+    Local override; error
+    @(203.9214 mm, 118.6434 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 6.0905 mm
+    @(202.8979 mm, 119.4093 mm): Track [CODEC_3V3_D] on F.Cu, length 2.2258 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(212.6603 mm, 129.3318 mm): Track [ALT_CH4] on F.Cu, length 6.4773 mm
+    @(212.6700 mm, 123.7202 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 0.2939 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and CODEC3_I2C_SDA)
+    Local override; error
+    @(197.3635 mm, 120.7194 mm): Via [CODEC1.CODEC1_RIN2_AC] on F.Cu - B.Cu
+    @(193.7736 mm, 120.4410 mm): Track [CODEC3_I2C_SDA] on F.Cu, length 11.0024 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and MCLK_CODEC3)
+    Local override; error
+    @(197.3635 mm, 120.7194 mm): Via [CODEC1.CODEC1_RIN2_AC] on F.Cu - B.Cu
+    @(200.3686 mm, 117.9275 mm): Track [MCLK_CODEC3] on B.Cu, length 6.4444 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(171.2450 mm, 113.0032 mm): Track [EEPROM_WP] on F.Cu, length 4.3708 mm
+    @(186.3249 mm, 110.2804 mm): Track [MCLK_CODEC1] on F.Cu, length 12.4439 mm
+[shorting_items]: Items shorting two nets (nets ADC_SD1 and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(190.0745 mm, 137.5507 mm): Track [ADC_SD1] on F.Cu, length 4.7387 mm
+    @(188.2347 mm, 137.5597 mm): Via [CODEC1.CODEC1_RIN2_AC] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets EEPROM_WP and MCLK_CODEC1)
+    Local override; error
+    @(171.2450 mm, 113.0032 mm): Track [EEPROM_WP] on F.Cu, length 4.3708 mm
+    @(173.8810 mm, 110.2804 mm): Track [MCLK_CODEC1] on F.Cu, length 1.1007 mm
+[shorting_items]: Items shorting two nets (nets CODEC2_I2C_SDA and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(198.0483 mm, 120.8527 mm): Via [CODEC2_I2C_SDA] on F.Cu - B.Cu
+    @(197.3635 mm, 120.7194 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 1.2839 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0848 mm)
+    Local override; error
+    @(197.4417 mm, 137.1270 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 3.2238 mm
+    @(197.8250 mm, 137.8000 mm): Track [CODEC4.CODEC4_VMID] on F.Cu, length 0.9764 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.1142 mm, 138.5314 mm): Track [CODEC3_I2C_SCL] on B.Cu, length 2.7342 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and CODEC2_I2C_SDA)
+    Local override; error
+    @(197.5086 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 4.4819 mm
+    @(198.0483 mm, 120.8527 mm): Via [CODEC2_I2C_SDA] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.2401 mm, 135.7041 mm): Track [CODEC3_I2C_SCL] on B.Cu, length 2.7685 mm
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0206 mm)
+    Local override; error
+    @(198.0483 mm, 127.4971 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 6.6444 mm
+    @(198.9114 mm, 126.0142 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 1.0218 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(199.6028 mm, 129.0516 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 2.1984 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(193.2538 mm, 134.2992 mm): Track [CODEC_3V3_D] on B.Cu, length 13.3968 mm
+    @(194.1659 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 8.3880 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+    @(180.0828 mm, 143.2492 mm): Track [CODEC3_I2C_SCL] on B.Cu, length 6.6720 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(193.7736 mm, 120.4410 mm): Track [CODEC3_I2C_SDA] on F.Cu, length 11.0024 mm
+    @(201.9905 mm, 120.5743 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.7307 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0627 mm)
+    Local override; error
+    @(127.9300 mm, 114.7433 mm): Track [SIG_CH8] on F.Cu, length 0.7850 mm
+    @(127.7473 mm, 115.3043 mm): Track [SIG_CH6] on F.Cu, length 3.1885 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(213.0351 mm, 118.4807 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 24.4141 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0009 mm)
+    Local override; error
+    @(181.8759 mm, 144.6148 mm): Via [CODEC_3V3_D] on F.Cu - B.Cu
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(206.1921 mm, 111.6377 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 9.6775 mm
+    @(209.7750 mm, 114.2361 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 9.6041 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0989 mm)
+    Local override; error
+    @(194.2636 mm, 131.5549 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 0.0977 mm
+    @(194.4825 mm, 129.1618 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 3.1439 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0890 mm)
+    Local override; error
+    @(212.4610 mm, 122.6552 mm): Track [ALT_CH4] on F.Cu, length 0.9425 mm
+    @(212.6700 mm, 121.3015 mm): Track [CODEC1.CODEC1_RIN2_AC] on F.Cu, length 2.4187 mm
+[shorting_items]: Items shorting two nets (nets CODEC2_I2C_SCL and CODEC1.CODEC1_RIN2_AC)
+    Local override; error
+    @(198.2706 mm, 127.4058 mm): Track [CODEC2_I2C_SCL] on B.Cu, length 1.9956 mm
+    @(198.1889 mm, 126.7367 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 0.8929 mm
+[shorting_items]: Items shorting two nets (nets CODEC1_LOUT2 and PI_GPIO13)
+    Local override; error
+    @(181.4943 mm, 147.8114 mm): Via [CODEC1_LOUT2] on F.Cu - B.Cu
+    @(182.9409 mm, 148.0221 mm): Track [PI_GPIO13] on B.Cu, length 2.7151 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0731 mm)
+    Local override; error
+    @(198.0483 mm, 127.4971 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 6.6444 mm
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+[shorting_items]: Items shorting two nets (nets MCLK_CODEC1 and CODEC4_I2C_SCL)
+    Local override; error
+    @(193.2951 mm, 112.4920 mm): Via [MCLK_CODEC1] on F.Cu - B.Cu
+    @(192.6763 mm, 111.8808 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 2.4176 mm
+[shorting_items]: Items shorting two nets (nets CODEC1.CODEC1_RIN2_AC and CODEC2_I2C_SDA)
+    Local override; error
+    @(198.1889 mm, 126.7367 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 0.8929 mm
+    @(199.6028 mm, 129.0516 mm): Track [CODEC2_I2C_SDA] on B.Cu, length 2.1984 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+    @(194.4825 mm, 129.1618 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 3.1439 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0457 mm)
+    Local override; error
+    @(194.8077 mm, 114.0307 mm): Via [CODEC4_I2C_SDA] on F.Cu - B.Cu
+    @(200.5000 mm, 113.6750 mm): Track [MCLK_CODEC1] on F.Cu, length 6.0219 mm
+[shorting_items]: Items shorting two nets (nets PI_GPIO16 and MCLK_CODEC1)
+    Local override; error
+    @(173.2691 mm, 115.3678 mm): Via [PI_GPIO16] on F.Cu - B.Cu
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(195.4027 mm, 113.6129 mm): Track [LINE_LEFT] on F.Cu, length 2.7398 mm
+    @(194.4781 mm, 113.6750 mm): Track [MCLK_CODEC1] on F.Cu, length 1.6730 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4607 mm, 144.0300 mm): Track [CODEC_3V3_D] on B.Cu, length 0.8270 mm
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(180.4487 mm, 142.5697 mm): Track [CODEC3_I2C_SDA] on B.Cu, length 6.0245 mm
+    @(182.1868 mm, 131.8031 mm): Track [CODEC1_LOUT2] on B.Cu, length 15.3158 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(210.6100 mm, 126.3028 mm): Track [CODEC3_I2C_SDA] on B.Cu, length 23.2088 mm
+[shorting_items]: Items shorting two nets (nets EEPROM_WP and MCLK_CODEC1)
+    Local override; error
+    @(171.2450 mm, 113.0032 mm): Track [EEPROM_WP] on F.Cu, length 4.3708 mm
+    @(173.1027 mm, 111.0587 mm): Via [MCLK_CODEC1] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and CODEC1.CODEC1_RIN2_FILTERED)
+    Local override; error
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+    @(185.4021 mm, 136.7196 mm): Via [CODEC1.CODEC1_RIN2_FILTERED] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(185.0223 mm, 138.3097 mm): Track [CODEC3_I2C_SDA] on B.Cu, length 2.3554 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0789 mm)
+    Local override; error
+    @(184.9456 mm, 137.8028 mm): Via [SIG_CH8] on F.Cu - B.Cu
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[shorting_items]: Items shorting two nets (nets CODEC4_I2C_SCL and MCLK_CODEC1)
+    Local override; error
+    @(192.6763 mm, 111.8808 mm): Track [CODEC4_I2C_SCL] on B.Cu, length 2.4176 mm
+    @(193.2951 mm, 112.4920 mm): Track [MCLK_CODEC1] on B.Cu, length 0.3614 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(182.3446 mm, 129.4423 mm): Track [CODEC1.CODEC1_RIN2_FILTERED] on B.Cu, length 0.8914 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(203.2220 mm, 105.2074 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 14.0732 mm
+    @(193.8095 mm, 108.3063 mm): Track [MCLK_CODEC1] on B.Cu, length 6.3962 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(189.1488 mm, 105.2074 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 5.5470 mm
+    @(186.3249 mm, 105.1621 mm): Track [MCLK_CODEC1] on B.Cu, length 5.1183 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(209.3815 mm, 124.2337 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 6.1273 mm
+    @(205.1269 mm, 120.8197 mm): Track [CODEC3_I2C_SDA] on B.Cu, length 7.7543 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(179.0641 mm, 124.3328 mm): Track [SIG_CH8] on B.Cu, length 10.0426 mm
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(186.4661 mm, 136.5523 mm): Track [SIG_CH8] on B.Cu, length 1.7683 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH8 and SIG_CH7)
+    Local override; error
+    @(185.2157 mm, 137.8027 mm): Track [SIG_CH8] on B.Cu, length 0.2701 mm
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0464 mm)
+    Local override; error
+    @(173.2691 mm, 115.3678 mm): Track [PI_GPIO16] on B.Cu, length 0.0960 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(206.8573 mm, 140.4237 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 0.7162 mm
+    @(207.3281 mm, 141.2959 mm): Track [ALT_CH4] on B.Cu, length 1.4504 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(197.3635 mm, 120.7194 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 1.2839 mm
+    @(200.3686 mm, 117.9275 mm): Track [MCLK_CODEC3] on B.Cu, length 6.4444 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(195.8117 mm, 122.4844 mm): Track [MCLK_CODEC3] on B.Cu, length 22.1524 mm
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0246 mm)
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(178.2429 mm, 125.3406 mm): Track [CODEC1.CODEC1_RIN2_FILTERED] on B.Cu, length 5.8007 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(171.0972 mm, 109.1969 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 8.0563 mm
+    @(172.0585 mm, 114.0612 mm): Track [PI_GPIO16] on B.Cu, length 2.8096 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(173.2691 mm, 115.2718 mm): Track [PI_GPIO16] on B.Cu, length 1.7120 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and MCLK_CODEC3)
+    Local override; error
+    @(185.3345 mm, 143.8499 mm): Track [SIG_CH7] on B.Cu, length 0.2669 mm
+    @(192.3601 mm, 143.8083 mm): Track [MCLK_CODEC3] on B.Cu, length 11.0121 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and CODEC1.CODEC1_RIN2_FILTERED)
+    Local override; error
+    @(185.3345 mm, 135.5836 mm): Track [SIG_CH7] on B.Cu, length 8.2663 mm
+    @(185.4021 mm, 134.0467 mm): Track [CODEC1.CODEC1_RIN2_FILTERED] on B.Cu, length 2.6729 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0336 mm)
+    Local override; error
+    @(172.7591 mm, 117.4726 mm): Via [ADC_SD0_CODEC] on F.Cu - B.Cu
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.1868 mm, 147.1189 mm): Track [CODEC1_LOUT2] on B.Cu, length 0.9793 mm
+    @(180.3643 mm, 147.8004 mm): Track [PI_GPIO16] on B.Cu, length 2.6691 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(194.7042 mm, 129.2537 mm): Track [CODEC4_I2C_SDA] on B.Cu, length 2.9601 mm
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(194.5250 mm, 137.8000 mm): Track [CODEC4.CODEC4_ADCVREF] on F.Cu, length 2.6187 mm
+    @(195.6946 mm, 139.5758 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on F.Cu, length 2.1455 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(212.7071 mm, 142.6406 mm): Track [PI_3V3] on B.Cu, length 20.3785 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(195.5277 mm, 121.7224 mm): Track [MCLK_CODEC4] on B.Cu, length 22.0045 mm
+    @(198.1889 mm, 127.6296 mm): Track [CODEC1.CODEC1_RIN2_AC] on B.Cu, length 5.5512 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ALT_CH5)
+    Local override; error
+    @(209.9500 mm, 130.6600 mm): Track [CODEC3.CODEC3_LIN2_AC] on F.Cu, length 0.8675 mm
+    @(209.0788 mm, 130.8425 mm): Via [ALT_CH5] on F.Cu - B.Cu
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ALT_CH5)
+    Local override; error
+    @(209.0825 mm, 130.6600 mm): Via [CODEC3.CODEC3_LIN2_AC] on F.Cu - B.Cu
+    @(208.2325 mm, 130.8425 mm): Track [ALT_CH5] on F.Cu, length 0.8463 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ALT_CH5)
+    Local override; error
+    @(209.0825 mm, 130.6600 mm): Via [CODEC3.CODEC3_LIN2_AC] on F.Cu - B.Cu
+    @(209.0788 mm, 130.8425 mm): Via [ALT_CH5] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0092 mm)
+    Local override; error
+    @(173.4219 mm, 121.4670 mm): Via [CODEC1.CODEC1_VMID] on F.Cu - B.Cu
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(177.1327 mm, 132.9311 mm): Track [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu, length 1.2687 mm
+    @(175.9991 mm, 132.5259 mm): Track [CODEC3.CODEC3_LIN2_FILTERED] on F.Cu, length 3.9463 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0092 mm)
+    Local override; error
+    @(173.4219 mm, 122.3126 mm): Via [CODEC1.CODEC1_VMID] on F.Cu - B.Cu
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0625 mm)
+    Local override; error
+    @(209.9500 mm, 130.6600 mm): Track [CODEC3.CODEC3_LIN2_AC] on F.Cu, length 0.8675 mm
+    @(208.2325 mm, 130.8425 mm): Track [ALT_CH5] on F.Cu, length 0.8463 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ADC_SD0_CODEC)
+    Local override; error
+    @(171.0972 mm, 109.1969 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 8.0563 mm
+    @(170.8333 mm, 113.0047 mm): Via [ADC_SD0_CODEC] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(171.0972 mm, 109.1969 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 8.0563 mm
+    @(170.8333 mm, 113.0047 mm): Track [ADC_SD0_CODEC] on B.Cu, length 0.6952 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(182.4892 mm, 124.6442 mm): Track [CODEC1_LOUT2] on B.Cu, length 6.8565 mm
+    @(181.3754 mm, 126.0394 mm): Track [ADC_SD0_CODEC] on B.Cu, length 2.7506 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(171.5285 mm, 113.0047 mm): Track [ADC_SD0_CODEC] on B.Cu, length 3.1019 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(173.7219 mm, 116.5098 mm): Track [ADC_SD0_CODEC] on B.Cu, length 1.3616 mm
+    @(173.1027 mm, 125.5800 mm): Track [MCLK_CODEC1] on B.Cu, length 14.5213 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ALT_CH5)
+    Local override; error
+    @(209.3815 mm, 130.3610 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.4228 mm
+    @(209.0788 mm, 130.8425 mm): Via [ALT_CH5] on F.Cu - B.Cu
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(213.4473 mm, 133.2757 mm): Track [CONTROL_3V3] on B.Cu, length 11.0575 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0623 mm)
+    Local override; error
+    @(173.0749 mm, 132.8290 mm): Via [CODEC3.CODEC3_LIN2_AC] on F.Cu - B.Cu
+    @(173.3434 mm, 132.0340 mm): Track [CODEC2.CODEC2_LIN1_FILTERED] on F.Cu, length 4.5576 mm
+[shorting_items]: Items shorting two nets (nets SIG_CH7 and BCLK_CODEC1_SOURCE)
+    Local override; error
+    @(185.6922 mm, 128.6080 mm): Track [SIG_CH7] on B.Cu, length 4.8095 mm
+    @(185.3655 mm, 132.7327 mm): Track [BCLK_CODEC1_SOURCE] on B.Cu, length 0.3239 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and ALT_CH5)
+    Local override; error
+    @(209.0825 mm, 130.6600 mm): Via [CODEC3.CODEC3_LIN2_AC] on F.Cu - B.Cu
+    @(209.4952 mm, 131.2589 mm): Track [ALT_CH5] on B.Cu, length 0.5889 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(214.5936 mm, 132.8282 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 7.9074 mm
+    @(209.4952 mm, 141.3000 mm): Track [ALT_CH5] on B.Cu, length 10.0411 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(164.7169 mm, 103.8205 mm): Track [CODEC_3V3_HP] on B.Cu, length 16.5696 mm
+    @(171.0972 mm, 109.1969 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 8.0563 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0625 mm)
+    Local override; error
+    @(209.4952 mm, 131.2589 mm): Track [ALT_CH5] on B.Cu, length 0.5889 mm
+    @(209.3815 mm, 130.3610 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 0.4228 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and CODEC1_ROUT1)
+    Local override; error
+    @(169.9661 mm, 118.2949 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 5.1290 mm
+    @(169.9612 mm, 118.6095 mm): Track [CODEC1_ROUT1] on B.Cu, length 6.7559 mm
+[shorting_items]: Items shorting two nets (nets CODEC3.CODEC3_LIN2_AC and CODEC1_I2C_SCL)
+    Local override; error
+    @(208.8101 mm, 107.3711 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 5.9001 mm
+    @(208.8100 mm, 110.7954 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 7.9026 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(208.8101 mm, 107.3711 mm): Track [CODEC3.CODEC3_LIN2_AC] on B.Cu, length 5.9001 mm
+    @(221.5117 mm, 123.9239 mm): Track [CODEC1_I2C_SCL] on B.Cu, length 17.9629 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(206.8573 mm, 140.4237 mm): Track [CODEC4.CODEC4_RIN2_FILTERED] on B.Cu, length 0.7162 mm
+    @(207.5498 mm, 141.2040 mm): Track [ALT_CH6] on B.Cu, length 1.4064 mm
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.1489 mm)
+    Rule: board setup constraints; warning
+    @(185.6547 mm, 144.4678 mm): Via [BCLK] on F.Cu - B.Cu
+    @(185.5232 mm, 144.0386 mm): Via [SIG_CH7] on F.Cu - B.Cu
+[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1995 mm; actual 0.0000 mm)
+    Rule: board setup constraints; warning
+    @(209.0825 mm, 130.6600 mm): Via [CODEC3.CODEC3_LIN2_AC] on F.Cu - B.Cu
+    @(209.0788 mm, 130.8425 mm): Via [ALT_CH5] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(197.0000 mm, 129.6800 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(182.5250 mm, 137.8000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(145.9500 mm, 130.4100 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(182.9750 mm, 130.3000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(197.0000 mm, 139.3200 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(183.6000 mm, 144.6800 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(203.4750 mm, 156.3875 mm): Via [GND] on F.Cu - B.Cu
+
+** Found 230 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.9600 mm, 186.0000 mm): PTH pad 2 [GND] of J7
+    @(104.0000 mm, 178.2800 mm): PTH pad 8 [GND] of J10
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.0000 mm, 125.5000 mm): PTH pad 2 [GND] of J9
+    @(106.5400 mm, 132.0000 mm): PTH pad 2 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.0000 mm, 178.2800 mm): PTH pad 8 [GND] of J10
+    @(109.5000 mm, 179.6750 mm): Pad 2 [GND] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 134.5400 mm): PTH pad 4 [GND] of J8
+    @(106.5400 mm, 132.0000 mm): PTH pad 2 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 137.0800 mm): PTH pad 6 [GND] of J8
+    @(106.5400 mm, 134.5400 mm): PTH pad 4 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 139.6200 mm): PTH pad 8 [GND] of J8
+    @(106.5400 mm, 137.0800 mm): PTH pad 6 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 142.1600 mm): PTH pad 10 [GND] of J8
+    @(106.5400 mm, 139.6200 mm): PTH pad 8 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 144.7000 mm): PTH pad 12 [GND] of J8
+    @(106.5400 mm, 142.1600 mm): PTH pad 10 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 147.2400 mm): PTH pad 14 [GND] of J8
+    @(106.5400 mm, 144.7000 mm): PTH pad 12 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 149.7800 mm): PTH pad 16 [GND] of J8
+    @(106.5400 mm, 147.2400 mm): PTH pad 14 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.5400 mm, 149.7800 mm): PTH pad 16 [GND] of J8
+    @(107.5950 mm, 153.5250 mm): Pad 4 [GND] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5000 mm, 172.4750 mm): Pad 2 [GND] of C3 on F.Cu
+    @(108.3250 mm, 167.5000 mm): Pad 2 [GND] of R50 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5000 mm, 172.4750 mm): Pad 2 [GND] of C3 on F.Cu
+    @(104.0000 mm, 178.2800 mm): PTH pad 8 [GND] of J10
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5950 mm, 153.5250 mm): Pad 4 [GND] of U3 on F.Cu
+    @(102.5000 mm, 153.5000 mm): Pad 1 [GND] of TP10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.5950 mm, 153.5250 mm): Pad 4 [GND] of U3 on F.Cu
+    @(113.5000 mm, 156.7750 mm): Pad 2 [GND] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.2750 mm, 161.0000 mm): Pad 2 [GND] of C28 on F.Cu
+    @(104.0000 mm, 160.5000 mm): PTH pad 1 [GND] of J10
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 163.2250 mm): Pad 2 [GND] of C4 on F.Cu
+    @(108.2750 mm, 161.0000 mm): Pad 2 [GND] of C28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 163.2250 mm): Pad 2 [GND] of C4 on F.Cu
+    @(108.3250 mm, 167.5000 mm): Pad 2 [GND] of R50 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.5000 mm, 141.2750 mm): Pad 2 [GND] of C2 on F.Cu
+    @(106.5400 mm, 142.1600 mm): PTH pad 10 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.5000 mm, 179.6750 mm): Pad 2 [GND] of R10 on F.Cu
+    @(112.8250 mm, 179.0000 mm): Pad 2 [GND] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.0000 mm, 136.4750 mm): Pad 2 [GND] of C1 on F.Cu
+    @(106.5400 mm, 137.0800 mm): PTH pad 6 [GND] of J8
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.8250 mm, 183.0000 mm): Pad 2 [GND] of R53 on F.Cu
+    @(109.5000 mm, 179.6750 mm): Pad 2 [GND] of R10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.7500 mm, 191.0000 mm): Pad 4 [GND] of J4 on F.Cu
+    @(119.2500 mm, 191.0000 mm): Pad 4 [GND] of J4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.7500 mm, 191.0000 mm): Pad 4 [GND] of J4 on F.Cu
+    @(110.8250 mm, 183.0000 mm): Pad 2 [GND] of R53 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.5000 mm, 156.7750 mm): Pad 2 [GND] of C7 on F.Cu
+    @(108.2750 mm, 161.0000 mm): Pad 2 [GND] of C28 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.8400 mm, 116.5400 mm): PTH pad 10 [GND] of J2
+    @(114.8400 mm, 114.0000 mm): PTH pad 9 [GND] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.5000 mm, 155.6750 mm): Pad 2 [GND] of R16 on F.Cu
+    @(113.5000 mm, 156.7750 mm): Pad 2 [GND] of C7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 122.0000 mm): Pad 2 [GND] of R46 on F.Cu
+    @(114.8400 mm, 116.5400 mm): PTH pad 10 [GND] of J2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 129.0000 mm): Pad 2 [GND] of R40 on F.Cu
+    @(115.8250 mm, 122.0000 mm): Pad 2 [GND] of R46 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 129.0000 mm): Pad 2 [GND] of R40 on F.Cu
+    @(115.8250 mm, 136.0000 mm): Pad 2 [GND] of R34 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 136.0000 mm): Pad 2 [GND] of R34 on F.Cu
+    @(110.0000 mm, 136.4750 mm): Pad 2 [GND] of C1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 143.0000 mm): Pad 2 [GND] of R28 on F.Cu
+    @(109.5000 mm, 141.2750 mm): Pad 2 [GND] of C2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8250 mm, 150.0000 mm): Pad 2 [GND] of R22 on F.Cu
+    @(115.5000 mm, 155.6750 mm): Pad 2 [GND] of R16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.0000 mm, 176.5800 mm): PTH pad 3 [GND] of J3
+    @(112.8250 mm, 179.0000 mm): Pad 2 [GND] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.2500 mm, 191.0000 mm): Pad 4 [GND] of J4 on F.Cu
+    @(128.7500 mm, 191.0000 mm): Pad 4 [GND] of J6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.2750 mm, 123.5000 mm): Pad 2 [GND] of C30 on F.Cu
+    @(129.9750 mm, 130.0000 mm): Pad 2 [GND] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.2750 mm, 142.5000 mm): Pad 2 [GND] of C29 on F.Cu
+    @(129.9750 mm, 146.0000 mm): Pad 2 [GND] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.2750 mm, 142.5000 mm): Pad 2 [GND] of C29 on F.Cu
+    @(134.0000 mm, 138.2300 mm): Pad 11 [GND] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 153.3000 mm): PTH pad 12 [GND] of J1
+    @(127.4600 mm, 155.8400 mm): PTH pad 10 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 158.3800 mm): PTH pad 8 [GND] of J1
+    @(127.4600 mm, 160.9200 mm): PTH pad 6 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 158.3800 mm): PTH pad 8 [GND] of J1
+    @(127.4600 mm, 155.8400 mm): PTH pad 10 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 163.4600 mm): PTH pad 4 [GND] of J1
+    @(127.4600 mm, 160.9200 mm): PTH pad 6 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 166.0000 mm): PTH pad 2 [GND] of J1
+    @(127.4600 mm, 163.4600 mm): PTH pad 4 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.4600 mm, 166.0000 mm): PTH pad 2 [GND] of J1
+    @(135.0000 mm, 169.0500 mm): Pad 2 [GND] of C26 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.7500 mm, 191.0000 mm): Pad 4 [GND] of J6 on F.Cu
+    @(135.2500 mm, 191.0000 mm): Pad 4 [GND] of J6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.9750 mm, 146.0000 mm): Pad 2 [GND] of C5 on F.Cu
+    @(127.4600 mm, 153.3000 mm): PTH pad 12 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.0000 mm, 176.5800 mm): PTH pad 3 [GND] of J5
+    @(138.0700 mm, 185.0000 mm): Pad 2 [GND] of D10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.0000 mm, 122.2300 mm): Pad 11 [GND] of U2 on F.Cu
+    @(127.2750 mm, 123.5000 mm): Pad 2 [GND] of C30 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.0000 mm, 138.2300 mm): Pad 11 [GND] of U1 on F.Cu
+    @(129.9750 mm, 130.0000 mm): Pad 2 [GND] of C6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.0000 mm, 138.2300 mm): Pad 11 [GND] of U1 on F.Cu
+    @(146.7000 mm, 138.0300 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.0000 mm, 169.0500 mm): Pad 2 [GND] of C26 on F.Cu
+    @(135.0000 mm, 173.0500 mm): Pad 2 [GND] of C27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.0000 mm, 173.0500 mm): Pad 2 [GND] of C27 on F.Cu
+    @(132.0000 mm, 176.5800 mm): PTH pad 3 [GND] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.8625 mm, 172.0000 mm): Pad 2 [GND] of U4 on F.Cu
+    @(135.0000 mm, 173.0500 mm): Pad 2 [GND] of C27 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.8625 mm, 172.0000 mm): Pad 2 [GND] of U4 on F.Cu
+    @(142.2000 mm, 172.7750 mm): Pad 2 [GND] of C25 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.0700 mm, 185.0000 mm): Pad 2 [GND] of D10 on F.Cu
+    @(135.2500 mm, 191.0000 mm): Pad 4 [GND] of J6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.0700 mm, 151.0000 mm): Pad 2 [GND] of D9 on F.Cu
+    @(152.4500 mm, 156.8100 mm): PTH pad 6 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.0700 mm, 151.0000 mm): Pad 2 [GND] of D9 on F.Cu
+    @(146.7000 mm, 138.0300 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7000 mm, 126.8700 mm): Pad 2 [GND] of D5 on F.Cu
+    @(148.7500 mm, 124.8800 mm): Pad 2 [GND] of D6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7000 mm, 126.8700 mm): Pad 2 [GND] of D5 on F.Cu
+    @(146.7000 mm, 130.4100 mm): Pad 2 [GND] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7000 mm, 130.4100 mm): Pad 2 [GND] of D4 on F.Cu
+    @(146.7000 mm, 134.4900 mm): Pad 2 [GND] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.7000 mm, 134.4900 mm): Pad 2 [GND] of D2 on F.Cu
+    @(146.7000 mm, 138.0300 mm): Pad 2 [GND] of D1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.2500 mm, 119.8000 mm): Pad 2 [GND] of D8 on F.Cu
+    @(148.7500 mm, 122.3400 mm): Pad 2 [GND] of D7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.2500 mm, 119.8000 mm): Pad 2 [GND] of D8 on F.Cu
+    @(141.2200 mm, 106.0000 mm): PTH pad 8 [GND] of J12
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.7500 mm, 124.8800 mm): Pad 2 [GND] of D6 on F.Cu
+    @(148.7500 mm, 122.3400 mm): Pad 2 [GND] of D7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.2000 mm, 130.4500 mm): Pad 2 [GND] of D3 on F.Cu
+    @(146.7000 mm, 130.4100 mm): Pad 2 [GND] of D4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(157.5300 mm, 154.2700 mm): PTH pad 9 [GND] of J17
+    @(152.4500 mm, 156.8100 mm): PTH pad 6 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.6100 mm, 156.8100 mm): PTH pad 14 [GND] of J17
+    @(165.3250 mm, 160.0000 mm): Pad 2 [GND] of R114 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.6100 mm, 156.8100 mm): PTH pad 14 [GND] of J17
+    @(157.5300 mm, 154.2700 mm): PTH pad 9 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.0000 mm, 131.2250 mm): Pad 2 [GND] of C46 on F.Cu
+    @(164.0000 mm, 136.2250 mm): Pad 2 [GND] of C40 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.0000 mm, 136.2250 mm): Pad 2 [GND] of C40 on F.Cu
+    @(167.2000 mm, 143.4750 mm): Pad 2 [GND] of R104 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(165.2750 mm, 144.5000 mm): Pad 2 [GND] of C61 on F.Cu
+    @(166.7750 mm, 147.0000 mm): Pad 2 [GND] of C67 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.7750 mm, 147.0000 mm): Pad 2 [GND] of C67 on F.Cu
+    @(170.2750 mm, 148.0000 mm): Pad 2 [GND] of C82 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.2000 mm, 143.4750 mm): Pad 2 [GND] of R104 on F.Cu
+    @(165.2750 mm, 144.5000 mm): Pad 2 [GND] of C61 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.2000 mm, 143.4750 mm): Pad 2 [GND] of R104 on F.Cu
+    @(169.5000 mm, 142.0500 mm): Pad 2 [GND] of C77 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.2750 mm, 108.0000 mm): Pad 2 [GND] of C124 on F.Cu
+    @(170.0800 mm, 111.0000 mm): PTH pad 3 [GND] of J14
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.2750 mm, 108.0000 mm): Pad 2 [GND] of C124 on F.Cu
+    @(173.5500 mm, 105.8000 mm): Pad 1 [GND] of J13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(169.5250 mm, 120.0000 mm): Pad 2 [GND] of R102 on F.Cu
+    @(169.5000 mm, 116.7250 mm): Pad 2 [GND] of C88 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(170.0800 mm, 111.0000 mm): PTH pad 3 [GND] of J14
+    @(169.5000 mm, 116.7250 mm): Pad 2 [GND] of C88 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(170.2300 mm, 156.8100 mm): PTH pad 20 [GND] of J17
+    @(165.3250 mm, 160.0000 mm): Pad 2 [GND] of R114 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.5000 mm, 117.0500 mm): Pad 2 [GND] of C49 on F.Cu
+    @(169.5000 mm, 116.7250 mm): Pad 2 [GND] of C88 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.0000 mm, 142.0500 mm): Pad 2 [GND] of C73 on F.Cu
+    @(169.5000 mm, 142.0500 mm): Pad 2 [GND] of C77 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.3500 mm, 160.0000 mm): Pad 2 [GND] of C79 on F.Cu
+    @(170.2300 mm, 156.8100 mm): PTH pad 20 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.7000 mm, 148.0500 mm): Pad 2 [GND] of C91 on F.Cu
+    @(172.3500 mm, 146.0000 mm): Pad 2 [GND] of C75 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.7000 mm, 148.0500 mm): Pad 2 [GND] of C91 on F.Cu
+    @(170.2750 mm, 148.0000 mm): Pad 2 [GND] of C82 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.7000 mm, 143.0500 mm): Pad 2 [GND] of C85 on F.Cu
+    @(172.0000 mm, 142.0500 mm): Pad 2 [GND] of C73 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.7000 mm, 143.0500 mm): Pad 2 [GND] of C85 on F.Cu
+    @(175.0000 mm, 139.6250 mm): Pad 2 [GND] of C78 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.7000 mm, 143.0500 mm): Pad 2 [GND] of C85 on F.Cu
+    @(178.5750 mm, 143.6000 mm): Pad 2 [GND] of C81 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.0000 mm, 139.6250 mm): Pad 2 [GND] of C78 on F.Cu
+    @(175.7500 mm, 137.5000 mm): Pad 2 [GND] of C35 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.8750 mm, 130.9000 mm): Pad 2 [GND] of C45 on F.Cu
+    @(176.3750 mm, 128.6000 mm): Pad 2 [GND] of C39 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.5000 mm, 159.6750 mm): Pad 2 [GND] of R116 on F.Cu
+    @(172.3500 mm, 160.0000 mm): Pad 2 [GND] of C79 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.8500 mm, 154.2700 mm): PTH pad 25 [GND] of J17
+    @(177.5000 mm, 159.6750 mm): Pad 2 [GND] of R116 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.5700 mm, 127.4500 mm): Pad 26 [GND] of U5 on F.Cu
+    @(176.3750 mm, 128.6000 mm): Pad 2 [GND] of C39 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.5750 mm, 145.4000 mm): Pad 2 [GND] of C87 on F.Cu
+    @(178.5750 mm, 143.6000 mm): Pad 2 [GND] of C81 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.2100 mm, 116.9000 mm): Pad 4 [GND] of U12 on F.Cu
+    @(179.2100 mm, 118.1700 mm): Pad 3 [GND] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.2100 mm, 119.4300 mm): Pad 2 [GND] of U12 on F.Cu
+    @(179.2100 mm, 118.1700 mm): Pad 3 [GND] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.2100 mm, 119.4300 mm): Pad 2 [GND] of U12 on F.Cu
+    @(179.2100 mm, 120.7000 mm): Pad 1 [GND] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.2100 mm, 120.7000 mm): Pad 1 [GND] of U12 on F.Cu
+    @(179.5750 mm, 122.8000 mm): Pad 2 [GND] of C32 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.5750 mm, 122.8000 mm): Pad 2 [GND] of C32 on F.Cu
+    @(176.2500 mm, 123.0000 mm): Pad 2 [GND] of C31 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.6375 mm, 159.7250 mm): Pad 9 [GND] of U10 on F.Cu
+    @(179.6375 mm, 161.0250 mm): Pad 11 [GND] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.6375 mm, 159.7250 mm): Pad 9 [GND] of U10 on F.Cu
+    @(177.5000 mm, 159.6750 mm): Pad 2 [GND] of R116 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.6375 mm, 159.7250 mm): Pad 9 [GND] of U10 on F.Cu
+    @(182.9300 mm, 156.8100 mm): PTH pad 30 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.6375 mm, 161.0250 mm): Pad 11 [GND] of U10 on F.Cu
+    @(179.6375 mm, 161.6750 mm): Pad 12 [GND] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.6375 mm, 161.6750 mm): Pad 12 [GND] of U10 on F.Cu
+    @(179.6375 mm, 162.3250 mm): Pad 13 [GND] of U10 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.4500 mm, 105.8000 mm): Pad 1 [GND] of J13 on F.Cu
+    @(173.5500 mm, 105.8000 mm): Pad 1 [GND] of J13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.5000 mm, 125.0700 mm): Pad 18 [GND] of U5 on F.Cu
+    @(179.5750 mm, 122.8000 mm): Pad 2 [GND] of C32 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.5000 mm, 127.0000 mm): Pad 29 [GND] of U5 on F.Cu
+    @(180.5000 mm, 125.0700 mm): Pad 18 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.5000 mm, 127.0000 mm): Pad 29 [GND] of U5 on F.Cu
+    @(178.5700 mm, 127.4500 mm): Pad 26 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.5000 mm, 127.0000 mm): Pad 29 [GND] of U5 on F.Cu
+    @(182.4300 mm, 126.1000 mm): Pad 13 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.5000 mm, 128.9300 mm): Pad 4 [GND] of U5 on F.Cu
+    @(180.5000 mm, 127.0000 mm): Pad 29 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.7700 mm, 142.4500 mm): Pad 26 [GND] of U7 on F.Cu
+    @(178.5750 mm, 143.6000 mm): Pad 2 [GND] of C81 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.6000 mm, 131.1250 mm): Pad 2 [GND] of C44 on F.Cu
+    @(179.5750 mm, 131.4000 mm): Pad 2 [GND] of C36 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.6000 mm, 131.1250 mm): Pad 2 [GND] of C44 on F.Cu
+    @(180.5000 mm, 128.9300 mm): Pad 4 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.0000 mm, 134.4250 mm): Pad 2 [GND] of C84 on F.Cu
+    @(183.8000 mm, 136.5250 mm): Pad 2 [GND] of C92 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.0000 mm, 134.4250 mm): Pad 2 [GND] of C84 on F.Cu
+    @(181.6000 mm, 131.1250 mm): Pad 2 [GND] of C44 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.4800 mm, 115.9200 mm): Pad 21 [GND] of U13 on F.Cu
+    @(179.2100 mm, 116.9000 mm): Pad 4 [GND] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.7750 mm, 137.8000 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(183.8000 mm, 136.5250 mm): Pad 2 [GND] of C92 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.7750 mm, 137.8000 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(182.7000 mm, 140.0700 mm): Pad 18 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.7000 mm, 140.0700 mm): Pad 18 [GND] of U7 on F.Cu
+    @(182.7000 mm, 142.0000 mm): Pad 29 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.7000 mm, 142.0000 mm): Pad 29 [GND] of U7 on F.Cu
+    @(180.7700 mm, 142.4500 mm): Pad 26 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.7000 mm, 143.9300 mm): Pad 4 [GND] of U7 on F.Cu
+    @(182.7000 mm, 142.0000 mm): Pad 29 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.8750 mm, 122.8000 mm): Pad 2 [GND] of C50 on F.Cu
+    @(180.5000 mm, 125.0700 mm): Pad 18 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.7250 mm, 130.3000 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(181.6000 mm, 131.1250 mm): Pad 2 [GND] of C44 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.6000 mm, 143.9300 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(182.7000 mm, 143.9300 mm): Pad 4 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.6000 mm, 143.9300 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(184.0750 mm, 145.9000 mm): Pad 2 [GND] of C86 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.7250 mm, 130.3000 mm): Pad 2 [GND] of C38 on F.Cu
+    @(186.7000 mm, 132.0500 mm): Pad 2 [GND] of C37 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.0750 mm, 145.9000 mm): Pad 2 [GND] of C86 on F.Cu
+    @(185.9250 mm, 145.3000 mm): Pad 2 [GND] of C80 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.6000 mm, 126.0500 mm): Pad 2 [GND] of C51 on F.Cu
+    @(182.4300 mm, 126.1000 mm): Pad 13 [GND] of U5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.6000 mm, 126.0500 mm): Pad 2 [GND] of C51 on F.Cu
+    @(187.2000 mm, 126.0500 mm): Pad 2 [GND] of C33 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.6300 mm, 141.1000 mm): Pad 13 [GND] of U7 on F.Cu
+    @(182.7000 mm, 142.0000 mm): Pad 29 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.0000 mm, 122.4250 mm): Pad 2 [GND] of C34 on F.Cu
+    @(182.8750 mm, 122.8000 mm): Pad 2 [GND] of C50 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.0000 mm, 122.4250 mm): Pad 2 [GND] of C34 on F.Cu
+    @(184.2500 mm, 120.0000 mm): Pad 2 [GND] of C56 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.2250 mm, 109.0000 mm): Pad 2 [GND] of C133 on F.Cu
+    @(180.4500 mm, 105.8000 mm): Pad 1 [GND] of J13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.3500 mm, 141.0000 mm): Pad 2 [GND] of C93 on F.Cu
+    @(184.6300 mm, 141.1000 mm): Pad 13 [GND] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.3500 mm, 141.0000 mm): Pad 2 [GND] of C93 on F.Cu
+    @(185.9250 mm, 138.7000 mm): Pad 2 [GND] of C76 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.7000 mm, 132.0500 mm): Pad 2 [GND] of C37 on F.Cu
+    @(188.5750 mm, 130.2000 mm): Pad 2 [GND] of C42 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.3000 mm, 122.0500 mm): Pad 2 [GND] of C43 on F.Cu
+    @(185.0000 mm, 122.4250 mm): Pad 2 [GND] of C34 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.3000 mm, 122.0500 mm): Pad 2 [GND] of C43 on F.Cu
+    @(190.5000 mm, 121.4250 mm): Pad 2 [GND] of C134 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0100 mm, 156.8100 mm): PTH pad 34 [GND] of J17
+    @(189.2750 mm, 160.0000 mm): Pad 2 [GND] of C115 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0100 mm, 156.8100 mm): PTH pad 34 [GND] of J17
+    @(182.9300 mm, 156.8100 mm): PTH pad 30 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5200 mm, 110.7300 mm): Pad 12 [GND] of U13 on F.Cu
+    @(185.2250 mm, 109.0000 mm): Pad 2 [GND] of C133 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5200 mm, 110.7300 mm): Pad 12 [GND] of U13 on F.Cu
+    @(188.5200 mm, 117.2200 mm): Pad 2 [GND] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5200 mm, 117.8700 mm): Pad 1 [GND] of U13 on F.Cu
+    @(188.5200 mm, 117.2200 mm): Pad 2 [GND] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5200 mm, 117.8700 mm): Pad 1 [GND] of U13 on F.Cu
+    @(190.5000 mm, 121.4250 mm): Pad 2 [GND] of C134 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.5000 mm, 121.4250 mm): Pad 2 [GND] of C134 on F.Cu
+    @(192.5000 mm, 122.2250 mm): Pad 2 [GND] of C69 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 149.6000 mm): Pad 3 [GND] of C118 on F.Cu
+    @(190.7000 mm, 150.4000 mm): Pad 2 [GND] of C118 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 149.6000 mm): Pad 3 [GND] of C118 on F.Cu
+    @(190.7000 mm, 148.7300 mm): Pad 4 [GND] of C118 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 149.6000 mm): Pad 3 [GND] of C118 on F.Cu
+    @(193.7000 mm, 149.9000 mm): Pad 2 [GND] of C119 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 151.2700 mm): Pad 1 [GND] of C118 on F.Cu
+    @(190.7000 mm, 150.4000 mm): Pad 2 [GND] of C118 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 151.2700 mm): Pad 1 [GND] of C118 on F.Cu
+    @(188.0100 mm, 156.8100 mm): PTH pad 34 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.5500 mm, 105.8000 mm): Pad 1 [GND] of J15 on F.Cu
+    @(188.5200 mm, 110.7300 mm): Pad 12 [GND] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.3750 mm, 145.9000 mm): Pad 2 [GND] of C108 on F.Cu
+    @(192.8750 mm, 143.6000 mm): Pad 2 [GND] of C102 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.5000 mm, 122.2250 mm): Pad 2 [GND] of C69 on F.Cu
+    @(196.0750 mm, 122.8000 mm): Pad 2 [GND] of C53 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.8750 mm, 128.6000 mm): Pad 2 [GND] of C60 on F.Cu
+    @(192.3750 mm, 130.9000 mm): Pad 2 [GND] of C66 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.8750 mm, 128.6000 mm): Pad 2 [GND] of C60 on F.Cu
+    @(195.0700 mm, 127.4500 mm): Pad 26 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.7000 mm, 148.2300 mm): Pad 4 [GND] of C119 on F.Cu
+    @(195.8000 mm, 148.5500 mm): Pad 2 [GND] of C94 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.7000 mm, 149.1000 mm): Pad 3 [GND] of C119 on F.Cu
+    @(193.7000 mm, 149.9000 mm): Pad 2 [GND] of C119 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.7000 mm, 149.1000 mm): Pad 3 [GND] of C119 on F.Cu
+    @(193.7000 mm, 148.2300 mm): Pad 4 [GND] of C119 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.7000 mm, 149.9000 mm): Pad 2 [GND] of C119 on F.Cu
+    @(193.7000 mm, 150.7700 mm): Pad 1 [GND] of C119 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.0700 mm, 127.4500 mm): Pad 26 [GND] of U6 on F.Cu
+    @(197.0000 mm, 127.0000 mm): Pad 29 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.0700 mm, 142.4500 mm): Pad 26 [GND] of U8 on F.Cu
+    @(197.0000 mm, 142.0000 mm): Pad 29 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.0700 mm, 142.4500 mm): Pad 26 [GND] of U8 on F.Cu
+    @(192.8750 mm, 143.6000 mm): Pad 2 [GND] of C102 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+    @(193.7000 mm, 150.7700 mm): Pad 1 [GND] of C119 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.8000 mm, 148.5500 mm): Pad 2 [GND] of C94 on F.Cu
+    @(196.0750 mm, 146.4000 mm): Pad 2 [GND] of C99 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.0750 mm, 122.8000 mm): Pad 2 [GND] of C53 on F.Cu
+    @(195.2300 mm, 119.1000 mm): Pad 1 [GND] of X1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.0750 mm, 131.4000 mm): Pad 2 [GND] of C57 on F.Cu
+    @(197.0000 mm, 128.9300 mm): Track [GND] on F.Cu, length 0.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.0750 mm, 137.8000 mm): Pad 2 [GND] of C95 on F.Cu
+    @(197.0000 mm, 140.0700 mm): Track [GND] on F.Cu, length 0.7500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.0750 mm, 137.8000 mm): Pad 2 [GND] of C95 on F.Cu
+    @(196.5750 mm, 135.8000 mm): Pad 2 [GND] of C48 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 125.0700 mm): Pad 18 [GND] of U6 on F.Cu
+    @(197.0000 mm, 127.0000 mm): Pad 29 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 125.0700 mm): Pad 18 [GND] of U6 on F.Cu
+    @(196.0750 mm, 122.8000 mm): Pad 2 [GND] of C53 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 127.0000 mm): Pad 29 [GND] of U6 on F.Cu
+    @(198.9300 mm, 126.1000 mm): Pad 13 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 128.9300 mm): Pad 4 [GND] of U6 on F.Cu
+    @(197.9000 mm, 128.9300 mm): Pad 6 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 128.9300 mm): Pad 4 [GND] of U6 on F.Cu
+    @(197.0000 mm, 127.0000 mm): Pad 29 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 140.0700 mm): Track [GND] on F.Cu, length 0.7500 mm
+    @(199.3750 mm, 137.8000 mm): Pad 2 [GND] of C113 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 140.0700 mm): Pad 18 [GND] of U8 on F.Cu
+    @(197.0000 mm, 142.0000 mm): Pad 29 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.0000 mm, 143.9300 mm): Pad 4 [GND] of U8 on F.Cu
+    @(197.0000 mm, 142.0000 mm): Pad 29 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.7700 mm, 119.1000 mm): Pad 2 [GND] of X1 on F.Cu
+    @(195.2300 mm, 119.1000 mm): Pad 1 [GND] of X1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.9000 mm, 143.9300 mm): Pad 6 [GND] of U8 on F.Cu
+    @(197.0000 mm, 143.9300 mm): Pad 4 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.1000 mm, 146.1250 mm): Pad 2 [GND] of C107 on F.Cu
+    @(196.0750 mm, 146.4000 mm): Pad 2 [GND] of C99 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.1000 mm, 146.1250 mm): Pad 2 [GND] of C107 on F.Cu
+    @(197.9000 mm, 143.9300 mm): Pad 6 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.1000 mm, 146.1250 mm): Pad 2 [GND] of C107 on F.Cu
+    @(200.2250 mm, 145.3000 mm): Pad 2 [GND] of C101 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.1000 mm, 146.1250 mm): Pad 2 [GND] of C107 on F.Cu
+    @(199.7300 mm, 148.7000 mm): Pad 1 [GND] of C121 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.4500 mm, 105.8000 mm): Pad 1 [GND] of J15 on F.Cu
+    @(191.5500 mm, 105.8000 mm): Pad 1 [GND] of J15 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.5000 mm, 157.2250 mm): Pad 2 [GND] of C116 on F.Cu
+    @(195.6300 mm, 154.2700 mm): PTH pad 39 [GND] of J17
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.9300 mm, 126.1000 mm): Pad 13 [GND] of U6 on F.Cu
+    @(201.1000 mm, 126.0500 mm): Pad 2 [GND] of C72 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(198.9300 mm, 141.1000 mm): Pad 13 [GND] of U8 on F.Cu
+    @(197.0000 mm, 142.0000 mm): Pad 29 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.3750 mm, 122.8000 mm): Pad 2 [GND] of C71 on F.Cu
+    @(201.5000 mm, 122.4250 mm): Pad 2 [GND] of C55 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.3750 mm, 122.8000 mm): Pad 2 [GND] of C71 on F.Cu
+    @(197.0000 mm, 125.0700 mm): Pad 18 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.7300 mm, 148.7000 mm): Pad 1 [GND] of C121 on F.Cu
+    @(200.6000 mm, 148.7000 mm): Pad 2 [GND] of C121 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.2250 mm, 130.3000 mm): Pad 2 [GND] of C59 on F.Cu
+    @(200.3750 mm, 132.4000 mm): Pad 2 [GND] of C65 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.2250 mm, 130.3000 mm): Pad 2 [GND] of C59 on F.Cu
+    @(197.9000 mm, 128.9300 mm): Pad 6 [GND] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.3750 mm, 132.4000 mm): Pad 2 [GND] of C65 on F.Cu
+    @(202.8000 mm, 132.5500 mm): Pad 2 [GND] of C52 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.5000 mm, 141.0500 mm): Pad 2 [GND] of C114 on F.Cu
+    @(198.9300 mm, 141.1000 mm): Pad 13 [GND] of U8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(200.5000 mm, 141.0500 mm): Pad 2 [GND] of C114 on F.Cu
+    @(204.2000 mm, 140.7300 mm): Pad 4 [GND] of C120 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.1000 mm, 126.0500 mm): Pad 2 [GND] of C72 on F.Cu
+    @(203.7000 mm, 126.0500 mm): Pad 2 [GND] of C54 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.4000 mm, 148.7000 mm): Pad 3 [GND] of C121 on F.Cu
+    @(200.6000 mm, 148.7000 mm): Pad 2 [GND] of C121 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.4000 mm, 148.7000 mm): Pad 3 [GND] of C121 on F.Cu
+    @(202.2700 mm, 148.7000 mm): Pad 4 [GND] of C121 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.5000 mm, 122.4250 mm): Pad 2 [GND] of C55 on F.Cu
+    @(203.5000 mm, 122.0500 mm): Pad 2 [GND] of C64 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.5000 mm, 137.4250 mm): Pad 2 [GND] of C97 on F.Cu
+    @(199.3750 mm, 137.8000 mm): Pad 2 [GND] of C113 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.1750 mm, 157.1375 mm): Pad 13 [GND] of U11 on F.Cu
+    @(203.4750 mm, 157.1375 mm): Pad 11 [GND] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.1750 mm, 157.1375 mm): Pad 13 [GND] of U11 on F.Cu
+    @(198.5000 mm, 157.2250 mm): Pad 2 [GND] of C116 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.2700 mm, 148.7000 mm): Pad 4 [GND] of C121 on F.Cu
+    @(204.7000 mm, 149.0500 mm): Pad 2 [GND] of C100 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.4750 mm, 157.1375 mm): Pad 11 [GND] of U11 on F.Cu
+    @(204.7750 mm, 157.1375 mm): Pad 9 [GND] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.7000 mm, 126.0500 mm): Pad 2 [GND] of C54 on F.Cu
+    @(205.8000 mm, 125.4250 mm): Pad 2 [GND] of C63 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.7000 mm, 136.5500 mm): Pad 2 [GND] of C96 on F.Cu
+    @(206.0000 mm, 136.0500 mm): Pad 2 [GND] of C112 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.7000 mm, 136.5500 mm): Pad 2 [GND] of C96 on F.Cu
+    @(201.5000 mm, 137.4250 mm): Pad 2 [GND] of C97 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.2000 mm, 141.6000 mm): Pad 3 [GND] of C120 on F.Cu
+    @(204.2000 mm, 140.7300 mm): Pad 4 [GND] of C120 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.2000 mm, 142.4000 mm): Pad 2 [GND] of C120 on F.Cu
+    @(204.2000 mm, 141.6000 mm): Pad 3 [GND] of C120 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.2000 mm, 142.4000 mm): Pad 2 [GND] of C120 on F.Cu
+    @(204.2000 mm, 143.2700 mm): Pad 1 [GND] of C120 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.3000 mm, 145.0500 mm): Pad 2 [GND] of C98 on F.Cu
+    @(204.2000 mm, 143.2700 mm): Pad 1 [GND] of C120 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7750 mm, 157.1375 mm): Pad 9 [GND] of U11 on F.Cu
+    @(206.4500 mm, 153.5000 mm): Pad 2 [GND] of C106 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.5000 mm, 132.0500 mm): Pad 2 [GND] of C70 on F.Cu
+    @(202.8000 mm, 132.5500 mm): Pad 2 [GND] of C52 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.5000 mm, 132.0500 mm): Pad 2 [GND] of C70 on F.Cu
+    @(206.0000 mm, 136.0500 mm): Pad 2 [GND] of C112 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.6500 mm, 130.0000 mm): Pad 2 [GND] of C58 on F.Cu
+    @(205.5000 mm, 132.0500 mm): Pad 2 [GND] of C70 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.8000 mm, 125.4250 mm): Pad 2 [GND] of C63 on F.Cu
+    @(212.0000 mm, 126.2250 mm): Pad 2 [GND] of C111 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.7750 mm, 159.3000 mm): Pad 2 [GND] of C90 on F.Cu
+    @(204.7750 mm, 157.1375 mm): Pad 9 [GND] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.0000 mm, 147.5000 mm): Pad 1 [GND] of TP21 on F.Cu
+    @(204.7000 mm, 149.0500 mm): Pad 2 [GND] of C100 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.5500 mm, 154.5000 mm): Pad 2 [GND] of C117 on F.Cu
+    @(206.4500 mm, 153.5000 mm): Pad 2 [GND] of C106 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(208.7750 mm, 114.7000 mm): Pad 2 [GND] of C123 on F.Cu
+    @(212.4500 mm, 114.7000 mm): Pad 2 [GND] of C122 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(209.7750 mm, 152.5000 mm): Pad 2 [GND] of C103 on F.Cu
+    @(208.5500 mm, 154.5000 mm): Pad 2 [GND] of C117 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(210.0800 mm, 111.0000 mm): PTH pad 3 [GND] of J16
+    @(208.7750 mm, 114.7000 mm): Pad 2 [GND] of C123 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(211.0000 mm, 142.2250 mm): Pad 2 [GND] of C105 on F.Cu
+    @(208.0000 mm, 147.5000 mm): Pad 1 [GND] of TP21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(212.0000 mm, 126.2250 mm): Pad 2 [GND] of C111 on F.Cu
+    @(212.0000 mm, 121.7250 mm): Pad 2 [GND] of C109 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(212.4500 mm, 114.7000 mm): Pad 2 [GND] of C122 on F.Cu
+    @(212.0000 mm, 121.7250 mm): Pad 2 [GND] of C109 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.0000 mm, 115.2250 mm): Pad 2 [GND] of C128 on F.Cu
+    @(217.9500 mm, 112.8000 mm): Pad 2 [GND] of C127 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.0000 mm, 115.2250 mm): Pad 2 [GND] of C128 on F.Cu
+    @(212.4500 mm, 114.7000 mm): Pad 2 [GND] of C122 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(217.9500 mm, 112.8000 mm): Pad 2 [GND] of C127 on F.Cu
+    @(220.3000 mm, 116.0000 mm): Pad 2 [GND] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(220.5000 mm, 148.3600 mm): PTH pad 19 [GND] of J11
+    @(211.0000 mm, 142.2250 mm): Pad 2 [GND] of C105 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.9500 mm, 112.8000 mm): Pad 2 [GND] of C129 on F.Cu
+    @(222.0000 mm, 115.2250 mm): Pad 2 [GND] of C130 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(222.0000 mm, 115.2250 mm): Pad 2 [GND] of C130 on F.Cu
+    @(220.3000 mm, 116.0000 mm): Pad 2 [GND] of U9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(223.0400 mm, 148.3600 mm): PTH pad 20 [GND] of J11
+    @(220.5000 mm, 148.3600 mm): PTH pad 19 [GND] of J11
+
+** Found 0 Footprint errors **
+
+** End of Report **

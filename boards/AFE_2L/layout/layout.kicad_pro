@@ -677,6 +677,22 @@
       {
         "netclass": "Analog",
         "pattern": "MONO_PHASE_NODE"
+      },
+      {
+        "netclass": "GroundPlane",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC_ESD_NC_1"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC_ESD_NC_2"
+      },
+      {
+        "netclass": "Analog",
+        "pattern": "MIC_ESD_PKG_NC"
       }
     ]
   },

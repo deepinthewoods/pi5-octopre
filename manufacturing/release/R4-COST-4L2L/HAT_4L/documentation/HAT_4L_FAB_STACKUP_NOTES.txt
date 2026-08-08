@@ -4,4 +4,5 @@ Finish: ENIG; green solder mask; white legend; 100% electrical test.
 Gerber, drill, IPC, and CPL coordinates use the board drill/plot origin.
 In1.Cu is a near-continuous GND reference plane; only a grouped four-line slow-control crossing and a 2.31 mm LRCK bypass use it.
 In2.Cu is secondary signal routing with ground-rich fill.
-Use ordinary mechanically drilled through vias; no blind/buried vias.
+No blind/buried vias are used. Most through vias are 0.50/0.30 mm; twenty dense cleanup vias are 0.40 mm diameter with 0.20 mm drill.
+The 0.40/0.20 mm vias are within JLCPCB multilayer capability but must be included when quoting because high-density pricing may apply.

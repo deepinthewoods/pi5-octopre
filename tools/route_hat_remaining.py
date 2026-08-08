@@ -25,6 +25,7 @@ VIA_TRANSITION_COST = 12.0
 TRACK_WIDTH = 0.16
 VIA_DIAMETER = 0.35
 VIA_DRILL = 0.15
+MAX_VISITED = 600_000
 ROUTES = {
     "CODEC_3V3_A": ((122.275, 69.525, pcbnew.B_Cu),
                      (124.5, 71.575, pcbnew.F_Cu)),
@@ -310,6 +311,10 @@ def route(board, net, start, goal, pad=12.0, step=0.025):
     while queue:
         _, current = heapq.heappop(queue)
         visited += 1
+        if visited > MAX_VISITED:
+            raise RuntimeError(
+                f"No route found for {net}: search limit {MAX_VISITED} states"
+            )
         if current in target_candidates:
             reached_target = current
             break

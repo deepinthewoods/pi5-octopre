@@ -1,0 +1,307 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-07T23:59:15+0100",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "91483556-f305-451d-9c16-a2b77f088236"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "91483556-f305-451d-9c16-a2b77f088236"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "91483556-f305-451d-9c16-a2b77f088236"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "6fe0e819-a5d4-4dfb-9f3e-d865da172c04"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "6fe0e819-a5d4-4dfb-9f3e-d865da172c04"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "91483556-f305-451d-9c16-a2b77f088236"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on F.Cu, length 0.0699 mm",
+                    "pos": {
+                        "x": 112.9456,
+                        "y": 122.0855
+                    },
+                    "uuid": "d72649d4-02be-4a37-9ab5-d3dcb19c1f35"
+                },
+                {
+                    "description": "Track [PICKUP_3] on B.Cu, length 0.8349 mm",
+                    "pos": {
+                        "x": 112.995,
+                        "y": 121.3
+                    },
+                    "uuid": "468dc7c2-9acd-4d91-8b07-23d665ac5f0b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on B.Cu, length 0.7000 mm",
+                    "pos": {
+                        "x": 112.995,
+                        "y": 121.3
+                    },
+                    "uuid": "38675f1d-bbde-414a-a2dc-57451c09b692"
+                },
+                {
+                    "description": "Track [PICKUP_3] on F.Cu, length 1.2500 mm",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 122.0
+                    },
+                    "uuid": "1d3c7db2-421c-4fbe-a947-3a2ebeb7d1e3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [BCLK] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 143.93
+                    },
+                    "uuid": "9ec67961-9f7f-4a1e-81b2-e303eb5a199f"
+                },
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.8301 mm",
+                    "pos": {
+                        "x": 229.9623,
+                        "y": 144.5577
+                    },
+                    "uuid": "6e083325-6c54-4875-ba5d-867b5f4979a4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 4.0290 mm",
+                    "pos": {
+                        "x": 271.1785,
+                        "y": 141.6711
+                    },
+                    "uuid": "ff172b0e-002b-449d-92af-4db0da7df295"
+                },
+                {
+                    "description": "Pad 1 [PI_3V3] of J20 on B.Cu",
+                    "pos": {
+                        "x": 280.8,
+                        "y": 156.63
+                    },
+                    "uuid": "06739f9d-7fa2-4933-a19a-10bd9f31fcf6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 6.4409 mm",
+                    "pos": {
+                        "x": 277.4878,
+                        "y": 130.55
+                    },
+                    "uuid": "ab1387a2-689d-4930-bc1b-966aa9b57060"
+                },
+                {
+                    "description": "Pad 17 [PI_3V3] of J20 on B.Cu",
+                    "pos": {
+                        "x": 280.8,
+                        "y": 136.31
+                    },
+                    "uuid": "78ed86b3-ca6d-47d2-b2ce-ac6b2d9ceda1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [PI_5V] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 154.09
+                    },
+                    "uuid": "a8b88bc9-c204-4989-a5a6-1439ad07dff5"
+                },
+                {
+                    "description": "Track [PI_5V] on B.Cu, length 0.2028 mm",
+                    "pos": {
+                        "x": 254.3909,
+                        "y": 131.3
+                    },
+                    "uuid": "d7795d24-66b2-4217-a57e-1f1adc44cdc5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PI_5V] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 156.63
+                    },
+                    "uuid": "1f48735b-6518-435d-abea-74cc83ec09e6"
+                },
+                {
+                    "description": "Pad 4 [PI_5V] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 154.09
+                    },
+                    "uuid": "a8b88bc9-c204-4989-a5a6-1439ad07dff5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on F.Cu, length 1.2500 mm",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 122.0
+                    },
+                    "uuid": "1d3c7db2-421c-4fbe-a947-3a2ebeb7d1e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on F.Cu, length 0.0699 mm",
+                    "pos": {
+                        "x": 112.9456,
+                        "y": 122.0855
+                    },
+                    "uuid": "d72649d4-02be-4a37-9ab5-d3dcb19c1f35"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on B.Cu, length 0.7000 mm",
+                    "pos": {
+                        "x": 112.995,
+                        "y": 121.3
+                    },
+                    "uuid": "38675f1d-bbde-414a-a2dc-57451c09b692"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PICKUP_3] on B.Cu, length 0.8349 mm",
+                    "pos": {
+                        "x": 112.995,
+                        "y": 121.3
+                    },
+                    "uuid": "468dc7c2-9acd-4d91-8b07-23d665ac5f0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

@@ -1,9 +1,9 @@
 # R4 cost HAT — 4 layers
 
 This is the cost-reduced companion to the premium six-layer `boards/HAT`
-design. It preserves the R4 circuit, official Raspberry Pi HAT mechanics, and
-external connector placement while reserving the compact controller bus before
-bulk routing.
+design. It uses the official Raspberry Pi mounting pattern with a solid
+bottom I/O skirt and no cooler/ribbon cutout. The active layout is fully
+routed and passed KiCad DRC with zero violations and zero unconnected items.
 
 Stack:
 
@@ -13,16 +13,19 @@ Stack:
 - L3 `In2.Cu`: secondary signal routing with ground-rich fill
 - L4 `B.Cu`: bottom components, signal routing, and GND fill
 
-In1 is kept as ground everywhere except the grouped `CTRL_WIPER_13` through
-`CTRL_WIPER_16` crossing and the short local LRCK bypass at codec 4. The wiper
-lines are quasi-static control voltages, and grouping them confines the plane
-clearance channel; clocks, data, audio, and power otherwise retain continuous
-reference copper. Audio clocks and sensitive codec escapes are reserved before
-the remaining nets, and the low-speed controller bus is pre-routed so
-fine-pitch filter/ADC pads cannot be fenced in by bulk routing. All
-cost-edition transition vias use ordinary mechanically drilled processes;
-blind or buried microvias are not part of the intended build.
+The HAT now carries alternate line inputs 1-6 and codec line outputs 3-8 at
+its bottom edge. The AFE link is a straight-through 2x7 header carrying eight
+buffered pickup channels, two AFE microphone channels, three grounds, and the
+GPIO4 preamp-power enable. Sixteen controls use one CH32V003 and two 74HC4051
+analog multiplexers while retaining the two-address software interface.
 
-The checked layout is `layout/layout.kicad_pcb`; regenerate it using
-`place_hat_4l.py`, `preroute_hat_4l.py`, `prepare_hat_4l_route.py`, Freerouting,
-the session importer, and `finish_hat_4l.py` in that order.
+The completed route keeps the codec clock corridor short and uses ground-rich
+fill plus stitching on all four layers. Most vias are 0.50/0.30 mm; twenty
+mechanically drilled through vias in the dense codec/control cleanup use
+0.40/0.20 mm. These are not blind/buried microvias, but JLCPCB treats them as
+a high-density capability and may apply an added fabrication charge.
+
+The production candidate is `layout/layout.kicad_pcb`; the final THT-header
+checkpoint is `layout/routed_final_tht_2026-08-08.kicad_pcb`. Placement
+regeneration tools are development aids and must not overwrite the routed
+release candidate.

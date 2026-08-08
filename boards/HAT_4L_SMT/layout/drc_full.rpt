@@ -1,0 +1,27 @@
+** Drc report for layout.kicad_pcb **
+** Created on 2026-08-07T07:07:10+0100 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.0000 mm, 71.3250 mm): Track [CODEC_3V3_A] on B.Cu, length 3.1058 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.6987 mm, 69.9916 mm): Via [CODEC_3V3_D] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(118.4766 mm, 92.5453 mm): Track [PI_GPIO13] on In2.Cu, length 20.6956 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(123.5451 mm, 53.8200 mm): Track [PI_GPIO6] on In2.Cu, length 5.8604 mm
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+    @(100.3000 mm, 44.3000 mm): Zone 'GND_TOP' [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

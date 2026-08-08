@@ -27,6 +27,29 @@ obstacles = [
 existing_vias = [item for item in board.GetTracks()
                  if isinstance(item, pcbnew.PCB_VIA)]
 
+# The signal routing divides both inner pours into a few local islands.  A
+# surface via only guarantees a connection when it also lands in the large
+# ground backbone on at least one inner layer.  Use the largest filled polygon
+# on In1/In2 as the two redundant backbones and test island vias against them.
+backbones = []
+for zone in board.Zones():
+    if zone.GetZoneName() not in {"GND_PLANE_IN1", "GND_PLANE_IN2"}:
+        continue
+    layer = zone.GetFirstLayer()
+    polygons = zone.GetFilledPolysList(layer)
+    if not polygons.OutlineCount():
+        continue
+    index = max(
+        range(polygons.OutlineCount()),
+        key=lambda value: abs(polygons.Outline(value).Area()),
+    )
+    backbones.append((zone, layer, polygons, index))
+
+
+def on_backbone(point):
+    return any(polygons.Contains(point, index)
+               for _, _, polygons, index in backbones)
+
 
 def through_ground_points():
     result = [item.GetPosition() for item in existing_vias
@@ -44,14 +67,14 @@ def safe(point):
         return False
     if any(edge.HitTest(point, pcbnew.FromMM(0.50)) for edge in edges):
         return False
-    if any(via.HitTest(point, pcbnew.FromMM(0.28)) for via in existing_vias):
+    if any(via.HitTest(point, pcbnew.FromMM(0.35)) for via in existing_vias):
         return False
     for item in obstacles:
         if isinstance(item, pcbnew.ZONE):
             if (item.Outline().Contains(point)
-                    or item.HitTest(point, pcbnew.FromMM(0.28))):
+                    or item.HitTest(point, pcbnew.FromMM(0.35))):
                 return False
-        elif item.HitTest(point, pcbnew.FromMM(0.28)):
+        elif item.HitTest(point, pcbnew.FromMM(0.35)):
             return False
     return True
 
@@ -76,7 +99,7 @@ def candidate(chain):
     points.sort(key=lambda value: math.hypot(value[0] - cx, value[1] - cy))
     for value in points:
         point = pcbnew.VECTOR2I_MM(*value)
-        if chain.PointInside(point) and safe(point):
+        if chain.PointInside(point) and on_backbone(point) and safe(point):
             return value
     return None
 
@@ -84,20 +107,25 @@ def candidate(chain):
 added = []
 through = through_ground_points()
 for zone in board.Zones():
-    if zone.GetZoneName() not in {"GND_TOP", "GND_BOTTOM"}:
+    if zone.GetNetname() != "GND" or zone.GetIsRuleArea():
         continue
-    polygons = zone.GetFilledPolysList(zone.GetFirstLayer())
+    layer = zone.GetFirstLayer()
+    polygons = zone.GetFilledPolysList(layer)
     for index in range(polygons.OutlineCount()):
+        if any(zone is backbone_zone and index == backbone_index
+               for backbone_zone, _, _, backbone_index in backbones):
+            continue
         chain = polygons.Outline(index)
-        if any(chain.PointInside(point) for point in through):
+        if any(chain.PointInside(point) and on_backbone(point)
+               for point in through):
             continue
         position = candidate(chain)
         if position is None:
             continue
         via = pcbnew.PCB_VIA(board)
         via.SetPosition(pcbnew.VECTOR2I_MM(*position))
-        via.SetWidth(pcbnew.FromMM(0.35))
-        via.SetDrill(pcbnew.FromMM(0.15))
+        via.SetWidth(pcbnew.FromMM(0.50))
+        via.SetDrill(pcbnew.FromMM(0.30))
         via.SetLayerPair(pcbnew.F_Cu, pcbnew.B_Cu)
         via.SetNet(gnd)
         board.Add(via)

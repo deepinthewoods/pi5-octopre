@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "9.0.8-9.0.8~ubuntu24.04.1"
     },
-    "CreationDate": "2026-08-07T07:25:47+01:00"
+    "CreationDate": "2026-08-08T17:02:54+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "layout",
       "GUID": "6c61796f-7574-42e6-9b69-6361645f7063",
-      "Revision": "R4-COST-2L"
+      "Revision": "R4-COST-2L-BOTTOM-SMT"
     },
     "Size": {
       "X": 85.05,

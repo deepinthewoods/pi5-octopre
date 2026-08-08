@@ -1,0 +1,4 @@
+QUOTE ONLY — DO NOT FABRICATE OR ASSEMBLE.
+Placement/outline DRC violations: 0
+Expected unrouted connections: 499
+BOM, CPL, outline, drill, layer count, and board dimensions are provided for pricing only. Copper routing is incomplete.

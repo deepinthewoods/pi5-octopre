@@ -1,0 +1,4736 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-07T15:21:55+0100",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "ae10fc23-3559-4392-898a-deeea5924255"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "ae10fc23-3559-4392-898a-deeea5924255"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "ae10fc23-3559-4392-898a-deeea5924255"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                },
+                {
+                    "description": "Zone 'GND_AFE_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 100.25,
+                        "y": 100.25
+                    },
+                    "uuid": "acc56b70-684d-41c8-84e0-6217ea740c01"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "342dc199-6afd-4bc5-8b5b-6ecfe489fcd2"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "342dc199-6afd-4bc5-8b5b-6ecfe489fcd2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "0c3efcbb-2735-48a3-a487-a7c202a88888"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH1] on B.Cu, length 0.5081 mm",
+                    "pos": {
+                        "x": 189.738,
+                        "y": 130.9942
+                    },
+                    "uuid": "935472ee-3281-4a9c-a38a-87c8173fc1ab"
+                },
+                {
+                    "description": "Track [SIG_CH1] on B.Cu, length 6.3480 mm",
+                    "pos": {
+                        "x": 168.334,
+                        "y": 125.6971
+                    },
+                    "uuid": "d1d974f6-9a55-4782-bd56-3f3ac3f8dcd6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH2] on B.Cu, length 1.5049 mm",
+                    "pos": {
+                        "x": 191.2215,
+                        "y": 113.2653
+                    },
+                    "uuid": "00b736a8-e79e-4bb0-9ea3-6be0dd4758dd"
+                },
+                {
+                    "description": "Track [SIG_CH2] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 112.08
+                    },
+                    "uuid": "f66b473f-843d-4226-b13a-40e19eef64ee"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH2] on F.Cu, length 0.3090 mm",
+                    "pos": {
+                        "x": 191.2678,
+                        "y": 134.4485
+                    },
+                    "uuid": "638f6939-b235-40eb-96f8-80ea5430fb5d"
+                },
+                {
+                    "description": "Track [SIG_CH2] on B.Cu, length 15.3737 mm",
+                    "pos": {
+                        "x": 170.9543,
+                        "y": 149.8222
+                    },
+                    "uuid": "9779dae6-0a65-4c99-a172-ee366426d53e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [AFE_CH3.CH3_BUFFERED] on F.Cu, length 0.0023 mm",
+                    "pos": {
+                        "x": 157.0337,
+                        "y": 137.1964
+                    },
+                    "uuid": "8ceb8a7a-92a8-4596-a0ed-93be1746a21f"
+                },
+                {
+                    "description": "Pad 1 [AFE_CH3.CH3_BUFFERED] of C13 on B.Cu",
+                    "pos": {
+                        "x": 168.9,
+                        "y": 138.921539
+                    },
+                    "uuid": "d9276e2a-8a9f-4171-80dd-31ba75c821f4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 168.75,
+                        "y": 136.5
+                    },
+                    "uuid": "a6ab493f-85ee-4172-b155-4cb556e440a0"
+                },
+                {
+                    "description": "Track [SIG_CH3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 168.25,
+                        "y": 137.25
+                    },
+                    "uuid": "7a9d170a-303a-41ed-8a13-6a400713338d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH3] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 117.16
+                    },
+                    "uuid": "34597027-a042-4b2b-802f-d502731021c9"
+                },
+                {
+                    "description": "Track [SIG_CH3] on F.Cu, length 2.2391 mm",
+                    "pos": {
+                        "x": 223.5672,
+                        "y": 113.4853
+                    },
+                    "uuid": "6d5abbd2-530e-43f5-83d1-e5f6129ca549"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH4] on F.Cu, length 0.3504 mm",
+                    "pos": {
+                        "x": 182.2034,
+                        "y": 115.6794
+                    },
+                    "uuid": "44290515-93a3-451f-aaff-991feb0e9333"
+                },
+                {
+                    "description": "Track [SIG_CH4] on B.Cu, length 1.5717 mm",
+                    "pos": {
+                        "x": 179.265,
+                        "y": 120.505
+                    },
+                    "uuid": "6b26a5c5-c8f6-4dd8-83c9-0b948eb7a244"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH4] on F.Cu, length 1.8972 mm",
+                    "pos": {
+                        "x": 184.1006,
+                        "y": 115.6794
+                    },
+                    "uuid": "83d9d4bb-abc1-42c1-81e8-4102e3fa7fa8"
+                },
+                {
+                    "description": "Track [SIG_CH4] on F.Cu, length 47.8835 mm",
+                    "pos": {
+                        "x": 189.0,
+                        "y": 115.8901
+                    },
+                    "uuid": "c83e4dae-ba6c-4a36-8ec7-c53faeace436"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [AFE_CH5.CH5_AC_OUT] on B.Cu, length 6.5213 mm",
+                    "pos": {
+                        "x": 150.7629,
+                        "y": 117.0575
+                    },
+                    "uuid": "fe66692f-5504-4407-9c8b-c823799879e1"
+                },
+                {
+                    "description": "Track [AFE_CH5.CH5_AC_OUT] on F.Cu, length 0.1964 mm",
+                    "pos": {
+                        "x": 108.25,
+                        "y": 106.3849
+                    },
+                    "uuid": "18019263-9228-4f30-885f-7ed0f4470d18"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH5] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 127.32
+                    },
+                    "uuid": "97b832db-a0e7-4449-ba04-898c5649f2ee"
+                },
+                {
+                    "description": "Track [SIG_CH5] on B.Cu, length 0.6529 mm",
+                    "pos": {
+                        "x": 217.7547,
+                        "y": 152.725
+                    },
+                    "uuid": "f4250356-1b17-4ec6-9950-1950891bf9a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH6] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 132.4
+                    },
+                    "uuid": "2c2b3737-8bae-401f-8c7d-de9c37154ee7"
+                },
+                {
+                    "description": "Track [SIG_CH6] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 175.5,
+                        "y": 127.0
+                    },
+                    "uuid": "d240d398-8fd5-4ee4-966e-07ac8464a238"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH7] on B.Cu, length 3.1605 mm",
+                    "pos": {
+                        "x": 144.225,
+                        "y": 145.7091
+                    },
+                    "uuid": "cb304d77-0cb9-441b-a210-c9a10279fa1f"
+                },
+                {
+                    "description": "Track [SIG_CH7] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 137.48
+                    },
+                    "uuid": "4674969d-23b1-4cc3-8db0-9052595a2c92"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SIG_CH7] on B.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 137.48
+                    },
+                    "uuid": "4674969d-23b1-4cc3-8db0-9052595a2c92"
+                },
+                {
+                    "description": "Track [SIG_CH7] on F.Cu, length 0.0997 mm",
+                    "pos": {
+                        "x": 194.6374,
+                        "y": 137.9742
+                    },
+                    "uuid": "b4a6df89-a366-401a-91ff-8dc83ee0be3d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on B.Cu, length 3.2500 mm",
+                    "pos": {
+                        "x": 132.25,
+                        "y": 107.0
+                    },
+                    "uuid": "d7048a09-3834-4d22-83db-2f37f30119cd"
+                },
+                {
+                    "description": "PTH pad 1 [ALT_CH1] of J1",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 103.0
+                    },
+                    "uuid": "096b44b3-508e-4f25-8708-1c50d9ddbb64"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on F.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 109.54
+                    },
+                    "uuid": "30fa4fd9-4377-437e-8db6-803025e77667"
+                },
+                {
+                    "description": "Track [ALT_CH1] on F.Cu, length 1.5733 mm",
+                    "pos": {
+                        "x": 187.873,
+                        "y": 108.1125
+                    },
+                    "uuid": "74f4b642-ac1c-4fba-8b1d-dd4a99092dc5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on F.Cu, length 2.5545 mm",
+                    "pos": {
+                        "x": 190.4275,
+                        "y": 108.1125
+                    },
+                    "uuid": "d5f198ed-b83d-42e0-ae57-2ba6467e5ebc"
+                },
+                {
+                    "description": "Track [ALT_CH1] on B.Cu, length 5.6941 mm",
+                    "pos": {
+                        "x": 193.465,
+                        "y": 114.6191
+                    },
+                    "uuid": "d2f8ccb6-168f-4452-b428-1d6dbb6e4125"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH2] on B.Cu, length 1.0578 mm",
+                    "pos": {
+                        "x": 133.4014,
+                        "y": 106.7189
+                    },
+                    "uuid": "cf43c513-e60a-4845-a1ee-fa80335160b8"
+                },
+                {
+                    "description": "PTH pad 3 [ALT_CH2] of J1",
+                    "pos": {
+                        "x": 123.46,
+                        "y": 103.0
+                    },
+                    "uuid": "ad6cd0b3-7482-4d8d-8604-089df815f469"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH2] on B.Cu, length 0.5210 mm",
+                    "pos": {
+                        "x": 180.3928,
+                        "y": 110.9091
+                    },
+                    "uuid": "7bc6f9fc-6b1a-4900-a0bc-1092fc3ca58f"
+                },
+                {
+                    "description": "Track [ALT_CH2] on F.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 114.62
+                    },
+                    "uuid": "8c316960-e8a2-42b3-a2ce-ef652ee105cf"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH3] on B.Cu, length 0.1002 mm",
+                    "pos": {
+                        "x": 133.06,
+                        "y": 107.6498
+                    },
+                    "uuid": "93ba1676-7837-4efb-9df2-7825f06fe495"
+                },
+                {
+                    "description": "PTH pad 5 [ALT_CH3] of J1",
+                    "pos": {
+                        "x": 120.92,
+                        "y": 103.0
+                    },
+                    "uuid": "4beecadb-10c6-46ac-b541-4a2bef4a57a0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH3] on F.Cu, length 0.7928 mm",
+                    "pos": {
+                        "x": 192.1006,
+                        "y": 112.6406
+                    },
+                    "uuid": "41b7df17-d7f2-493d-87ad-af83f3e6d2c9"
+                },
+                {
+                    "description": "Track [ALT_CH3] on F.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 119.7
+                    },
+                    "uuid": "bba571fa-708f-40cb-b99b-ddd93813fd82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH4] on B.Cu, length 5.8880 mm",
+                    "pos": {
+                        "x": 190.3452,
+                        "y": 120.508
+                    },
+                    "uuid": "b181e2ca-1d5c-4e56-910c-a5b4219a6db9"
+                },
+                {
+                    "description": "Track [ALT_CH4] on F.Cu, length 8.0000 mm",
+                    "pos": {
+                        "x": 181.0,
+                        "y": 124.78
+                    },
+                    "uuid": "4a8b030f-e8b9-4886-91ff-81c88ac746c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 9 [ALT_CH5] of J1",
+                    "pos": {
+                        "x": 115.84,
+                        "y": 103.0
+                    },
+                    "uuid": "09ef5457-4d39-49a3-ace5-16db0b4ea2f7"
+                },
+                {
+                    "description": "Pad 1 [ALT_CH5] of D10 on B.Cu",
+                    "pos": {
+                        "x": 152.24,
+                        "y": 110.85
+                    },
+                    "uuid": "f0c103c8-59d1-4220-ae35-b32170bbcd28"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH5] on B.Cu, length 2.3018 mm",
+                    "pos": {
+                        "x": 193.1676,
+                        "y": 119.4703
+                    },
+                    "uuid": "6d92b234-3f78-46b1-b7cc-85f0ca79ee38"
+                },
+                {
+                    "description": "Track [ALT_CH5] on F.Cu, length 3.3137 mm",
+                    "pos": {
+                        "x": 187.1245,
+                        "y": 118.2618
+                    },
+                    "uuid": "49044170-b2a0-4f18-8edf-1ff37d0189e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 11 [ALT_CH6] of J1",
+                    "pos": {
+                        "x": 113.3,
+                        "y": 103.0
+                    },
+                    "uuid": "cd634bae-4317-4d93-ad7c-a60e6b28dfad"
+                },
+                {
+                    "description": "Pad 3 [ALT_CH6] of D10 on B.Cu",
+                    "pos": {
+                        "x": 151.16,
+                        "y": 110.85
+                    },
+                    "uuid": "5bc66623-5ebf-44a8-9236-ff37a67055f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ALT_CH6] on F.Cu, length 3.2945 mm",
+                    "pos": {
+                        "x": 187.1341,
+                        "y": 118.5886
+                    },
+                    "uuid": "a46c8836-40ef-43cc-9c3a-7f84224d063c"
+                },
+                {
+                    "description": "Track [ALT_CH6] on B.Cu, length 14.4541 mm",
+                    "pos": {
+                        "x": 191.0296,
+                        "y": 120.2104
+                    },
+                    "uuid": "45484637-52df-4e83-92e2-b02ee9fdee58"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CODEC_3V3_A] on F.Cu, length 1.3875 mm",
+                    "pos": {
+                        "x": 253.5191,
+                        "y": 124.6188
+                    },
+                    "uuid": "cc275ef5-15f3-4109-a57f-c2b1b32bd01f"
+                },
+                {
+                    "description": "Track [CODEC_3V3_A] on B.Cu, length 1.2734 mm",
+                    "pos": {
+                        "x": 262.5,
+                        "y": 126.225
+                    },
+                    "uuid": "b1d61261-6a31-4226-a570-7637a9e784f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CODEC_3V3_D] on B.Cu, length 1.7824 mm",
+                    "pos": {
+                        "x": 228.6,
+                        "y": 124.07
+                    },
+                    "uuid": "f3d5f51a-3e3f-4916-a9ab-548dd3cfe04d"
+                },
+                {
+                    "description": "Pad 1 [CODEC_3V3_D] of C57 on B.Cu",
+                    "pos": {
+                        "x": 229.725,
+                        "y": 133.1
+                    },
+                    "uuid": "61b4e35b-bacb-4c92-9c97-e06e8c34f756"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [CODEC_3V3_D] of C123 on B.Cu",
+                    "pos": {
+                        "x": 256.909678,
+                        "y": 112.95
+                    },
+                    "uuid": "3861098e-ed66-43e5-8d5a-a0f1eed5436c"
+                },
+                {
+                    "description": "Track [CODEC_3V3_D] on B.Cu, length 0.5528 mm",
+                    "pos": {
+                        "x": 251.0591,
+                        "y": 112.9
+                    },
+                    "uuid": "30329250-1235-4b49-ae65-8f1c6dbf35db"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CODEC1.CODEC1_LIN2_FILTERED] on B.Cu, length 0.8332 mm",
+                    "pos": {
+                        "x": 195.2791,
+                        "y": 127.225
+                    },
+                    "uuid": "d04ac350-4a1e-4df5-830d-05e118a567af"
+                },
+                {
+                    "description": "Pad 2 [CODEC1.CODEC1_LIN2_FILTERED] of R75 on B.Cu",
+                    "pos": {
+                        "x": 192.47,
+                        "y": 120.025
+                    },
+                    "uuid": "2b47c604-8e76-4807-8f9d-726284b2edfe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.5,
+                        "y": 150.0
+                    },
+                    "uuid": "bbb9d1a0-7599-4362-b1e5-63c4691067dd"
+                },
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 271.75,
+                        "y": 150.5
+                    },
+                    "uuid": "4255adfe-b1c1-49d3-a391-48be30e26fc3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [LRCK] on B.Cu, length 0.1864 mm",
+                    "pos": {
+                        "x": 230.85,
+                        "y": 123.5308
+                    },
+                    "uuid": "d254d766-f434-4459-8074-8918432561c8"
+                },
+                {
+                    "description": "Pad 35 [LRCK] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 113.45
+                    },
+                    "uuid": "a1fba760-0389-4ad0-b4d4-59bd24bcee22"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_13] on B.Cu, length 0.5273 mm",
+                    "pos": {
+                        "x": 254.1375,
+                        "y": 125.675
+                    },
+                    "uuid": "11183e37-e73a-47df-bcb0-b01baa9e04a4"
+                },
+                {
+                    "description": "PTH pad 15 [CTRL_WIPER_13] of J13",
+                    "pos": {
+                        "x": 249.02,
+                        "y": 103.0
+                    },
+                    "uuid": "abfed3ef-6ae5-4b51-92f0-661402339e3a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_14] on B.Cu, length 2.1229 mm",
+                    "pos": {
+                        "x": 253.6124,
+                        "y": 125.025
+                    },
+                    "uuid": "2c23bb74-ebf0-45df-9262-e2d70724a306"
+                },
+                {
+                    "description": "PTH pad 16 [CTRL_WIPER_14] of J13",
+                    "pos": {
+                        "x": 249.02,
+                        "y": 105.54
+                    },
+                    "uuid": "a90c0a86-db5b-4d5f-8842-465c037a5301"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 18 [CTRL_WIPER_16] of J13",
+                    "pos": {
+                        "x": 246.48,
+                        "y": 105.54
+                    },
+                    "uuid": "0a1b091b-2c0c-42f0-8a2b-6615865c9af9"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_16] on B.Cu, length 0.6423 mm",
+                    "pos": {
+                        "x": 253.4952,
+                        "y": 123.725
+                    },
+                    "uuid": "4189b756-1b8c-4323-926a-20a3e9579dd5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 244.75,
+                        "y": 124.0
+                    },
+                    "uuid": "34a103e3-9960-4566-a4c2-df4bd18c1f7c"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 1.7500 mm",
+                    "pos": {
+                        "x": 250.25,
+                        "y": 117.0
+                    },
+                    "uuid": "49aafb2e-8feb-4c88-9f24-a323957e38b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 255.75,
+                        "y": 111.5
+                    },
+                    "uuid": "fb8b9844-6468-47a5-b269-f2b055303d5e"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 257.5,
+                        "y": 109.75
+                    },
+                    "uuid": "e84589ed-353d-4bca-93a6-a5d6b5a09f76"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [CTRL_WIPER_02] of U10 on B.Cu",
+                    "pos": {
+                        "x": 245.1375,
+                        "y": 127.625
+                    },
+                    "uuid": "9a6e5d67-d5ef-442c-985d-ed2c80bcf150"
+                },
+                {
+                    "description": "PTH pad 4 [CTRL_WIPER_02] of J13",
+                    "pos": {
+                        "x": 264.26,
+                        "y": 105.54
+                    },
+                    "uuid": "8bc5ac2b-7aca-46fd-a3c4-acd6ca42e14b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [CTRL_WIPER_03] of U10 on B.Cu",
+                    "pos": {
+                        "x": 245.1375,
+                        "y": 126.975
+                    },
+                    "uuid": "d169a76d-c450-49b7-8b49-04686b1933a2"
+                },
+                {
+                    "description": "PTH pad 5 [CTRL_WIPER_03] of J13",
+                    "pos": {
+                        "x": 261.72,
+                        "y": 103.0
+                    },
+                    "uuid": "06671ab0-3eca-45de-a22e-b417d2d5b3a9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [CTRL_WIPER_04] of U10 on B.Cu",
+                    "pos": {
+                        "x": 245.1375,
+                        "y": 126.325
+                    },
+                    "uuid": "9a867482-b8e7-4872-8285-604f9cd82039"
+                },
+                {
+                    "description": "PTH pad 6 [CTRL_WIPER_04] of J13",
+                    "pos": {
+                        "x": 261.72,
+                        "y": 105.54
+                    },
+                    "uuid": "4dece7a7-18b5-41b6-9ec5-cada1b1fea11"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [CTRL_WIPER_07] of U10 on B.Cu",
+                    "pos": {
+                        "x": 245.1375,
+                        "y": 124.375
+                    },
+                    "uuid": "a902fadc-a549-4dc3-ba08-2217c8bf0ebc"
+                },
+                {
+                    "description": "PTH pad 9 [CTRL_WIPER_07] of J13",
+                    "pos": {
+                        "x": 256.64,
+                        "y": 103.0
+                    },
+                    "uuid": "e273c19d-86aa-4b8a-86b8-aaf33ab009cc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_09] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 125.75
+                    },
+                    "uuid": "341fdcb2-7490-4be2-acb9-fc64d232af69"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_09] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 262.25,
+                        "y": 123.25
+                    },
+                    "uuid": "065992f4-f883-485a-97ae-52047633ecfa"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 12 [CTRL_WIPER_10] of J13",
+                    "pos": {
+                        "x": 254.1,
+                        "y": 105.54
+                    },
+                    "uuid": "a113bf5b-242e-4e11-9a35-3adb13cf0998"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_10] on B.Cu, length 1.1896 mm",
+                    "pos": {
+                        "x": 255.7377,
+                        "y": 126.7838
+                    },
+                    "uuid": "9bab8696-bf89-4481-b351-727c7b28eb50"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 13 [CTRL_WIPER_11] of J13",
+                    "pos": {
+                        "x": 251.56,
+                        "y": 103.0
+                    },
+                    "uuid": "2429d9c2-7fba-43d3-bea7-b52550416927"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_11] on B.Cu, length 0.6203 mm",
+                    "pos": {
+                        "x": 253.605,
+                        "y": 126.975
+                    },
+                    "uuid": "360b4321-f1a2-49ba-ac77-8dc43214f415"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 14 [CTRL_WIPER_12] of J13",
+                    "pos": {
+                        "x": 251.56,
+                        "y": 105.54
+                    },
+                    "uuid": "2f61675f-9222-4f32-8574-d54b1e2bf10e"
+                },
+                {
+                    "description": "Track [CTRL_WIPER_12] on B.Cu, length 1.1035 mm",
+                    "pos": {
+                        "x": 253.5959,
+                        "y": 126.325
+                    },
+                    "uuid": "1486cefc-1739-4100-bdd3-0614f62a3648"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 17 [PI_3V3] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 136.31
+                    },
+                    "uuid": "098914f5-e724-47c5-902a-24cee49a5472"
+                },
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.5,
+                        "y": 138.0
+                    },
+                    "uuid": "4a2e00a4-d9f0-4ff8-a03d-351249429c7b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 17 [PI_3V3] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 136.31
+                    },
+                    "uuid": "098914f5-e724-47c5-902a-24cee49a5472"
+                },
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 4.7249 mm",
+                    "pos": {
+                        "x": 264.07,
+                        "y": 128.5916
+                    },
+                    "uuid": "707e07d7-c3ec-42cd-ae77-94f762349067"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on F.Cu, length 2.2500 mm",
+                    "pos": {
+                        "x": 273.0,
+                        "y": 150.5
+                    },
+                    "uuid": "339e86c5-a0fc-4a22-8884-86442c4a8d1b"
+                },
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.25,
+                        "y": 155.25
+                    },
+                    "uuid": "d09e9f48-18f8-465a-bfaf-a5e00be692e6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PI_5V] of J19 on B.Cu",
+                    "pos": {
+                        "x": 278.6,
+                        "y": 156.63
+                    },
+                    "uuid": "c9bb2457-da57-470f-9aff-b8a7cb51e60e"
+                },
+                {
+                    "description": "Pad 4 [PI_5V] of J19 on B.Cu",
+                    "pos": {
+                        "x": 278.6,
+                        "y": 154.09
+                    },
+                    "uuid": "6a59170e-127f-4f12-b359-977d68dafaff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO12] on F.Cu, length 12.9292 mm",
+                    "pos": {
+                        "x": 265.5423,
+                        "y": 136.0331
+                    },
+                    "uuid": "bdf68f0f-7e98-4f41-a0fa-b60424408962"
+                },
+                {
+                    "description": "PTH pad 4 [FOOTSW_GPIO12] of J14",
+                    "pos": {
+                        "x": 256.62,
+                        "y": 137.5
+                    },
+                    "uuid": "a0b0467b-aaed-4a38-afcc-0a8742b63e98"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [FOOTSW_GPIO12] of R99 on B.Cu",
+                    "pos": {
+                        "x": 262.5,
+                        "y": 109.205
+                    },
+                    "uuid": "f5898f4e-2d7b-4622-9412-faff46cd6795"
+                },
+                {
+                    "description": "Track [FOOTSW_GPIO12] on B.Cu, length 27.7379 mm",
+                    "pos": {
+                        "x": 269.1354,
+                        "y": 131.0427
+                    },
+                    "uuid": "5df0b771-2f69-47c5-9ac6-5aa397e4e8b3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO13] on B.Cu, length 1.3370 mm",
+                    "pos": {
+                        "x": 260.4301,
+                        "y": 135.1854
+                    },
+                    "uuid": "f8b17211-b994-4386-88a4-7ae344c62c6d"
+                },
+                {
+                    "description": "PTH pad 5 [FOOTSW_GPIO13] of J14",
+                    "pos": {
+                        "x": 259.16,
+                        "y": 137.5
+                    },
+                    "uuid": "ffd63be9-d8d4-4d17-b9dd-b99c670d1956"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO16] on B.Cu, length 6.4970 mm",
+                    "pos": {
+                        "x": 267.5,
+                        "y": 129.0132
+                    },
+                    "uuid": "65f32242-6d6a-4cdb-ab3c-3529f208c2b1"
+                },
+                {
+                    "description": "PTH pad 6 [FOOTSW_GPIO16] of J14",
+                    "pos": {
+                        "x": 261.7,
+                        "y": 137.5
+                    },
+                    "uuid": "741ede71-2166-4470-9467-0728c357f75e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 7 [FOOTSW_GPIO17] of J14",
+                    "pos": {
+                        "x": 264.24,
+                        "y": 137.5
+                    },
+                    "uuid": "e635ff03-838c-4dc8-90a5-f80ab60f763e"
+                },
+                {
+                    "description": "Pad 2 [FOOTSW_GPIO17] of R102 on B.Cu",
+                    "pos": {
+                        "x": 267.8,
+                        "y": 143.355
+                    },
+                    "uuid": "e836359a-eb77-4d46-94b1-e4016bc38210"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO5] on F.Cu, length 11.5902 mm",
+                    "pos": {
+                        "x": 250.8094,
+                        "y": 133.1506
+                    },
+                    "uuid": "522f95f0-78bb-4fb2-b78f-22e069b648e2"
+                },
+                {
+                    "description": "PTH pad 2 [FOOTSW_GPIO5] of J14",
+                    "pos": {
+                        "x": 251.54,
+                        "y": 137.5
+                    },
+                    "uuid": "d436a6f7-c2f4-4b1a-8591-ad5e09f034da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 3 [FOOTSW_GPIO6] of J14",
+                    "pos": {
+                        "x": 254.08,
+                        "y": 137.5
+                    },
+                    "uuid": "9e48b3b5-3e4f-47ac-a6df-d0be61157865"
+                },
+                {
+                    "description": "Track [FOOTSW_GPIO6] on B.Cu, length 1.1780 mm",
+                    "pos": {
+                        "x": 255.3501,
+                        "y": 137.7405
+                    },
+                    "uuid": "535f4b56-be00-40a7-9ba5-e72b62a7cb8e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ADC_SD0] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 266.0,
+                        "y": 120.0
+                    },
+                    "uuid": "f402b86e-66c0-42c6-9dc8-1e1bae1dec7a"
+                },
+                {
+                    "description": "Track [ADC_SD0] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 275.25,
+                        "y": 114.25
+                    },
+                    "uuid": "f45a4ce8-98bb-40fa-bb8a-f19551120fef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 15 [ADC_SD1] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 138.85
+                    },
+                    "uuid": "e84533da-20af-4223-aff6-0dfc1db99a10"
+                },
+                {
+                    "description": "Track [ADC_SD1] on F.Cu, length 0.7067 mm",
+                    "pos": {
+                        "x": 267.6,
+                        "y": 133.35
+                    },
+                    "uuid": "fa975a57-b0c4-4f10-881d-0cbc43fd6836"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ADC_SD2] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 269.25,
+                        "y": 138.0
+                    },
+                    "uuid": "10e351f2-0a3b-4cfc-a4d3-e82cd26f58e5"
+                },
+                {
+                    "description": "Track [ADC_SD2] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 276.0,
+                        "y": 137.25
+                    },
+                    "uuid": "c3b93300-a8c8-40a1-b253-d86c59fd21f1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ADC_SD3] on F.Cu, length 0.2771 mm",
+                    "pos": {
+                        "x": 259.6413,
+                        "y": 110.2417
+                    },
+                    "uuid": "66740524-93e8-429b-a2ce-bcfe26cc9000"
+                },
+                {
+                    "description": "Pad 37 [ADC_SD3] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 110.91
+                    },
+                    "uuid": "2fe8e73c-6fa9-4695-ba48-24208fae816e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 37 [ADC_SD3] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 110.91
+                    },
+                    "uuid": "2fe8e73c-6fa9-4695-ba48-24208fae816e"
+                },
+                {
+                    "description": "Track [ADC_SD3] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 271.25,
+                        "y": 117.75
+                    },
+                    "uuid": "165bd479-3988-4eaf-85d6-bdcea0bb7d6e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [DAC_SD_PI] of R95 on B.Cu",
+                    "pos": {
+                        "x": 267.875,
+                        "y": 115.207212
+                    },
+                    "uuid": "1a8fe98a-c3ae-4a59-9764-0984c194f989"
+                },
+                {
+                    "description": "Pad 40 [DAC_SD_PI] of J19 on B.Cu",
+                    "pos": {
+                        "x": 278.6,
+                        "y": 108.37
+                    },
+                    "uuid": "c98d7997-2d27-4204-a4e0-3cce46cdf288"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [I2C_ROOT_SCL] on B.Cu, length 0.5163 mm",
+                    "pos": {
+                        "x": 250.1777,
+                        "y": 126.975
+                    },
+                    "uuid": "47d35d5c-621b-437e-8686-f5112a23f91f"
+                },
+                {
+                    "description": "Track [I2C_ROOT_SCL] on F.Cu, length 9.5158 mm",
+                    "pos": {
+                        "x": 259.3284,
+                        "y": 120.4228
+                    },
+                    "uuid": "0f025e66-117f-41f8-a3df-5098a254d7e8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [I2C_ROOT_SCL] of R125 on B.Cu",
+                    "pos": {
+                        "x": 251.5,
+                        "y": 149.925
+                    },
+                    "uuid": "26372605-b997-4184-a39b-a6fed8587c70"
+                },
+                {
+                    "description": "Pad 5 [I2C_ROOT_SCL] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 151.55
+                    },
+                    "uuid": "95dccd7b-a607-4792-8f88-85d2a0b3c438"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [I2C_ROOT_SDA] on B.Cu, length 1.0317 mm",
+                    "pos": {
+                        "x": 249.02,
+                        "y": 148.92
+                    },
+                    "uuid": "52b5ab6e-4171-4e2b-89e0-a656c99855c7"
+                },
+                {
+                    "description": "Pad 3 [I2C_ROOT_SDA] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 154.09
+                    },
+                    "uuid": "5a1316a0-2af6-42f0-ac9d-1ec9a7b332d4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 275.0,
+                        "y": 113.75
+                    },
+                    "uuid": "11d5f13d-c877-4e80-b16d-c1854b414252"
+                },
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 5.7500 mm",
+                    "pos": {
+                        "x": 264.5,
+                        "y": 117.5
+                    },
+                    "uuid": "69642075-a01d-4111-81e8-5d9ce6ac46ec"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on B.Cu, length 2.2698 mm",
+                    "pos": {
+                        "x": 277.0,
+                        "y": 122.0
+                    },
+                    "uuid": "fb07abf0-68e8-4b98-b6e7-456898cc0f50"
+                },
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 277.25,
+                        "y": 116.25
+                    },
+                    "uuid": "7315df11-92b2-4b93-80d8-b986c796a913"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [ID_SD_EEPROM_ONLY] of U12 on B.Cu",
+                    "pos": {
+                        "x": 264.9,
+                        "y": 120.71
+                    },
+                    "uuid": "579bdcf3-f16a-42f8-aab1-ac610e918677"
+                },
+                {
+                    "description": "Pad 27 [ID_SD_EEPROM_ONLY] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 123.61
+                    },
+                    "uuid": "bb999da3-d05c-4b26-bb8f-106ada935a9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 32 [PI_GPIO12] of J19 on B.Cu",
+                    "pos": {
+                        "x": 278.6,
+                        "y": 118.53
+                    },
+                    "uuid": "84346925-67c2-4393-a1a5-056352ffaf99"
+                },
+                {
+                    "description": "Track [PI_GPIO12] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 276.75,
+                        "y": 116.75
+                    },
+                    "uuid": "c76674a2-5481-4957-859f-7fd54d72fe4f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_GPIO13] of R100 on B.Cu",
+                    "pos": {
+                        "x": 267.8,
+                        "y": 111.065
+                    },
+                    "uuid": "4b39275d-2c94-4b48-87a1-81abb2bac11e"
+                },
+                {
+                    "description": "Pad 33 [PI_GPIO13] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 115.99
+                    },
+                    "uuid": "22804682-689a-484b-ab2d-db26afe9df26"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_GPIO17] of R102 on B.Cu",
+                    "pos": {
+                        "x": 267.8,
+                        "y": 145.005
+                    },
+                    "uuid": "7a4da080-7251-49c5-8d38-cfa69e1f0403"
+                },
+                {
+                    "description": "Pad 11 [PI_GPIO17] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 143.93
+                    },
+                    "uuid": "c9575f53-5103-4966-a391-cbb45ed24cc0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_GPIO5] of R97 on B.Cu",
+                    "pos": {
+                        "x": 262.487212,
+                        "y": 131.294999
+                    },
+                    "uuid": "18cfa3c5-9a3e-492f-b4ea-f8a8db12ecb8"
+                },
+                {
+                    "description": "Pad 29 [PI_GPIO5] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 121.07
+                    },
+                    "uuid": "5de6f9e3-f53a-43eb-b578-82a6e7f72127"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_GPIO6] of R98 on B.Cu",
+                    "pos": {
+                        "x": 265.075,
+                        "y": 112.367212
+                    },
+                    "uuid": "efe62a88-b841-44df-aa6b-1c0200bc6d10"
+                },
+                {
+                    "description": "Pad 31 [PI_GPIO6] of J19 on B.Cu",
+                    "pos": {
+                        "x": 270.8,
+                        "y": 118.53
+                    },
+                    "uuid": "a7720f7b-2136-40ab-b9f6-c0294c5283fc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH1] on B.Cu, length 0.5081 mm",
+                    "pos": {
+                        "x": 189.738,
+                        "y": 130.9942
+                    },
+                    "uuid": "935472ee-3281-4a9c-a38a-87c8173fc1ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH1] on B.Cu, length 6.3480 mm",
+                    "pos": {
+                        "x": 168.334,
+                        "y": 125.6971
+                    },
+                    "uuid": "d1d974f6-9a55-4782-bd56-3f3ac3f8dcd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH2] on B.Cu, length 1.5049 mm",
+                    "pos": {
+                        "x": 191.2215,
+                        "y": 113.2653
+                    },
+                    "uuid": "00b736a8-e79e-4bb0-9ea3-6be0dd4758dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH3] on F.Cu, length 2.2391 mm",
+                    "pos": {
+                        "x": 223.5672,
+                        "y": 113.4853
+                    },
+                    "uuid": "6d5abbd2-530e-43f5-83d1-e5f6129ca549"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 168.25,
+                        "y": 137.25
+                    },
+                    "uuid": "7a9d170a-303a-41ed-8a13-6a400713338d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 168.75,
+                        "y": 136.5
+                    },
+                    "uuid": "a6ab493f-85ee-4172-b155-4cb556e440a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH4] on F.Cu, length 1.8972 mm",
+                    "pos": {
+                        "x": 184.1006,
+                        "y": 115.6794
+                    },
+                    "uuid": "83d9d4bb-abc1-42c1-81e8-4102e3fa7fa8"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH4] on F.Cu, length 47.8835 mm",
+                    "pos": {
+                        "x": 189.0,
+                        "y": 115.8901
+                    },
+                    "uuid": "c83e4dae-ba6c-4a36-8ec7-c53faeace436"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [AFE_CH5.CH5_AC_OUT] on B.Cu, length 3.4682 mm",
+                    "pos": {
+                        "x": 151.5849,
+                        "y": 109.7142
+                    },
+                    "uuid": "1633fe28-dec7-4196-9308-efaee5d55743"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [SIG_CH5] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 217.293,
+                        "y": 154.3218
+                    },
+                    "uuid": "bb1296ee-82b2-4bd4-b83b-8aa15b57985a"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH5] on B.Cu, length 0.6362 mm",
+                    "pos": {
+                        "x": 184.8061,
+                        "y": 116.6956
+                    },
+                    "uuid": "347cd954-ddd7-4abe-ab9c-6c8eb049ac22"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH5] on B.Cu, length 16.5360 mm",
+                    "pos": {
+                        "x": 176.2348,
+                        "y": 150.4755
+                    },
+                    "uuid": "a8ac3293-4fda-4fa9-9b2d-d1b4a74780df"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH6] on F.Cu, length 40.2015 mm",
+                    "pos": {
+                        "x": 139.5382,
+                        "y": 119.8032
+                    },
+                    "uuid": "18bbe3cb-0f01-4f29-98a5-2b4b16779833"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH6] on B.Cu, length 0.1013 mm",
+                    "pos": {
+                        "x": 184.0,
+                        "y": 118.5
+                    },
+                    "uuid": "85ca11c6-6aa1-4fd0-a837-4e0644599a2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH6] on B.Cu, length 2.6966 mm",
+                    "pos": {
+                        "x": 202.1382,
+                        "y": 161.6166
+                    },
+                    "uuid": "bde0834e-64b4-4a7a-9f7e-9cff971d7d62"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [SIG_CH7] on F.Cu, length 0.0997 mm",
+                    "pos": {
+                        "x": 194.6374,
+                        "y": 137.9742
+                    },
+                    "uuid": "b4a6df89-a366-401a-91ff-8dc83ee0be3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on F.Cu, length 1.5733 mm",
+                    "pos": {
+                        "x": 187.873,
+                        "y": 108.1125
+                    },
+                    "uuid": "74f4b642-ac1c-4fba-8b1d-dd4a99092dc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on F.Cu, length 2.5545 mm",
+                    "pos": {
+                        "x": 190.4275,
+                        "y": 108.1125
+                    },
+                    "uuid": "d5f198ed-b83d-42e0-ae57-2ba6467e5ebc"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH1] on B.Cu, length 5.6941 mm",
+                    "pos": {
+                        "x": 193.465,
+                        "y": 114.6191
+                    },
+                    "uuid": "d2f8ccb6-168f-4452-b428-1d6dbb6e4125"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH4] on B.Cu, length 1.5196 mm",
+                    "pos": {
+                        "x": 186.3472,
+                        "y": 113.5455
+                    },
+                    "uuid": "a65b87a4-5e2f-41c1-9e4d-5f3e2e8b3d92"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH4] on B.Cu, length 5.8880 mm",
+                    "pos": {
+                        "x": 190.3452,
+                        "y": 120.508
+                    },
+                    "uuid": "b181e2ca-1d5c-4e56-910c-a5b4219a6db9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH5] on F.Cu, length 3.3137 mm",
+                    "pos": {
+                        "x": 187.1245,
+                        "y": 118.2618
+                    },
+                    "uuid": "49044170-b2a0-4f18-8edf-1ff37d0189e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH5] on B.Cu, length 2.3018 mm",
+                    "pos": {
+                        "x": 193.1676,
+                        "y": 119.4703
+                    },
+                    "uuid": "6d92b234-3f78-46b1-b7cc-85f0ca79ee38"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH6] on F.Cu, length 3.2945 mm",
+                    "pos": {
+                        "x": 187.1341,
+                        "y": 118.5886
+                    },
+                    "uuid": "a46c8836-40ef-43cc-9c3a-7f84224d063c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH6] on B.Cu, length 1.0129 mm",
+                    "pos": {
+                        "x": 183.1544,
+                        "y": 119.7
+                    },
+                    "uuid": "07158c35-d5d1-4a05-80ad-967b36feef86"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ALT_CH6] on B.Cu, length 14.4541 mm",
+                    "pos": {
+                        "x": 191.0296,
+                        "y": 120.2104
+                    },
+                    "uuid": "45484637-52df-4e83-92e2-b02ee9fdee58"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CODEC_3V3_A] on F.Cu, length 1.3875 mm",
+                    "pos": {
+                        "x": 253.5191,
+                        "y": 124.6188
+                    },
+                    "uuid": "cc275ef5-15f3-4109-a57f-c2b1b32bd01f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CODEC_3V3_A] on B.Cu, length 1.2734 mm",
+                    "pos": {
+                        "x": 262.5,
+                        "y": 126.225
+                    },
+                    "uuid": "b1d61261-6a31-4226-a570-7637a9e784f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CODEC_3V3_D] on B.Cu, length 0.5906 mm",
+                    "pos": {
+                        "x": 235.9049,
+                        "y": 105.8837
+                    },
+                    "uuid": "41f7c84e-7848-4f42-9951-b2c1d70348fa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 271.75,
+                        "y": 150.5
+                    },
+                    "uuid": "4255adfe-b1c1-49d3-a391-48be30e26fc3"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.5,
+                        "y": 150.0
+                    },
+                    "uuid": "bbb9d1a0-7599-4362-b1e5-63c4691067dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 244.75,
+                        "y": 124.0
+                    },
+                    "uuid": "34a103e3-9960-4566-a4c2-df4bd18c1f7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 1.7500 mm",
+                    "pos": {
+                        "x": 250.25,
+                        "y": 117.0
+                    },
+                    "uuid": "49aafb2e-8feb-4c88-9f24-a323957e38b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 257.5,
+                        "y": 109.75
+                    },
+                    "uuid": "e84589ed-353d-4bca-93a6-a5d6b5a09f76"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_01] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 255.75,
+                        "y": 111.5
+                    },
+                    "uuid": "fb8b9844-6468-47a5-b269-f2b055303d5e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_09] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 262.25,
+                        "y": 123.25
+                    },
+                    "uuid": "065992f4-f883-485a-97ae-52047633ecfa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [CTRL_WIPER_09] on F.Cu, length 0.5000 mm",
+                    "pos": {
+                        "x": 258.0,
+                        "y": 125.75
+                    },
+                    "uuid": "341fdcb2-7490-4be2-acb9-fc64d232af69"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on F.Cu, length 2.2500 mm",
+                    "pos": {
+                        "x": 273.0,
+                        "y": 150.5
+                    },
+                    "uuid": "339e86c5-a0fc-4a22-8884-86442c4a8d1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.5,
+                        "y": 138.0
+                    },
+                    "uuid": "4a2e00a4-d9f0-4ff8-a03d-351249429c7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 272.25,
+                        "y": 155.25
+                    },
+                    "uuid": "d09e9f48-18f8-465a-bfaf-a5e00be692e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO12] on F.Cu, length 12.9292 mm",
+                    "pos": {
+                        "x": 265.5423,
+                        "y": 136.0331
+                    },
+                    "uuid": "bdf68f0f-7e98-4f41-a0fa-b60424408962"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO12] on B.Cu, length 1.9566 mm",
+                    "pos": {
+                        "x": 269.1354,
+                        "y": 103.3048
+                    },
+                    "uuid": "7ffef390-4407-4f52-ad7f-8919b8144244"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO13] on B.Cu, length 1.3370 mm",
+                    "pos": {
+                        "x": 260.4301,
+                        "y": 135.1854
+                    },
+                    "uuid": "f8b17211-b994-4386-88a4-7ae344c62c6d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO16] on F.Cu, length 7.4732 mm",
+                    "pos": {
+                        "x": 255.4327,
+                        "y": 133.6073
+                    },
+                    "uuid": "1f5aff5a-6166-472f-8a7f-40fecf68c360"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO5] on F.Cu, length 11.5902 mm",
+                    "pos": {
+                        "x": 250.8094,
+                        "y": 133.1506
+                    },
+                    "uuid": "522f95f0-78bb-4fb2-b78f-22e069b648e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FOOTSW_GPIO6] on B.Cu, length 1.1780 mm",
+                    "pos": {
+                        "x": 255.3501,
+                        "y": 137.7405
+                    },
+                    "uuid": "535f4b56-be00-40a7-9ba5-e72b62a7cb8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ADC_SD0] on F.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 264.75,
+                        "y": 118.25
+                    },
+                    "uuid": "1e6e9770-1560-4e8d-b461-0aba0481c49f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ADC_SD0] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 275.25,
+                        "y": 114.25
+                    },
+                    "uuid": "f45a4ce8-98bb-40fa-bb8a-f19551120fef"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ADC_SD2] on F.Cu, length 2.0000 mm",
+                    "pos": {
+                        "x": 276.0,
+                        "y": 137.25
+                    },
+                    "uuid": "c3b93300-a8c8-40a1-b253-d86c59fd21f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ADC_SD2] on B.Cu, length 2.5000 mm",
+                    "pos": {
+                        "x": 269.25,
+                        "y": 138.0
+                    },
+                    "uuid": "10e351f2-0a3b-4cfc-a4d3-e82cd26f58e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ADC_SD3] on F.Cu, length 4.0000 mm",
+                    "pos": {
+                        "x": 271.25,
+                        "y": 117.75
+                    },
+                    "uuid": "165bd479-3988-4eaf-85d6-bdcea0bb7d6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [ADC_SD3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 259.4615,
+                        "y": 113.1796
+                    },
+                    "uuid": "73ff5da0-0b16-4707-8e44-e01f6014e118"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 275.0,
+                        "y": 113.75
+                    },
+                    "uuid": "11d5f13d-c877-4e80-b16d-c1854b414252"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 5.7500 mm",
+                    "pos": {
+                        "x": 264.5,
+                        "y": 117.5
+                    },
+                    "uuid": "69642075-a01d-4111-81e8-5d9ce6ac46ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on F.Cu, length 1.0000 mm",
+                    "pos": {
+                        "x": 277.25,
+                        "y": 116.25
+                    },
+                    "uuid": "7315df11-92b2-4b93-80d8-b986c796a913"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [ID_SC_EEPROM_ONLY] on B.Cu, length 2.2698 mm",
+                    "pos": {
+                        "x": 277.0,
+                        "y": 122.0
+                    },
+                    "uuid": "fb07abf0-68e8-4b98-b6e7-456898cc0f50"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PI_GPIO12] on B.Cu, length 0.2500 mm",
+                    "pos": {
+                        "x": 276.75,
+                        "y": 116.75
+                    },
+                    "uuid": "c76674a2-5481-4957-859f-7fd54d72fe4f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

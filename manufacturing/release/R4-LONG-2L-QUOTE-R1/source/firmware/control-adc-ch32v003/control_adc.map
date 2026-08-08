@@ -1,0 +1,477 @@
+Archive member included to satisfy reference by file (symbol)
+
+/tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+                              /tmp/cckofhmW.ltrans0.ltrans.o (__udivsi3)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /tmp/cckofhmW.ltrans0.ltrans.o
+ .data          0x00000000        0x0 /tmp/cckofhmW.ltrans0.ltrans.o
+ .bss           0x00000000        0x0 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.mini_pad
+                0x00000000       0x86 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text._puts    0x00000000       0x40 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.mini_itoa.part.0
+                0x00000000       0xcc /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.internal_handle_input.constprop.0
+                0x00000000        0xc /tmp/cckofhmW.ltrans0.ltrans.o
+ .text._write.constprop.0
+                0x00000000       0xe8 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.__puts_uart
+                0x00000000       0x1a /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strlen   0x00000000       0x12 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.mini_vpprintf
+                0x00000000      0x1cc /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.printf   0x00000000       0x30 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.vprintf  0x00000000       0x16 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.mini_vsnprintf
+                0x00000000       0x3a /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.snprintf
+                0x00000000       0x1c /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.sprintf  0x00000000       0x26 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.memset   0x00000000       0x12 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strcpy   0x00000000       0x14 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strncpy  0x00000000       0x1c /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strcmp   0x00000000       0x1a /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strncmp  0x00000000       0x2e /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strchr   0x00000000       0x16 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strrchr  0x00000000       0x3c /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.memcpy   0x00000000       0x1c /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.memcmp   0x00000000       0x20 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.memmove  0x00000000       0x5e /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.memchr   0x00000000       0x1a /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strnlen  0x00000000       0x2a /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.twoway_strstr
+                0x00000000      0x23e /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.strstr   0x00000000      0x132 /tmp/cckofhmW.ltrans0.ltrans.o
+ .rodata.puts.str1.4
+                0x00000000        0x2 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.puts     0x00000000       0x40 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.setjmp   0x00000000       0x10 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.longjmp  0x00000000       0x14 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.putchar  0x00000000       0x6e /tmp/cckofhmW.ltrans0.ltrans.o
+ .rodata.APBAHBPrescTable.lto_priv.0
+                0x00000000       0x10 /tmp/cckofhmW.ltrans0.ltrans.o
+ .rodata.ADCPrescTable.lto_priv.0
+                0x00000000       0x14 /tmp/cckofhmW.ltrans0.ltrans.o
+ .rodata.APBAHBPrescTable.lto_priv.1
+                0x00000000       0x10 /tmp/cckofhmW.ltrans0.ltrans.o
+ .rodata.ADCPrescTable.lto_priv.1
+                0x00000000       0x14 /tmp/cckofhmW.ltrans0.ltrans.o
+ .comment       0x00000000       0x23 /tmp/cckofhmW.ltrans0.ltrans.o
+ .comment       0x00000000       0x23 /tmp/ccmP2VO2.debug.temp.o
+ .comment       0x00000000       0x23 /tmp/ccaweeOT.debug.temp.o
+ .text          0x00000000       0x80 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .data          0x00000000        0x0 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .bss           0x00000000        0x0 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_line    0x00000000      0x153 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_line_str
+                0x00000000       0x92 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_info    0x00000000       0x5d /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_abbrev  0x00000000       0x28 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_aranges
+                0x00000000       0x20 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .debug_str     0x00000000       0xd9 /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+ .riscv.attributes
+                0x00000000       0x1f /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a(div.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00004000         xr
+RAM              0x20000000         0x00000800         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccqzYzXt.o
+LOAD /tmp/cckofhmW.ltrans0.ltrans.o
+LOAD /tmp/ccmP2VO2.debug.temp.o
+LOAD /tmp/ccaweeOT.debug.temp.o
+LOAD /tmp/ccZg7lzh.o
+LOAD /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a
+LOAD /tmp/tmp.i9iUwUIhnP/ch32fun/ch32fun/../misc/libgcc.a
+
+.init           0x00000000       0xa0
+                0x00000000                        _sinit = .
+                0x00000000                        . = ALIGN (0x4)
+ *(SORT_NONE(.init))
+ .init          0x00000000       0x9e /tmp/cckofhmW.ltrans0.ltrans.o
+                0x00000000                InterruptVectorDefault
+                0x00000000                InterruptVector
+                0x000000a0                        . = ALIGN (0x4)
+ *fill*         0x0000009e        0x2 
+                0x000000a0                        _einit = .
+
+.text           0x000000a0      0x46c
+                0x000000a0                        . = ALIGN (0x4)
+ *(.text)
+ *(.text.*)
+ .text.PrintHex
+                0x000000a0       0x54 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.adc_read
+                0x000000f4       0x24 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.current_result
+                0x00000118       0x30 /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.handle_reset
+                0x00000148       0x6c /tmp/cckofhmW.ltrans0.ltrans.o
+                0x00000148                handle_reset
+ .text.vector_handler
+                0x000001b4       0x5a /tmp/cckofhmW.ltrans0.ltrans.o
+                0x000001b4                OPCM_IRQHandler
+                0x000001b4                EXTI2_IRQHandler
+                0x000001b4                TIM8_TRG_COM_IRQHandler
+                0x000001b4                TIM8_CC_IRQHandler
+                0x000001b4                USART_WKUP_IRQHandler
+                0x000001b4                UART8_IRQHandler
+                0x000001b4                SPI4_IRQHandler
+                0x000001b4                NFC_IRQHandler
+                0x000001b4                DFSDM0_IRQHandler
+                0x000001b4                TIM1_CC_IRQHandler
+                0x000001b4                HardFault_Handler
+                0x000001b4                TIM10_IRQHandler
+                0x000001b4                GPIOB_IRQHandler
+                0x000001b4                IPC_CH2_Handler
+                0x000001b4                USBPD_IRQHandler
+                0x000001b4                TIM6_IRQHandler
+                0x000001b4                GPIOA_IRQHandler
+                0x000001b4                SysTick_Handler
+                0x000001b4                CAN3_RX1_IRQHandler
+                0x000001b4                I3C_ER_IRQHandler
+                0x000001b4                PVD_IRQHandler
+                0x000001b4                SDIO_IRQHandler
+                0x000001b4                TIM9_BRK_IRQHandler
+                0x000001b4                DMA2_Channel8_IRQHandler
+                0x000001b4                CAN2_RX1_IRQHandler
+                0x000001b4                EXTI3_IRQHandler
+                0x000001b4                HSEM_Handler
+                0x000001b4                UART1_IRQHandler
+                0x000001b4                USBHS_IRQHandler
+                0x000001b4                LPTIM2_IRQHandler
+                0x000001b4                DMA2_Channel9_IRQHandler
+                0x000001b4                TIM10_CC_IRQHandler
+                0x000001b4                EXTI25_16_IRQHandler
+                0x000001b4                I2C3_ER_IRQHandler
+                0x000001b4                USBFS_IRQHandler
+                0x000001b4                UART0_IRQHandler
+                0x000001b4                USART8_IRQHandler
+                0x000001b4                EXTI0_IRQHandler
+                0x000001b4                I2C2_EV_IRQHandler
+                0x000001b4                TIM10_TRG_COM_IRQHandler
+                0x000001b4                LPTIM_IRQHandler
+                0x000001b4                CAN1_RX0_IRQHandler
+                0x000001b4                CAN3_SCE_IRQHandler
+                0x000001b4                CAN2_SCE_IRQHandler
+                0x000001b4                ADC1_2_IRQHandler
+                0x000001b4                BB_IRQHandler
+                0x000001b4                Break_Point_Handler
+                0x000001b4                IPC_CH0_Handler
+                0x000001b4                TIM2_CC_IRQHandler
+                0x000001b4                SPI1_IRQHandler
+                0x000001b4                USART5_IRQHandler
+                0x000001b4                TAMPER_IRQHandler
+                0x000001b4                TMR0_IRQHandler
+                0x000001b4                AWU_IRQHandler
+                0x000001b4                EXTI7_0_IRQHandler
+                0x000001b4                CAN2_RX0_IRQHandler
+                0x000001b4                OSCWakeUp_IRQHandler
+                0x000001b4                TIM8_UP_IRQHandler
+                0x000001b4                Ecall_M_Mode_Handler
+                0x000001b4                ECDC_IRQHandler
+                0x000001b4                SDMMC_IRQHandler
+                0x000001b4                USART7_IRQHandler
+                0x000001b4                DMA2_Channel2_IRQHandler
+                0x000001b4                DMA1_Channel4_IRQHandler
+                0x000001b4                ADC1_IRQHandler
+                0x000001b4                TIM2_BRK_IRQHandler
+                0x000001b4                USART6_IRQHandler
+                0x000001b4                CAN3_RX0_IRQHandler
+                0x000001b4                HSADC_IRQHandler
+                0x000001b4                TIM9_UP_IRQHandler
+                0x000001b4                USART3_IRQHandler
+                0x000001b4                RTC_IRQHandler
+                0x000001b4                DMA1_Channel7_IRQHandler
+                0x000001b4                LED_IRQHandler
+                0x000001b4                CAN1_RX1_IRQHandler
+                0x000001b4                DVP_IRQHandler
+                0x000001b4                UART5_IRQHandler
+                0x000001b4                USBSS_IRQHandler
+                0x000001b4                SWPMI_IRQHandler
+                0x000001b4                USBPDWakeUp_IRQHandler
+                0x000001b4                EXTI15_8_IRQHandler
+                0x000001b4                TIM4_IRQHandler
+                0x000001b4                DMA2_Channel1_IRQHandler
+                0x000001b4                SWPMI_WKUP_IRQHandler
+                0x000001b4                USBPD_WKUP_IRQHandler
+                0x000001b4                USBSSWakeup_IRQHandler
+                0x000001b4                UART2_IRQHandler
+                0x000001b4                USART4_IRQHandler
+                0x000001b4                PWMX_IRQHandler
+                0x000001b4                DMA1_Channel6_IRQHandler
+                0x000001b4                UART4_IRQHandler
+                0x000001b4                DMA2_Channel4_IRQHandler
+                0x000001b4                TIM3_IRQHandler
+                0x000001b4                RCC_IRQHandler
+                0x000001b4                TIM1_TRG_COM_IRQHandler
+                0x000001b4                DMA1_Channel1_IRQHandler
+                0x000001b4                DMA2_Channel7_IRQHandler
+                0x000001b4                QSPI1_IRQHandler
+                0x000001b4                EXTI15_10_IRQHandler
+                0x000001b4                ADC_IRQHandler
+                0x000001b4                IPC_CH3_Handler
+                0x000001b4                DMA1_Channel8_IRQHandler
+                0x000001b4                I3C_EV_IRQHandler
+                0x000001b4                TMR2_IRQHandler
+                0x000001b4                I3C_WKUP_IRQHandler
+                0x000001b4                DefaultIRQHandler
+                0x000001b4                TIM12_IRQHandler
+                0x000001b4                TIM7_IRQHandler
+                0x000001b4                CAN2_TX_IRQHandler
+                0x000001b4                TIM5_IRQHandler
+                0x000001b4                I2C3_EV_IRQHandler
+                0x000001b4                USB_IRQHandler
+                0x000001b4                EXTI9_5_IRQHandler
+                0x000001b4                PIOC_IRQHandler
+                0x000001b4                TIM9_IRQHandler
+                0x000001b4                LTDC_IRQHandler
+                0x000001b4                SAI_IRQHandler
+                0x000001b4                SPI2_IRQHandler
+                0x000001b4                OSC32KCal_IRQHandler
+                0x000001b4                IPC_CH1_Handler
+                0x000001b4                I2C_IRQHandler
+                0x000001b4                LPTIM1_WKUP_IRQHandler
+                0x000001b4                TIM10_BRK_IRQHandler
+                0x000001b4                TIM9_CC_IRQHandler
+                0x000001b4                CAN1_TX_IRQHandler
+                0x000001b4                DMA2_Channel5_IRQHandler
+                0x000001b4                USB2_IRQHandler
+                0x000001b4                USBHSWakeUp_IRQHandler
+                0x000001b4                DMA1_Channel5_IRQHandler
+                0x000001b4                EXTI4_IRQHandler
+                0x000001b4                USB_LP_CAN1_RX0_IRQHandler
+                0x000001b4                QSPI2_IRQHandler
+                0x000001b4                RNG_IRQHandler
+                0x000001b4                USB_HP_CAN1_TX_IRQHandler
+                0x000001b4                LLE_IRQHandler
+                0x000001b4                CMPWakeUp_IRQHandler
+                0x000001b4                DMA1_Channel3_IRQHandler
+                0x000001b4                FSMC_IRQHandler
+                0x000001b4                ETH_IRQHandler
+                0x000001b4                TIM1_UP_IRQHandler
+                0x000001b4                LPTIMWakeUp_IRQHandler
+                0x000001b4                WWDG_IRQHandler
+                0x000001b4                USBHSWakeup_IRQHandler
+                0x000001b4                DMA2_Channel11_IRQHandler
+                0x000001b4                WDOG_BAT_IRQHandler
+                0x000001b4                Ecall_U_Mode_Handler
+                0x000001b4                I2C4_EV_IRQHandler
+                0x000001b4                CAN3_TX_IRQHandler
+                0x000001b4                TMR3_IRQHandler
+                0x000001b4                DMA2_Channel6_IRQHandler
+                0x000001b4                TIM2_IRQHandler
+                0x000001b4                SW_Handler
+                0x000001b4                TIM1_BRK_IRQHandler
+                0x000001b4                GPHA_IRQHandler
+                0x000001b4                OPA_IRQHandler
+                0x000001b4                DMA2_Channel10_IRQHandler
+                0x000001b4                EXTI1_IRQHandler
+                0x000001b4                SPI0_IRQHandler
+                0x000001b4                USB2_HOST_IRQHandler
+                0x000001b4                LPTIM2_WKUP_IRQHandler
+                0x000001b4                RTCAlarm_IRQHandler
+                0x000001b4                TIM11_IRQHandler
+                0x000001b4                TIM10_UP_IRQHandler
+                0x000001b4                TIM9_TRG_COM_IRQHandler
+                0x000001b4                UART7_IRQHandler
+                0x000001b4                USART2_IRQHandler
+                0x000001b4                UART6_IRQHandler
+                0x000001b4                UHSIF_IRQHandler
+                0x000001b4                ETHWakeUp_IRQHandler
+                0x000001b4                I2C2_ER_IRQHandler
+                0x000001b4                DMA1_Channel2_IRQHandler
+                0x000001b4                TIM8_BRK_IRQHandler
+                0x000001b4                TIM2_TRG_IRQHandler
+                0x000001b4                CAN1_SCE_IRQHandler
+                0x000001b4                FLASH_IRQHandler
+                0x000001b4                USBFSWakeUp_IRQHandler
+                0x000001b4                USART1_IRQHandler
+                0x000001b4                OTG_FS_IRQHandler
+                0x000001b4                SPI3_IRQHandler
+                0x000001b4                USBFS_WakeUp_IRQHandler
+                0x000001b4                UART3_IRQHandler
+                0x000001b4                FMC_IRQHandler
+                0x000001b4                USB2_DEVICE_IRQHandler
+                0x000001b4                LPTIM1_IRQHandler
+                0x000001b4                DFSDM1_IRQHandler
+                0x000001b4                TMR1_IRQHandler
+                0x000001b4                I2C4_ER_IRQHandler
+                0x000001b4                SERDES_IRQHandler
+                0x000001b4                USBSS_LINK_IRQHandler
+                0x000001b4                USBWakeUp_IRQHandler
+                0x000001b4                DMA2_Channel3_IRQHandler
+                0x00000200                NMI_Handler
+                0x00000200                NMI_RCC_CSS_IRQHandler
+ .text.SystemInit
+                0x0000020e       0x3c /tmp/cckofhmW.ltrans0.ltrans.o
+                0x0000020e                SystemInit
+ .text.startup.main
+                0x0000024a      0x1ec /tmp/cckofhmW.ltrans0.ltrans.o
+                0x0000024a                main
+ .text.I2C1_EV_IRQHandler
+                0x00000436       0x9e /tmp/cckofhmW.ltrans0.ltrans.o
+ .text.I2C1_ER_IRQHandler
+                0x000004d4       0x36 /tmp/cckofhmW.ltrans0.ltrans.o
+ *(.rodata)
+ *(.rodata*)
+ *(.gnu.linkonce.t.*)
+                0x0000050c                        . = ALIGN (0x4)
+ *fill*         0x0000050a        0x2 
+
+.rela.dyn       0x0000050c        0x0
+ .rela.text.handle_reset
+                0x0000050c        0x0 /tmp/cckofhmW.ltrans0.ltrans.o
+
+.fini           0x0000050c        0x0
+ *(SORT_NONE(.fini))
+                0x0000050c                        . = ALIGN (0x4)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (_eitcm = .)
+
+.preinit_array  0x0000050c        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x0000050c        0x0
+                0x0000050c                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                0x0000050c                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x0000050c        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.dalign         0x20000000        0x0 load address 0x0000050c
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        PROVIDE (_data_vma = .)
+
+.dlalign        0x0000050c        0x0
+                0x0000050c                        . = ALIGN (0x4)
+                0x0000050c                        PROVIDE (_data_lma = .)
+
+.data           0x20000000        0x8 load address 0x0000050c
+                0x20000000                        . = ALIGN (0x4)
+                0x200003fc                        __global_pointer$ = (. + 0x3fc)
+ *(.gnu.linkonce.r.*)
+ *(.data .data.*)
+ *(.gnu.linkonce.d.*)
+                0x20000000                        . = ALIGN (0x8)
+ *(.sdata .sdata.*)
+ .sdata.last_command
+                0x20000000        0x1 /tmp/cckofhmW.ltrans0.ltrans.o
+ *(.sdata2*)
+ *(.gnu.linkonce.s.*)
+                0x20000008                        . = ALIGN (0x8)
+ *fill*         0x20000001        0x7 
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        PROVIDE (_edata = .)
+
+.bss            0x20000008        0x8 load address 0x00000514
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        PROVIDE (_sbss = .)
+ *(.sbss*)
+ .sbss.samples  0x20000008        0x8 /tmp/cckofhmW.ltrans0.ltrans.o
+ *(.gnu.linkonce.sb.*)
+ *(.bss*)
+ *(.gnu.linkonce.b.*)
+ *(COMMON*)
+                0x20000010                        . = ALIGN (0x4)
+                0x20000010                        PROVIDE (_ebss = .)
+                [!provide]                        PROVIDE (_end = _ebss)
+                [!provide]                        PROVIDE (end = .)
+                0x20000800                        PROVIDE (_eusrstack = (ORIGIN (RAM) + LENGTH (RAM)))
+
+/DISCARD/
+ *(.note .note.*)
+ *(.eh_frame .eh_frame.*)
+ *(.comment .comment.*)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+ *(.ARM.exidx*)
+OUTPUT(control_adc.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x00000000       0x2e
+ .riscv.attributes
+                0x00000000       0x2e /tmp/cckofhmW.ltrans0.ltrans.o
+
+.debug_info     0x00000000     0x2d93
+ .debug_info    0x00000000     0x1168 /tmp/cckofhmW.ltrans0.ltrans.o
+ .debug_info    0x00001168     0x1361 /tmp/ccmP2VO2.debug.temp.o
+                0x00001168                ch32fun.c.060bbdfa
+ .debug_info    0x000024c9      0x8ca /tmp/ccaweeOT.debug.temp.o
+                0x000024c9                control_adc.c.0713100f
+
+.debug_abbrev   0x00000000      0x6be
+ .debug_abbrev  0x00000000      0x1d5 /tmp/cckofhmW.ltrans0.ltrans.o
+ .debug_abbrev  0x000001d5      0x2c7 /tmp/ccmP2VO2.debug.temp.o
+ .debug_abbrev  0x0000049c      0x222 /tmp/ccaweeOT.debug.temp.o
+
+.debug_loclists
+                0x00000000     0x14c0
+ .debug_loclists
+                0x00000000     0x14c0 /tmp/cckofhmW.ltrans0.ltrans.o
+
+.debug_aranges  0x00000000      0x168
+ .debug_aranges
+                0x00000000      0x168 /tmp/cckofhmW.ltrans0.ltrans.o
+
+.debug_rnglists
+                0x00000000      0x1f4
+ .debug_rnglists
+                0x00000000      0x1f4 /tmp/cckofhmW.ltrans0.ltrans.o
+
+.debug_line     0x00000000     0x2df4
+ .debug_line    0x00000000     0x2d31 /tmp/cckofhmW.ltrans0.ltrans.o
+ .debug_line    0x00002d31       0x6d /tmp/ccmP2VO2.debug.temp.o
+ .debug_line    0x00002d9e       0x56 /tmp/ccaweeOT.debug.temp.o
+
+.debug_str      0x00000000      0xcec
+ .debug_str     0x00000000      0xcec /tmp/cckofhmW.ltrans0.ltrans.o
+                                0x19d (size before relaxing)
+ .debug_str     0x00000cec      0x7f0 /tmp/ccmP2VO2.debug.temp.o
+ .debug_str     0x00000cec      0x7ec /tmp/ccaweeOT.debug.temp.o
+
+.debug_line_str
+                0x00000000      0x1e4
+ .debug_line_str
+                0x00000000      0x1e4 /tmp/cckofhmW.ltrans0.ltrans.o
+                                 0xfb (size before relaxing)
+ .debug_line_str
+                0x000001e4      0x1c8 /tmp/ccmP2VO2.debug.temp.o
+ .debug_line_str
+                0x000001e4      0x110 /tmp/ccaweeOT.debug.temp.o
+
+.debug_frame    0x00000000      0x42c
+ .debug_frame   0x00000000      0x42c /tmp/cckofhmW.ltrans0.ltrans.o

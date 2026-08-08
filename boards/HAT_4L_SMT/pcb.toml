@@ -1,0 +1,15 @@
+[board]
+name = "PI_HAT_8X2_HAT_R4_COST_4L_SMT"
+path = "HAT_4L_SMT.zen"
+
+[dependencies]
+"github.com/local/pi-hat/components/Everest/ES8388" = "0.1.0"
+"github.com/local/pi-hat/components/Korean_Hroparts_Elec/Audio_Jacks" = "0.1.0"
+"github.com/local/pi-hat/components/Shenzhen_Crystal_Technology_Industrial_Co/7N12288G33YC" = "0.1.0"
+"github.com/local/pi-hat/components/Texas_Instruments/LP5907MFX-3_3_NOPB" = "0.1.0"
+"github.com/local/pi-hat/components/Texas_Instruments/TCA9548APWR" = "0.1.0"
+"github.com/local/pi-hat/components/onsemi/CAT24C32WI-GT3" = "0.1.0"
+"github.com/local/pi-hat/modules" = "0.1.0"
+"github.com/local/pi-hat/symbols" = "0.1.0"
+"gitlab.com/kicad/libraries/kicad-footprints" = "9.0.3"
+"gitlab.com/kicad/libraries/kicad-symbols" = "9.0.3"

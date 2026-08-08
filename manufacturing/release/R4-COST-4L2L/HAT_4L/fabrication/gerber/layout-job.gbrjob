@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "9.0.8-9.0.8~ubuntu24.04.1"
     },
-    "CreationDate": "2026-08-07T07:26:09+01:00"
+    "CreationDate": "2026-08-08T17:03:21+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -15,7 +15,7 @@
     },
     "Size": {
       "X": 65.1,
-      "Y": 56.1
+      "Y": 61.1
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6062,
@@ -27,7 +27,7 @@
       "PadToPad": 0.1,
       "PadToTrack": 0.1,
       "TrackToTrack": 0.1,
-      "MinLineWidth": 0.12,
+      "MinLineWidth": 0.1,
       "TrackToRegion": 0.16,
       "RegionToRegion": 0.16
     },

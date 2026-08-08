@@ -1,0 +1,1 @@
+position=(118.55, 69.4) diameter=0.5 drill=0.3

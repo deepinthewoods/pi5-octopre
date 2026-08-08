@@ -1,0 +1,208 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-08T00:03:08+0100",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "ec48f1b7-4f37-480e-b1c6-6f735b88402c"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "ec48f1b7-4f37-480e-b1c6-6f735b88402c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "1f38305b-d06b-40cb-9df1-39d05f00cec9"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "ec48f1b7-4f37-480e-b1c6-6f735b88402c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "ec48f1b7-4f37-480e-b1c6-6f735b88402c"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "1f38305b-d06b-40cb-9df1-39d05f00cec9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [U1_OUT4] on B.Cu, length 0.9273 mm",
+                    "pos": {
+                        "x": 124.8893,
+                        "y": 114.5398
+                    },
+                    "uuid": "6d5033ce-f4e3-415c-9ed9-f651a6cc8b9e"
+                },
+                {
+                    "description": "Track [U1_OUT4] on B.Cu, length 0.5883 mm",
+                    "pos": {
+                        "x": 134.5839,
+                        "y": 109.1284
+                    },
+                    "uuid": "a24e9b4d-ee67-4754-aadb-f1bf46d08f0e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [BCLK] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 143.93
+                    },
+                    "uuid": "9ec67961-9f7f-4a1e-81b2-e303eb5a199f"
+                },
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.3527 mm",
+                    "pos": {
+                        "x": 229.9623,
+                        "y": 143.7276
+                    },
+                    "uuid": "b630b0fc-45f6-43a0-be7b-66d7daf674e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_3V3] of J20 on B.Cu",
+                    "pos": {
+                        "x": 280.8,
+                        "y": 156.63
+                    },
+                    "uuid": "06739f9d-7fa2-4933-a19a-10bd9f31fcf6"
+                },
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 4.0290 mm",
+                    "pos": {
+                        "x": 271.1785,
+                        "y": 141.6711
+                    },
+                    "uuid": "ff172b0e-002b-449d-92af-4db0da7df295"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [PI_GPIO4_AFE_POWER_ENABLE] of J20 on B.Cu",
+                    "pos": {
+                        "x": 280.8,
+                        "y": 149.01
+                    },
+                    "uuid": "1fef61cb-ff2b-46e3-a7bb-34bcf4d5d423"
+                },
+                {
+                    "description": "Track [PI_GPIO4_AFE_POWER_ENABLE] on B.Cu, length 0.1250 mm",
+                    "pos": {
+                        "x": 256.0,
+                        "y": 160.25
+                    },
+                    "uuid": "9553a535-495b-42ab-a819-67e5e6322777"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [U1_OUT4] on B.Cu, length 0.5883 mm",
+                    "pos": {
+                        "x": 134.5839,
+                        "y": 109.1284
+                    },
+                    "uuid": "a24e9b4d-ee67-4754-aadb-f1bf46d08f0e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PI_GPIO4_AFE_POWER_ENABLE] on B.Cu, length 0.1250 mm",
+                    "pos": {
+                        "x": 256.0,
+                        "y": 160.25
+                    },
+                    "uuid": "9553a535-495b-42ab-a819-67e5e6322777"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

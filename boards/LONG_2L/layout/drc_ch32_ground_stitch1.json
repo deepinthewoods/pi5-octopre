@@ -1,0 +1,201 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-08T00:02:36+0100",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "layout.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "e2625106-3f44-4462-a1e2-6084942459e6"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "e2625106-3f44-4462-a1e2-6084942459e6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "c7c15194-bf30-491d-b91c-a970c83c15c2"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "e2625106-3f44-4462-a1e2-6084942459e6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'GND_MAIN_TOP' [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "e2625106-3f44-4462-a1e2-6084942459e6"
+                },
+                {
+                    "description": "Zone 'GND_MAIN_BOTTOM' [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 100.25
+                    },
+                    "uuid": "c7c15194-bf30-491d-b91c-a970c83c15c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [BCLK] of J20 on B.Cu",
+                    "pos": {
+                        "x": 288.6,
+                        "y": 143.93
+                    },
+                    "uuid": "9ec67961-9f7f-4a1e-81b2-e303eb5a199f"
+                },
+                {
+                    "description": "Track [BCLK] on B.Cu, length 0.3527 mm",
+                    "pos": {
+                        "x": 229.9623,
+                        "y": 143.7276
+                    },
+                    "uuid": "b630b0fc-45f6-43a0-be7b-66d7daf674e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PI_3V3] of J20 on B.Cu",
+                    "pos": {
+                        "x": 280.8,
+                        "y": 156.63
+                    },
+                    "uuid": "06739f9d-7fa2-4933-a19a-10bd9f31fcf6"
+                },
+                {
+                    "description": "Track [PI_3V3] on B.Cu, length 4.0290 mm",
+                    "pos": {
+                        "x": 271.1785,
+                        "y": 141.6711
+                    },
+                    "uuid": "ff172b0e-002b-449d-92af-4db0da7df295"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0953 mm)",
+            "items": [
+                {
+                    "description": "Track [PI_GPIO4_AFE_POWER_ENABLE] on B.Cu, length 0.1250 mm",
+                    "pos": {
+                        "x": 256.25,
+                        "y": 160.125
+                    },
+                    "uuid": "1df05099-ce30-4256-a87b-163a2160f1b7"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 256.5,
+                        "y": 160.5
+                    },
+                    "uuid": "7fdd96c7-18a9-4fc6-9ace-5d03b5e616ad"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0806 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 132.5,
+                        "y": 113.25
+                    },
+                    "uuid": "18ec7c2a-b55f-47ec-80c1-14a36ca143a9"
+                },
+                {
+                    "description": "Track [U1_OUT4] on B.Cu, length 5.5706 mm",
+                    "pos": {
+                        "x": 134.1679,
+                        "y": 111.0438
+                    },
+                    "uuid": "5497c0be-3961-4456-8676-8aa23d35fe62"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0.1000 mm; actual 0.0953 mm)",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 256.5,
+                        "y": 160.5
+                    },
+                    "uuid": "7fdd96c7-18a9-4fc6-9ace-5d03b5e616ad"
+                },
+                {
+                    "description": "Track [PI_GPIO4_AFE_POWER_ENABLE] on B.Cu, length 0.1768 mm",
+                    "pos": {
+                        "x": 256.375,
+                        "y": 160.125
+                    },
+                    "uuid": "96653b42-4467-48f2-90f5-fb21d85198b5"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        }
+    ]
+}

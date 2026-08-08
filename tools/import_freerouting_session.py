@@ -38,7 +38,7 @@ def is_protected(form):
     return any(isinstance(item, list) and item[:2] == ["type", "protect"] for item in form)
 
 
-def main(board_path, session_path, preserve_nets=()):
+def main(board_path, session_path, preserve_nets=(), only_nets=()):
     root = parse_sexpr(session_path.read_text())
     routes = child(root, "routes")
     resolution = child(routes, "resolution")
@@ -58,7 +58,7 @@ def main(board_path, session_path, preserve_nets=()):
         if not isinstance(net_form, list) or net_form[0] != "net":
             continue
         net_name = net_form[1]
-        if net_name in preserve_nets:
+        if net_name in preserve_nets or (only_nets and net_name not in only_nets):
             continue
         net = board.FindNet(net_name)
         if net is None:
@@ -101,9 +101,17 @@ def main(board_path, session_path, preserve_nets=()):
     print(f"Imported {added_tracks} new tracks and {added_vias} vias from {session_path}")
 
 
-if len(sys.argv) < 3:
-    raise SystemExit(
-        "usage: import_freerouting_session.py BOARD.kicad_pcb ROUTE.ses "
-        "[PRESERVE_NET ...]"
-    )
-main(Path(sys.argv[1]), Path(sys.argv[2]), frozenset(sys.argv[3:]))
+if __name__ == "__main__":
+    if len(sys.argv) < 3:
+        raise SystemExit(
+            "usage: import_freerouting_session.py BOARD.kicad_pcb ROUTE.ses "
+            "[PRESERVE_NET ...] | --only NET [NET ...]"
+        )
+    arguments = sys.argv[3:]
+    if arguments[:1] == ["--only"]:
+        main(
+            Path(sys.argv[1]), Path(sys.argv[2]),
+            only_nets=frozenset(arguments[1:]),
+        )
+    else:
+        main(Path(sys.argv[1]), Path(sys.argv[2]), frozenset(arguments))

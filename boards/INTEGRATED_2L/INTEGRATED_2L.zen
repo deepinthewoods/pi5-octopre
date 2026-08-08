@@ -139,7 +139,7 @@ Component(
     name="J_PI",
     prefix="J",
     symbol=Symbol(library="@kicad-symbols/Connector_Generic.kicad_sym", name="Conn_02x20_Odd_Even"),
-    footprint=File("@kicad-footprints/Connector_PinSocket_2.54mm.pretty/PinSocket_2x20_P2.54mm_Vertical.kicad_mod"),
+    footprint=File("../../components/Samtec/SSM-120-L-DV-LC-M-TR/SSM-120-L-DV-LC-M-TR_Bottom.kicad_mod"),
     pins={
         "Pin_1": pi3v3,
         "Pin_2": pi5v,
@@ -182,8 +182,12 @@ Component(
         "Pin_39": gnd,
         "Pin_40": dac_pi,
     },
-    part=Part(mpn="2.54-2*20", manufacturer="ZHOURI"),
-    properties={"Value": "RASPBERRY PI 40-PIN SOCKET 8.5mm", "Assembly": "HAND SOLDER"},
+    part=Part(mpn="SSM-120-L-DV-LC-M-TR", manufacturer="Samtec"),
+    properties={
+        "Value": "RASPBERRY PI 40-PIN SMD SOCKET 7.37mm",
+        "Assembly": "JLCPCB GLOBAL SOURCING / CUSTOMER SUPPLIED",
+        "LCSC Part": "C5820990",
+    },
 )
 
 # The top-side 6 mm male header mates directly with the AFE's bottom-side
